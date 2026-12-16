@@ -41,8 +41,7 @@ cmk:cleveland-orchestra a schema:Organization ;
 cmk:deutsches-symphonie-orchester-berlin a schema:MusicGroup,
         schema:Organization ;
     cmo:acronym "DSO" ;
-    schema:name "Deutsches Symphonie-Orchester Berlin"^^xsd:string,
-        "Deutsches Symphonie-Orchester Berlin" ;
+    schema:name "Deutsches Symphonie-Orchester Berlin" ;
     schema:url "https://www.dso-berlin.de/en/concert/"^^xsd:anyURI .
 
 cmk:dresden-philharmonic a schema:Organization ;

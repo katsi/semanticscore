@@ -100,7 +100,7 @@ cmk:programme-barbican-london-1736967000 a cmo:Programme ;
     cmo:musical-content """Pyotr Tchaikovsky - Fantasy-Overture 'Hamlet'
 Joseph Phibbs - Cello Concerto (BBC co-commission: world premiere)
 Mel Bonis - Ophelie
-Richard Strauss - Der Rosenkavalier – suite"""^^xsd:string ;
+Richard Strauss - Der Rosenkavalier – suite""" ;
     schema:hasPart cmk:composition-cello-concerto-bbc-co-commission-world-premiere-joseph-phibbs,
         cmk:composition-der-rosenkavalier-suite-richard-strauss,
         cmk:composition-fantasy-overture-hamlet-pyotr-tchaikovsky,
@@ -111,7 +111,7 @@ cmk:programme-barbican-london-1737744600 a cmo:Programme ;
         cmk:julia-wolfe ;
     cmo:is-performed-at cmk:barbican-london-1737744600 ;
     cmo:musical-content """Aaron Copland: Appalachian Spring
-Julia Wolfe: unEarth"""^^xsd:string ;
+Julia Wolfe: unEarth""" ;
     schema:hasPart cmk:composition-appalachian-spring-aaron-copland,
         cmk:composition-unearth-julia-wolfe .
 
@@ -122,7 +122,7 @@ cmk:programme-maida-vale-studios-1736429400 a cmo:Programme ;
     cmo:is-performed-at cmk:maida-vale-studios-1736429400 ;
     cmo:musical-content """Isaac Albéniz – 'El Albaicín', from Iberia (arr. Francisco Guerrero)
 Gustav Mahler – Lieder eines fahrenden Gesellen
-Charles Ives – Symphony No. 2"""^^xsd:string ;
+Charles Ives – Symphony No. 2""" ;
     schema:hasPart cmk:composition-el-albaicín-from-iberia-arr-francisco-guerrero-isaac-albéniz,
         cmk:composition-lieder-eines-fahrenden-gesellen-gustav-mahler,
         cmk:composition-symphony-no-2-charles-ives .
@@ -132,7 +132,7 @@ cmk:programme-maida-vale-studios-1736688600 a cmo:Programme ;
         cmk:pyotr-ilyich-tchaikovsky ;
     cmo:is-performed-at cmk:maida-vale-studios-1736688600 ;
     cmo:musical-content """Anatoly Konstantinovich Lyadov - About Olden Times
-Pyotr Tchaikovsky - Symphony No 1 in G minor, 'Winter Daydreams'"""^^xsd:string ;
+Pyotr Tchaikovsky - Symphony No 1 in G minor, 'Winter Daydreams'""" ;
     schema:hasPart cmk:composition-about-olden-times-anatoly-lyadov,
         cmk:composition-symphony-no-1-in-g-minor-winter-daydreams-pyotr-tchaikovsky .
 

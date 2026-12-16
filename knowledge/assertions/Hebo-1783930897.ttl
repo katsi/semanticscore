@@ -21,10 +21,8 @@ cmk:aapo-haekkinen a foaf:Person ;
         cmk:shanghai-daning-theatre-20231223T1930 .
 
 cmk:aapo-hakkinen a foaf:Person ;
-    foaf:familyName "Häkkinen",
-        "Häkkinen"^^xsd:string ;
-    foaf:firstName "Aapo",
-        "Aapo"^^xsd:string ;
+    foaf:familyName "Häkkinen" ;
+    foaf:firstName "Aapo" ;
     cmo:conducts-in cmk:alexander-theatre-20230922T0000,
         cmk:allerheiligen-hofkirche-munich-20250416T1930,
         cmk:brucknerhaus-linz-20240324T1800,
@@ -202,8 +200,8 @@ cmk:alberto-sousa a foaf:Person ;
     cmo:sings-in cmk:musiikkitalo-concert-hall-20230129T1600 .
 
 cmk:alex-mastichiadis a foaf:Person ;
-    foaf:familyName "Mastichiadis"^^xsd:string ;
-    foaf:firstName "Alex"^^xsd:string ;
+    foaf:familyName "Mastichiadis" ;
+    foaf:firstName "Alex" ;
     cmo:known-as-a cmk:organist ;
     cmo:plays-in cmk:church-of-the-holy-cross-rauma-20260607T1800 .
 
@@ -286,8 +284,8 @@ cmk:andrew-staples a foaf:Person ;
         cmk:tonhalle-dusseldorf-20210530T2000 .
 
 cmk:anete-viluma a foaf:Person ;
-    foaf:familyName "Viļuma"^^xsd:string ;
-    foaf:firstName "Anete"^^xsd:string ;
+    foaf:familyName "Viļuma" ;
+    foaf:firstName "Anete" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:musiikkitalo-20260419T1600 .
 
@@ -324,10 +322,8 @@ cmk:anna-westerlund a foaf:Person ;
     cmo:plays-in cmk:sibelius-academy-concert-hall-20241029T1900 .
 
 cmk:anne-freitag a foaf:Person ;
-    foaf:familyName "Freitag"^^xsd:string,
-        "Freitag" ;
-    foaf:firstName "Anne"^^xsd:string,
-        "Anne" ;
+    foaf:familyName "Freitag" ;
+    foaf:firstName "Anne" ;
     cmo:known-as-a cmk:traverso-player ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20210130T1900 ;
     cmo:plays-in cmk:live-stream-music-from-the-17th-century-england-20210130T2100,
@@ -341,8 +337,7 @@ cmk:arnaud-gluck a foaf:Person ;
         cmk:theater-an-der-wien-20261220T1900 .
 
 cmk:arnold-schoenberg-chor a cmo:ensemble-identity ;
-    rdfs:label "Arnold Schoenberg Chor",
-        "Arnold Schoenberg Chor"^^xsd:string ;
+    rdfs:label "Arnold Schoenberg Chor" ;
     cmo:performs-in cmk:elbphilharmonie-hamburg-20210529T2000,
         cmk:kulturpalast-dresden-20210527T1930,
         cmk:mupa-budapest-20210524T1900,
@@ -359,8 +354,8 @@ cmk:artavazd-sargsyan a foaf:Person ;
     cmo:sings-in cmk:musiikkitalo-20211003T0000 .
 
 cmk:artis-muiznieks a foaf:Person ;
-    foaf:familyName "Muižnieks"^^xsd:string ;
-    foaf:firstName "Artis"^^xsd:string ;
+    foaf:familyName "Muižnieks" ;
+    foaf:firstName "Artis" ;
     cmo:known-as-a cmk:baritone ;
     cmo:sings-in cmk:musiikkitalo-20260419T1600 .
 
@@ -393,7 +388,7 @@ cmk:atte-kilpeläinen a foaf:Person ;
 
 cmk:audi-jugendchorakademie a foaf:Person,
         cmo:ensemble-identity ;
-    rdfs:label "Audi Jugendchorakademie"^^xsd:string ;
+    rdfs:label "Audi Jugendchorakademie" ;
     foaf:familyName "Jugendchorakademie" ;
     foaf:firstName "Audi" ;
     cmo:known-as-a cmk:ensemble ;
@@ -449,10 +444,8 @@ cmk:balder-hall a cmo:ConcertHall,
     rdfs:label "Balder Hall" .
 
 cmk:baptiste-romain a foaf:Person ;
-    foaf:familyName "Romain",
-        "Romain"^^xsd:string ;
-    foaf:firstName "Baptiste",
-        "Baptiste"^^xsd:string ;
+    foaf:familyName "Romain" ;
+    foaf:firstName "Baptiste" ;
     cmo:conducts-in cmk:church-of-the-holy-cross-rauma-20210331T1900,
         cmk:musiikkitalo-20210402T1800 ;
     cmo:known-as-a cmk:conductor,
@@ -508,10 +501,8 @@ cmk:benoît-toïgo a foaf:Person ;
     cmo:plays-in cmk:musiikkitalo-concert-hall-20241231T2000 .
 
 cmk:berit-norbakken a foaf:Person ;
-    foaf:familyName "Norbakken",
-        "Norbakken"^^xsd:string ;
-    foaf:firstName "Berit",
-        "Berit"^^xsd:string ;
+    foaf:familyName "Norbakken" ;
+    foaf:firstName "Berit" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:musiikkitalo-20210207T1600,
         cmk:musiikkitalo-20210509T1600 .
@@ -645,7 +636,7 @@ cmk:clement-debieuvre a foaf:Person ;
     cmo:sings-in cmk:finlandia-hall-20211121T1600 .
 
 cmk:collegium-musicum-riga a cmo:ensemble-identity ;
-    rdfs:label "Collegium Musicum Riga"^^xsd:string ;
+    rdfs:label "Collegium Musicum Riga" ;
     cmo:performs-in cmk:musiikkitalo-20260419T1600 .
 
 cmk:concertgebouw-amsterdam a cmo:ConcertHall,
@@ -653,10 +644,8 @@ cmk:concertgebouw-amsterdam a cmo:ConcertHall,
     rdfs:label "Concertgebouw, Amsterdam" .
 
 cmk:cornelius-uhle a foaf:Person ;
-    foaf:familyName "Uhle"^^xsd:string,
-        "Uhle" ;
-    foaf:firstName "Cornelius"^^xsd:string,
-        "Cornelius" ;
+    foaf:familyName "Uhle" ;
+    foaf:firstName "Cornelius" ;
     cmo:known-as-a cmk:baritone,
         cmk:bass,
         cmk:soprano ;
@@ -685,10 +674,8 @@ cmk:couperin-la-guerre-marais a schema:CreativeWork ;
     schema:name "Couperin, La Guerre, Marais" .
 
 cmk:cristina-esclapez a foaf:Person ;
-    foaf:familyName "Esclapez",
-        "Esclapez"^^xsd:string ;
-    foaf:firstName "Cristina",
-        "Cristina"^^xsd:string ;
+    foaf:familyName "Esclapez" ;
+    foaf:firstName "Cristina" ;
     cmo:known-as-a cmk:fortepianist ;
     cmo:plays-in cmk:musiikkitalo-20210207T1600,
         cmk:musiikkitalo-20210509T1600,
@@ -696,8 +683,7 @@ cmk:cristina-esclapez a foaf:Person ;
 
 cmk:croatian-baroque-ensemble a foaf:Group,
         cmo:ensemble-identity ;
-    rdfs:label "Croatian Baroque Ensemble"^^xsd:string,
-        "Croatian Baroque Ensemble" ;
+    rdfs:label "Croatian Baroque Ensemble" ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20220701T1900,
         cmk:church-of-the-holy-cross-rauma-20260209T1900,
         cmk:janakkala-20220702T1800,
@@ -722,10 +708,8 @@ cmk:delirio-amoroso a cmo:Programme ;
     schema:hasPart cmk:composition-il-delirio-amoroso-george-frideric-handel .
 
 cmk:dmitry-sinkovsky a foaf:Person ;
-    foaf:familyName "Sinkovsky",
-        "Sinkovsky"^^xsd:string ;
-    foaf:firstName "Dmitry",
-        "Dmitry"^^xsd:string ;
+    foaf:familyName "Sinkovsky" ;
+    foaf:firstName "Dmitry" ;
     cmo:conducts-in cmk:altes-rathaus-regensburg-20220507T1930,
         cmk:auditorio-victor-villegas-murcia-20211215T2000,
         cmk:church-of-the-holy-cross-20220505T1900,
@@ -751,10 +735,8 @@ cmk:dmitry-sinkovsky a foaf:Person ;
         cmk:musiikkitalo-concert-hall-20220508T1800 .
 
 cmk:domen-marincic a foaf:Person ;
-    foaf:familyName "Marinčič",
-        "Marinčič"^^xsd:string ;
-    foaf:firstName "Domen",
-        "Domen"^^xsd:string ;
+    foaf:familyName "Marinčič" ;
+    foaf:firstName "Domen" ;
     cmo:conducts-in cmk:musiikkitalo-camerata-20240512T1600,
         cmk:musiikkitalo-concert-hall-20221211T1600 ;
     cmo:known-as-a cmk:conductor,
@@ -794,8 +776,8 @@ cmk:eero-palviainen a foaf:Person ;
 cmk:elbphilharmonie-hamburg a cmo:Venue .
 
 cmk:elina-simkus a foaf:Person ;
-    foaf:familyName "Šimkus"^^xsd:string ;
-    foaf:firstName "Elīna"^^xsd:string ;
+    foaf:familyName "Šimkus" ;
+    foaf:firstName "Elīna" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:musiikkitalo-20260419T1600 .
 
@@ -807,10 +789,8 @@ cmk:elina-strom a foaf:Person ;
         cmk:musiikkitalo-concert-hall-20221113T1900 .
 
 cmk:elisabeth-breuer a foaf:Person ;
-    foaf:familyName "Breuer"^^xsd:string,
-        "Breuer" ;
-    foaf:firstName "Elisabeth"^^xsd:string,
-        "Elisabeth" ;
+    foaf:familyName "Breuer" ;
+    foaf:firstName "Elisabeth" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:eglise-st-francois-lausanne-20211112T2000,
         cmk:liszt-academy-budapest-20251020T1930,
@@ -1010,10 +990,8 @@ cmk:gwendoline-blondeel a foaf:Person ;
     cmo:sings-in cmk:musiikkitalo-20230926T1900 .
 
 cmk:gyorgy-vashegyi a foaf:Person ;
-    foaf:familyName "Vashegyi"^^xsd:string,
-        "Vashegyi" ;
-    foaf:firstName "György"^^xsd:string,
-        "György" ;
+    foaf:familyName "Vashegyi" ;
+    foaf:firstName "György" ;
     cmo:conducts-in cmk:musiikkitalo-20230926T1900,
         cmk:musiikkitalo-20250928T1600,
         cmk:rudolfinum-dvorak-hall-20260521T2000 ;
@@ -1231,8 +1209,8 @@ cmk:johannes-weisser a foaf:Person ;
         cmk:tonhalle-dusseldorf-20230602T2000 .
 
 cmk:jonas-muller a foaf:Person ;
-    foaf:familyName "Müller"^^xsd:string ;
-    foaf:firstName "Jonas"^^xsd:string ;
+    foaf:familyName "Müller" ;
+    foaf:firstName "Jonas" ;
     cmo:known-as-a cmk:bass ;
     cmo:sings-in cmk:musiikkitalo-20260329T1600 .
 
@@ -1249,19 +1227,15 @@ cmk:jorma-uotinen a foaf:Person ;
     cmo:performs-in cmk:musiikkitalo-concert-hall-20241231T1800 .
 
 cmk:josipa-bilic a foaf:Person ;
-    foaf:familyName "Bilić"^^xsd:string,
-        "Bilić" ;
-    foaf:firstName "Josipa"^^xsd:string,
-        "Josipa" ;
+    foaf:familyName "Bilić" ;
+    foaf:firstName "Josipa" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:church-of-the-holy-cross-rauma-20260209T1900,
         cmk:musiikkitalo-20260208T1600 .
 
 cmk:juho-punkeri a foaf:Person ;
-    foaf:familyName "Punkeri",
-        "Punkeri"^^xsd:string ;
-    foaf:firstName "Juho",
-        "Juho"^^xsd:string ;
+    foaf:familyName "Punkeri" ;
+    foaf:firstName "Juho" ;
     cmo:known-as-a cmk:conductor,
         cmk:ensemble-member,
         cmk:tenor ;
@@ -1342,8 +1316,8 @@ cmk:kari-ikonen a foaf:Person ;
     cmo:plays-in cmk:musiikkitalo-20251231T1800 .
 
 cmk:karla-schrodi a foaf:Person ;
-    foaf:familyName "Schrodi"^^xsd:string ;
-    foaf:firstName "Karla"^^xsd:string ;
+    foaf:familyName "Schrodi" ;
+    foaf:firstName "Karla" ;
     cmo:known-as-a cmk:alto ;
     cmo:sings-in cmk:musiikkitalo-20260329T1600 .
 
@@ -1357,7 +1331,7 @@ cmk:keltainen-talo-janakkala a cmo:Venue .
 
 cmk:klosterkirche-maulbronn a cmo:ConcertHall,
         cmo:Venue ;
-    rdfs:label "Klosterkirche"^^xsd:string .
+    rdfs:label "Klosterkirche" .
 
 cmk:kreeta-maria-kentala a foaf:Person ;
     foaf:familyName "Kentala" ;
@@ -1482,10 +1456,8 @@ cmk:lorant-najbauer a foaf:Person ;
         cmk:musiikkitalo-concert-hall-20220410T1600 .
 
 cmk:lorenzo-coppola a foaf:Person ;
-    foaf:familyName "Coppola",
-        "Coppola"^^xsd:string ;
-    foaf:firstName "Lorenzo",
-        "Lorenzo"^^xsd:string ;
+    foaf:familyName "Coppola" ;
+    foaf:firstName "Lorenzo" ;
     cmo:known-as-a cmk:clarinetist ;
     cmo:plays-in cmk:musiikkitalo-20210207T1600,
         cmk:musiikkitalo-20210509T1600,
@@ -1498,10 +1470,8 @@ cmk:luis-rodrigues a foaf:Person ;
     cmo:sings-in cmk:musiikkitalo-concert-hall-20230129T1600 .
 
 cmk:lydia-teuscher a foaf:Person ;
-    foaf:familyName "Teuscher"^^xsd:string,
-        "Teuscher" ;
-    foaf:firstName "Lydia"^^xsd:string,
-        "Lydia" ;
+    foaf:familyName "Teuscher" ;
+    foaf:firstName "Lydia" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:mupa-budapest-20221117T1900,
         cmk:musiikkitalo-concert-hall-20221113T1900,
@@ -1599,10 +1569,8 @@ cmk:marianne-beate-kielland a foaf:Person ;
         cmk:theater-an-der-wien-20261220T1900 .
 
 cmk:marie-seidler a foaf:Person ;
-    foaf:familyName "Seidler"^^xsd:string,
-        "Seidler" ;
-    foaf:firstName "Marie"^^xsd:string,
-        "Marie" ;
+    foaf:familyName "Seidler" ;
+    foaf:firstName "Marie" ;
     cmo:known-as-a cmk:alto,
         cmk:mezzo-soprano,
         cmk:soprano ;
@@ -1647,8 +1615,8 @@ cmk:mario-hossen a foaf:Person ;
     cmo:plays-in cmk:varna-summer-international-music-festival-20220914T1900 .
 
 cmk:maris-kupcs a foaf:Person ;
-    foaf:familyName "Kupčs"^^xsd:string ;
-    foaf:firstName "Māris"^^xsd:string ;
+    foaf:familyName "Kupčs" ;
+    foaf:firstName "Māris" ;
     cmo:conducts-in cmk:musiikkitalo-20260419T1600 ;
     cmo:known-as-a cmk:conductor .
 
@@ -1660,10 +1628,8 @@ cmk:markku-luolajan-mikkola a foaf:Person ;
         cmk:musiikkitalo-organo-hall-20230312T1600 .
 
 cmk:mats-lillhannus a foaf:Person ;
-    foaf:familyName "Lillhannus",
-        "Lillhannus"^^xsd:string ;
-    foaf:firstName "Mats",
-        "Mats"^^xsd:string ;
+    foaf:familyName "Lillhannus" ;
+    foaf:firstName "Mats" ;
     cmo:known-as-a cmk:conductor,
         cmk:ensemble-member,
         cmk:tenor ;
@@ -1712,8 +1678,8 @@ cmk:minna-kangas a foaf:Person ;
     cmo:plays-in cmk:musiikkitalo-20250323T1600 .
 
 cmk:mojca-jerman a foaf:Person ;
-    foaf:familyName "Jerman"^^xsd:string ;
-    foaf:firstName "Mojca"^^xsd:string ;
+    foaf:familyName "Jerman" ;
+    foaf:firstName "Mojca" ;
     cmo:known-as-a cmk:violinist ;
     cmo:plays-in cmk:church-of-the-holy-cross-rauma-20260607T1800 .
 
@@ -1728,8 +1694,8 @@ cmk:monikkosali-klaukkala a cmo:Venue ;
     rdfs:label "Monikkosali, Klaukkala" .
 
 cmk:monta-martinsone a foaf:Person ;
-    foaf:familyName "Martinsone"^^xsd:string ;
-    foaf:firstName "Monta"^^xsd:string ;
+    foaf:familyName "Martinsone" ;
+    foaf:firstName "Monta" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:musiikkitalo-20260419T1600 .
 
@@ -1821,10 +1787,8 @@ cmk:no-210-wettstreit-der-instrumente a cmo:Programme .
 cmk:nocturnalia-ensemble a cmo:Programme .
 
 cmk:nuria-rial a foaf:Person ;
-    foaf:familyName "Rial",
-        "Rial"^^xsd:string ;
-    foaf:firstName "Núria",
-        "Núria"^^xsd:string ;
+    foaf:familyName "Rial" ;
+    foaf:firstName "Núria" ;
     cmo:known-as-a cmk:soprano ;
     cmo:sings-in cmk:chekhov-festival-moscow-20211130T1900,
         cmk:dance-house-helsinki-erkko-hall-20230316T0000,
@@ -1858,8 +1822,8 @@ cmk:online a cmo:Venue ;
 cmk:orchestra a cmo:ensemble-identity .
 
 cmk:pablo-tejedor-gutierrez a foaf:Person ;
-    foaf:familyName "Tejedor-Gutiérrez"^^xsd:string ;
-    foaf:firstName "Pablo"^^xsd:string ;
+    foaf:familyName "Tejedor-Gutiérrez" ;
+    foaf:firstName "Pablo" ;
     cmo:known-as-a cmk:cellist ;
     cmo:plays-in cmk:church-of-the-holy-cross-rauma-20260607T1800 .
 
@@ -1870,10 +1834,8 @@ cmk:parupalli-phalgun a foaf:Person ;
     cmo:plays-in cmk:musiikkitalo-concert-hall-20221231T1900 .
 
 cmk:patrick-grahl a foaf:Person ;
-    foaf:familyName "Grahl"^^xsd:string,
-        "Grahl" ;
-    foaf:firstName "Patrick"^^xsd:string,
-        "Patrick" ;
+    foaf:familyName "Grahl" ;
+    foaf:firstName "Patrick" ;
     cmo:known-as-a cmk:tenor ;
     cmo:sings-in cmk:mupa-budapest-20221117T1900,
         cmk:musiikkitalo-20260301T0000,
@@ -1897,7 +1859,7 @@ cmk:pauliina-fred a foaf:Person ;
 
 cmk:paulinum-leipzig a cmo:ConcertHall,
         cmo:Venue ;
-    rdfs:label "Paulinum – Aula und Universitätskirche St. Pauli"^^xsd:string .
+    rdfs:label "Paulinum – Aula und Universitätskirche St. Pauli" .
 
 cmk:pavao-masic a foaf:Person ;
     foaf:familyName "Mašić" ;
@@ -1928,10 +1890,8 @@ cmk:philippe-estephe a foaf:Person ;
     cmo:sings-in cmk:musiikkitalo-20230926T1900 .
 
 cmk:pierre-hantai a foaf:Person ;
-    foaf:familyName "Hantaï"^^xsd:string,
-        "Hantaï" ;
-    foaf:firstName "Pierre"^^xsd:string,
-        "Pierre" ;
+    foaf:familyName "Hantaï" ;
+    foaf:firstName "Pierre" ;
     cmo:known-as-a cmk:harpsichordist ;
     cmo:plays-in cmk:festival-de-musica-antigua-de-gijon-20200712T2100,
         cmk:paulinum-leipzig-20260621T1500,
@@ -2123,7 +2083,7 @@ cmk:rudolf-lutz a foaf:Person ;
 
 cmk:rudolfinum-dvorak-hall a cmo:ConcertHall,
         cmo:Venue ;
-    rdfs:label "Rudolfinum – Dvořák Hall"^^xsd:string .
+    rdfs:label "Rudolfinum – Dvořák Hall" .
 
 cmk:ryba-stabat-mater a cmo:Programme .
 
@@ -2140,10 +2100,8 @@ cmk:saale-fischer a foaf:Person ;
     cmo:plays-in cmk:st-lawrence-church-janakkala-20230701T1800 .
 
 cmk:saara-kukko a foaf:Person ;
-    foaf:familyName "Kukko"^^xsd:string,
-        "Kukko" ;
-    foaf:firstName "Saara"^^xsd:string,
-        "Saara" ;
+    foaf:familyName "Kukko" ;
+    foaf:firstName "Saara" ;
     cmo:conducts-in cmk:church-of-the-holy-cross-rauma-20221215T1900 ;
     cmo:known-as-a cmk:choir-director,
         cmk:mezzo-soprano,
@@ -2295,8 +2253,8 @@ cmk:stabat-mater a cmo:Programme ;
 cmk:stabat-mater-bach-byrd-vivaldi a cmo:Programme .
 
 cmk:steven-isserlis a foaf:Person ;
-    foaf:familyName "Isserlis"^^xsd:string ;
-    foaf:firstName "Steven"^^xsd:string ;
+    foaf:familyName "Isserlis" ;
+    foaf:firstName "Steven" ;
     cmo:known-as-a cmk:cellist ;
     cmo:plays-in cmk:musiikkitalo-20260301T0000,
         cmk:musiikkitalo-20260303T0000 .
@@ -2368,12 +2326,11 @@ cmk:tempo-rubato-colloquium a cmo:Programme .
 
 cmk:temppeliaukio-church a cmo:ConcertHall,
         cmo:Venue ;
-    rdfs:label "Temppeliaukio Church"^^xsd:string,
-        "Temppeliaukio Church" .
+    rdfs:label "Temppeliaukio Church" .
 
 cmk:teppo-lampela a foaf:Person ;
-    foaf:familyName "Lampela"^^xsd:string ;
-    foaf:firstName "Teppo"^^xsd:string ;
+    foaf:familyName "Lampela" ;
+    foaf:firstName "Teppo" ;
     cmo:known-as-a cmk:conductor ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20210331T1900,
         cmk:musiikkitalo-20210402T1800 .
@@ -2390,10 +2347,8 @@ cmk:tero-saarinen-company a foaf:Group,
     cmo:performs-in cmk:finnish-national-opera-almi-hall-20200610T0000 .
 
 cmk:terry-wey a foaf:Person ;
-    foaf:familyName "Wey",
-        "Wey"^^xsd:string ;
-    foaf:firstName "Terry",
-        "Terry"^^xsd:string ;
+    foaf:familyName "Wey" ;
+    foaf:firstName "Terry" ;
     cmo:known-as-a cmk:countertenor ;
     cmo:sings-in cmk:brucknerhaus-linz-20240324T1800,
         cmk:live-stream-music-from-the-17th-century-england-20210130T2100,
@@ -2412,10 +2367,8 @@ cmk:tomas-djupsjobacka a foaf:Person ;
     cmo:plays-in cmk:sibelius-academy-concert-hall-20261122T1600 .
 
 cmk:tomaz-sevsek a foaf:Person ;
-    foaf:familyName "Sevšek",
-        "Sevšek"^^xsd:string ;
-    foaf:firstName "Tomaž",
-        "Tomaž"^^xsd:string ;
+    foaf:familyName "Sevšek" ;
+    foaf:firstName "Tomaž" ;
     cmo:known-as-a cmk:harpsichordist ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20210130T1900 ;
     cmo:plays-in cmk:live-stream-music-from-the-17th-century-england-20210130T2100,
@@ -2426,10 +2379,8 @@ cmk:tonhalle-dusseldorf a cmo:Venue ;
     rdfs:label "Tonhalle, Düsseldorf" .
 
 cmk:topi-lehtipuu a foaf:Person ;
-    foaf:familyName "Lehtipuu",
-        "Lehtipuu"^^xsd:string ;
-    foaf:firstName "Topi",
-        "Topi"^^xsd:string ;
+    foaf:familyName "Lehtipuu" ;
+    foaf:firstName "Topi" ;
     cmo:known-as-a cmk:soprano,
         cmk:tenor ;
     cmo:sings-in cmk:chekhov-festival-moscow-20211130T1900,
@@ -2449,10 +2400,8 @@ cmk:tuija-hakkila a foaf:Person ;
     cmo:plays-in cmk:musiikkitalo-20201122T1600 .
 
 cmk:tuomas-katajala a foaf:Person ;
-    foaf:familyName "Katajala"^^xsd:string,
-        "Katajala" ;
-    foaf:firstName "Tuomas"^^xsd:string,
-        "Tuomas" ;
+    foaf:familyName "Katajala" ;
+    foaf:firstName "Tuomas" ;
     cmo:known-as-a cmk:tenor ;
     cmo:sings-in cmk:concertgebouw-amsterdam-20241116T1300,
         cmk:kulturzentrum-herne-20241117T1900,
@@ -2462,8 +2411,8 @@ cmk:tuomas-katajala a foaf:Person ;
         cmk:temppeliaukio-church-20260519T1900 .
 
 cmk:tuomo-suni a foaf:Person ;
-    foaf:familyName "Suni"^^xsd:string ;
-    foaf:firstName "Tuomo"^^xsd:string ;
+    foaf:familyName "Suni" ;
+    foaf:firstName "Tuomo" ;
     cmo:known-as-a cmk:violinist ;
     cmo:plays-in cmk:paulinum-leipzig-20260621T1500 .
 
@@ -2479,10 +2428,8 @@ cmk:turku-conservatory-chamber-choir a cmo:ensemble-identity ;
     cmo:performs-in cmk:musiikkitalo-20261222T1900 .
 
 cmk:tuuli-lindeberg a foaf:Person ;
-    foaf:familyName "Lindeberg",
-        "Lindeberg"^^xsd:string ;
-    foaf:firstName "Tuuli",
-        "Tuuli"^^xsd:string ;
+    foaf:familyName "Lindeberg" ;
+    foaf:firstName "Tuuli" ;
     cmo:known-as-a cmk:soprano ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20210331T1900,
         cmk:musiikkitalo-20210402T1800 ;
@@ -2571,8 +2518,7 @@ cmk:vivaldi-mozart-sibelius a cmo:Programme ;
 
 cmk:vox-armonia a foaf:Group,
         cmo:ensemble-identity ;
-    rdfs:label "Vox Armonia"^^xsd:string,
-        "Vox Armonia" ;
+    rdfs:label "Vox Armonia" ;
     cmo:performs-in cmk:church-of-the-holy-cross-rauma-20251213T1900,
         cmk:church-of-the-holy-cross-rauma-20260401T1900 .
 
@@ -2623,10 +2569,8 @@ cmk:zacharias-galaviz a foaf:Person ;
         cmk:tonhalle-dusseldorf-20230602T2000 .
 
 cmk:zefira-valova a foaf:Person ;
-    foaf:familyName "Valova"^^xsd:string,
-        "Valova" ;
-    foaf:firstName "Zefira"^^xsd:string,
-        "Zefira" ;
+    foaf:familyName "Valova" ;
+    foaf:firstName "Zefira" ;
     cmo:known-as-a cmk:violinist ;
     cmo:plays-in cmk:janakkala-20220701T2000,
         cmk:live-stream-schubert-20210212T1900,
@@ -3469,7 +3413,7 @@ cmk:keltainen-talo-janakkala-20200919T2000 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/chamber-music-in-candlelight/"^^xsd:anyURI .
 
 cmk:live-stream-schubert-20210212T1900 a mo:Performance ;
-    schema:name "LIVE STREAM: Schubert"^^xsd:string ;
+    schema:name "LIVE STREAM: Schubert" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-02-12T19:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/live-stream-zefira-valova-aapo-hakkinen/"^^xsd:anyURI .
@@ -3726,8 +3670,7 @@ cmk:chekhov-festival-moscow-20211130T1900 a mo:Performance ;
 
 cmk:church-of-the-holy-cross-rauma a cmo:ConcertHall,
         cmo:Venue ;
-    rdfs:label "Church of the Holy Cross, Rauma"^^xsd:string,
-        "Church of the Holy Cross, Rauma" .
+    rdfs:label "Church of the Holy Cross, Rauma" .
 
 cmk:church-of-the-holy-cross-rauma-20201217T1900 a mo:Performance ;
     schema:name "LIVE STREAM Christmas Concert" ;
@@ -3768,19 +3711,19 @@ cmk:church-of-the-holy-cross-rauma-20230422T1900 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/georgian-sinfonietta-2/"^^xsd:anyURI .
 
 cmk:church-of-the-holy-cross-rauma-20260209T1900 a mo:Performance ;
-    schema:name "Handel – Vivaldi"^^xsd:string ;
+    schema:name "Handel – Vivaldi" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-02-09T19:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/handel-vivaldi/"^^xsd:anyURI .
 
 cmk:church-of-the-holy-cross-rauma-20260401T1900 a mo:Performance ;
-    schema:name "Stabat Mater – Bach, Byrd, Vivaldi"^^xsd:string ;
+    schema:name "Stabat Mater – Bach, Byrd, Vivaldi" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-04-01T19:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/stabat-mater-bach-byrd-vivaldi/"^^xsd:anyURI .
 
 cmk:church-of-the-holy-cross-rauma-20260607T1800 a mo:Performance ;
-    schema:name "Nocturnalia Ensemble"^^xsd:string ;
+    schema:name "Nocturnalia Ensemble" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-06-07T18:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/nocturnalia-ensemble/"^^xsd:anyURI .
@@ -3816,21 +3759,21 @@ cmk:mezzosoprano a cmo:musical-identity .
 
 cmk:musiikkitalo-20210131T1600 a mo:Performance ;
     cmo:has-programme cmk:bach-linike-telemann ;
-    schema:name "CANCELLED Bach, Linike, Telemann"^^xsd:string ;
+    schema:name "CANCELLED Bach, Linike, Telemann" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-01-31T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/bach-linike-telemann-2/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20210207T1600 a mo:Performance ;
     cmo:has-programme cmk:haydn-mozart-schubert ;
-    schema:name "POSTPONED Haydn, Mozart, Schubert"^^xsd:string ;
+    schema:name "POSTPONED Haydn, Mozart, Schubert" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-02-07T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/haydn-mozart-schubert/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20210307T1600 a mo:Performance ;
     cmo:has-programme cmk:brandenburg-concertos ;
-    schema:name "POSTPONED Brandenburg Concertos"^^xsd:string ;
+    schema:name "POSTPONED Brandenburg Concertos" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-03-07T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/bach-brandenburg-concertos/"^^xsd:anyURI .
@@ -3920,8 +3863,7 @@ cmk:povoa-de-varzim-music-festival-20200710T2145 a mo:Performance ;
 
 cmk:purcell-choir a foaf:Group,
         cmo:ensemble-identity ;
-    rdfs:label "Purcell Choir"^^xsd:string,
-        "Purcell Choir" ;
+    rdfs:label "Purcell Choir" ;
     cmo:performs-in cmk:buda-castle-haydneum-festival-budapest-20231110T1930,
         cmk:musiikkitalo-20230926T1900,
         cmk:rudolfinum-dvorak-hall-20260521T2000,
@@ -3991,14 +3933,14 @@ cmk:espoo-cathedral-20200702T2100 a mo:Performance ;
 
 cmk:finnish-national-opera-and-ballet-almi-hall-20210302T0000 a mo:Performance ;
     cmo:has-programme cmk:third-practice ;
-    schema:name "CANCELLED Third Practice"^^xsd:string ;
+    schema:name "CANCELLED Third Practice" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-03-02T00:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/tero-saarinen-claudio-monteverdi-third-practice-4/"^^xsd:anyURI .
 
 cmk:finnish-national-opera-and-ballet-almi-hall-20210319T0000 a mo:Performance ;
     cmo:has-programme cmk:third-practice ;
-    schema:name "STREAM: Third Practice"^^xsd:string ;
+    schema:name "STREAM: Third Practice" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-03-19T00:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/stream-third-practice/"^^xsd:anyURI .
@@ -4016,7 +3958,7 @@ cmk:janakkala-baroque-2022 a cmo:Programme ;
     rdfs:label "Janakkala Baroque 2022" .
 
 cmk:klosterkirche-maulbronn-20260619T2000 a mo:Performance ;
-    schema:name "Johann Sebastian Bach: Klosterkonzerte Maulbronn"^^xsd:string ;
+    schema:name "Johann Sebastian Bach: Klosterkonzerte Maulbronn" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-06-19T20:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/johann-sebastian-bach/"^^xsd:anyURI .
@@ -4030,13 +3972,13 @@ cmk:le-carre-sainte-maxime-20231028T2030 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/third-practice-3/"^^xsd:anyURI .
 
 cmk:live-stream-bach-vivaldi-20210307T1600 a mo:Performance ;
-    schema:name "LIVE STREAM: Bach, Vivaldi"^^xsd:string ;
+    schema:name "LIVE STREAM: Bach, Vivaldi" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-03-07T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/live-stream-bach-vivaldi/"^^xsd:anyURI .
 
 cmk:live-stream-music-from-the-17th-century-england-20210130T2100 a mo:Performance ;
-    schema:name "LIVE STREAM: Music from the 17th Century England"^^xsd:string ;
+    schema:name "LIVE STREAM: Music from the 17th Century England" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-01-30T21:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/live-stream-music-from-the-17th-century-england/"^^xsd:anyURI .
@@ -4153,8 +4095,7 @@ cmk:helsinki-baroque-orchestra a foaf:Group,
         cmo:ensemble-identity,
         cmo:musical-identity,
         schema:Organization ;
-    rdfs:label "Helsinki Baroque Orchestra",
-        "Helsinki Baroque Orchestra"^^xsd:string ;
+    rdfs:label "Helsinki Baroque Orchestra" ;
     foaf:name "Helsinki Baroque Orchestra" ;
     cmo:performs-in cmk:alexander-theatre-20230922T0000,
         cmk:allerheiligen-hofkirche-residenz-munchen-20220414T2000,
@@ -4362,8 +4303,7 @@ cmk:kulturzentrum-herne-20241117T1900 a mo:Performance ;
 cmk:musiikkitalo a cmo:ConcertHall,
         cmo:Venue ;
     rdfs:label "Musiikkitalo (Helsinki Music Centre), Concert Hall",
-        "Musiikkitalo, Concert Hall",
-        "Musiikkitalo, Concert Hall"^^xsd:string .
+        "Musiikkitalo, Concert Hall" .
 
 cmk:musiikkitalo-20250323T1600 a mo:Performance ;
     schema:name "Turku 1825" ;
@@ -4378,7 +4318,7 @@ cmk:musiikkitalo-20260208T1600 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/delirio-amoroso/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20260419T1600 a mo:Performance ;
-    schema:name "Baroque Opera Gala"^^xsd:string ;
+    schema:name "Baroque Opera Gala" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-04-19T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/baroque-opera-gala/"^^xsd:anyURI .
@@ -4396,7 +4336,7 @@ cmk:old-church-20240921T1900 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/mare-nostrum-musica-baltica-mediterranea/"^^xsd:anyURI .
 
 cmk:paulinum-leipzig-20260621T1500 a mo:Performance ;
-    schema:name "No 210 Wettstreit der Instrumente"^^xsd:string ;
+    schema:name "No 210 Wettstreit der Instrumente" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-06-21T15:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/johan-sebastian-bach/"^^xsd:anyURI .
@@ -4421,7 +4361,7 @@ cmk:webinar-tempo-rubato-20210502T1500 a mo:Performance ;
 
 cmk:church-of-the-holy-cross-rauma-20210331T1900 a mo:Performance ;
     cmo:has-programme cmk:machaut-messe-de-nostre-dame ;
-    schema:name "CANCELLED Machaut: Messe de Nostre Dame"^^xsd:string ;
+    schema:name "CANCELLED Machaut: Messe de Nostre Dame" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-03-31T19:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/machaut-messe-de-nostre-dame-4/"^^xsd:anyURI .
@@ -4449,7 +4389,7 @@ cmk:liszt-academy-budapest-20251020T1930 a mo:Performance ;
 
 cmk:musiikkitalo-20210402T1800 a mo:Performance ;
     cmo:has-programme cmk:machaut-messe-de-nostre-dame ;
-    schema:name "CANCELLED Machaut: Messe de Nostre Dame"^^xsd:string ;
+    schema:name "CANCELLED Machaut: Messe de Nostre Dame" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2021-04-02T18:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/machaut-messe-de-nostre-dame-3/"^^xsd:anyURI .
@@ -4571,7 +4511,7 @@ cmk:musiikkitalo-20251221T1600 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/christmas-concert-12/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20260329T1600 a mo:Performance ;
-    schema:name "C. Ph. E. Bach: St Matthew Passion"^^xsd:string ;
+    schema:name "C. Ph. E. Bach: St Matthew Passion" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-03-29T16:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/c-ph-e-bach-st-matthew-passion/"^^xsd:anyURI .
@@ -4604,19 +4544,19 @@ cmk:mupa-budapest-20201116T1900 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/schumann-genoveva-3/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20260301T0000 a mo:Performance ;
-    schema:name "Schumann: Requiem & Cello Concerto"^^xsd:string ;
+    schema:name "Schumann: Requiem & Cello Concerto" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-03-01T00:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/schumann-requiem-cello-concerto/"^^xsd:anyURI .
 
 cmk:musiikkitalo-20260303T0000 a mo:Performance ;
-    schema:name "Schumann: Requiem & Cello Concerto"^^xsd:string ;
+    schema:name "Schumann: Requiem & Cello Concerto" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-03-03T00:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/schumann-requiem-cello-concerto/"^^xsd:anyURI .
 
 cmk:temppeliaukio-church-20260519T1900 a mo:Performance ;
-    schema:name "Cartellieri, Ryba: Stabat Mater"^^xsd:string ;
+    schema:name "Cartellieri, Ryba: Stabat Mater" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-05-19T19:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/cartellieri-ryba-stabat-mater/"^^xsd:anyURI .
@@ -4641,7 +4581,7 @@ cmk:musiikkitalo-20261222T1900 a mo:Performance ;
     schema:url "https://www.hebo.fi/tapahtuma/vivaldi-juditha-triumphans/"^^xsd:anyURI .
 
 cmk:rudolfinum-dvorak-hall-20260521T2000 a mo:Performance ;
-    schema:name "J. J. Ryba: Stabat Mater"^^xsd:string ;
+    schema:name "J. J. Ryba: Stabat Mater" ;
     schema:organizer cmk:hebo ;
     schema:startDate "2026-05-21T20:00:00"^^xsd:dateTime ;
     schema:url "https://www.hebo.fi/tapahtuma/ryba-stabat-mater/"^^xsd:anyURI .
