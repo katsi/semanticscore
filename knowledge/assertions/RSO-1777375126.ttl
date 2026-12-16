@@ -265,7 +265,7 @@ Bruce Broughton: Tuubakonsertto
 Marcel Bitsch: Concertino for bassoon and orchestra
 Alexander Arutjunjan: Trumpet Concerto E flat Major
 Henryk Wieniawski: Polonaise brillante D Major Op. 4
-Charles Gounod: "O Dieu! que de bijoux! .... Ah! je ris de me voir" from Faust"""^^xsd:string ;
+Charles Gounod: "O Dieu! que de bijoux! .... Ah! je ris de me voir" from Faust""" ;
     schema:hasPart cmk:composition-art-is-calling-for-me-i-want-to-be-a-prima-donna-victor-herbert,
         cmk:composition-clarinet-concerto-no-4-e-minor-woo-20-louis-spohr,
         cmk:composition-concertino-for-bassoon-and-orchestra-marcel-bitsch,
@@ -285,7 +285,7 @@ cmk:programme-the-helsinki-music-centre-concert-hall-1747936800 a cmo:Programme 
     cmo:musical-content """Hector Berlioz: Extracts from the opera "The Damnation of Faust"
 Lili Boulanger: Faust and Hélène
 Béla Bartók: Concerto for Orchestra
-Francis Poulenc: Sextet for wind instruments and piano"""^^xsd:string ;
+Francis Poulenc: Sextet for wind instruments and piano""" ;
     schema:hasPart cmk:composition-concerto-for-orchestra-béla-bartók,
         cmk:composition-extracts-from-the-opera-the-damnation-of-faust-hector-berlioz,
         cmk:composition-faust-and-hélène-marie-boulanger,
@@ -298,7 +298,7 @@ cmk:programme-the-helsinki-music-centre-concert-hall-1748368800 a cmo:Programme 
     cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1748368800 ;
     cmo:musical-content """Betsy Jolas: A Little Summer Suite, Finnish premiere
 Jean Sibelius: Violin Concerto D Minor Op. 47
-Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74"""^^xsd:string ;
+Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74""" ;
     schema:hasPart cmk:composition-a-little-summer-suite-finnish-premiere-betsy-jolas,
         cmk:composition-symphony-no-6-b-minor-op-74-pyotr-tchaikovsky,
         cmk:composition-violin-concerto-d-minor-op-47-jean-sibelius .
@@ -310,7 +310,7 @@ cmk:programme-the-helsinki-music-centre-concert-hall-1748455200 a cmo:Programme 
     cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1748455200 ;
     cmo:musical-content """Betsy Jolas: A Little Summer Suite, Finnish premiere
 Jean Sibelius: Violin Concerto D Minor Op. 47
-Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74"""^^xsd:string ;
+Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74""" ;
     schema:hasPart cmk:composition-a-little-summer-suite-finnish-premiere-betsy-jolas,
         cmk:composition-symphony-no-6-b-minor-op-74-pyotr-tchaikovsky,
         cmk:composition-violin-concerto-d-minor-op-47-jean-sibelius .
@@ -322,7 +322,7 @@ cmk:programme-the-helsinki-music-centre-concert-hall-1749146400 a cmo:Programme 
     cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1749146400 ;
     cmo:musical-content """Anton Webern: Sechs Stücken Op. 6
 Hans Abrahamsen: Concerto for Horn and Orchestra
-Gustav Mahler: Symphony No. 1 D Major"""^^xsd:string ;
+Gustav Mahler: Symphony No. 1 D Major""" ;
     schema:hasPart cmk:composition-concerto-for-horn-and-orchestra-hans-abrahamsen,
         cmk:composition-sechs-stücken-op-6-anton-webern,
         cmk:composition-symphony-no-1-d-major-gustav-mahler .
@@ -335,7 +335,7 @@ cmk:programme-the-helsinki-music-centre-paavo-hall-1748714400 a cmo:Programme ;
     cmo:musical-content """Nathan Daughtrey: Burn3
 Aram Khachaturian: Trio
 Astor Piazzolla: Histoire du Tango
-Tytti Arola: New work, world premiere"""^^xsd:string ;
+Tytti Arola: New work, world premiere""" ;
     schema:hasPart cmk:composition-burn3-nathan-daughtrey,
         cmk:composition-histoire-du-tango-astor-piazzolla,
         cmk:composition-new-work-world-premiere-tytti-arola,

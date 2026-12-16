@@ -286,7 +286,7 @@ cmk:megaron-athens-concert-hall a cmo:Venue ;
 cmk:programme-basingstoke-multiple-venues-1776614400 a cmo:Programme ;
     cmo:contains-music-by cmk:edward-elgar ;
     cmo:is-performed-at cmk:basingstoke-multiple-venues-1776614400 ;
-    cmo:musical-content "Elgar - Violin Concerto (performed by Nicola Benedetti)"^^xsd:string ;
+    cmo:musical-content "Elgar - Violin Concerto (performed by Nicola Benedetti)" ;
     schema:hasPart cmk:composition-violin-concerto-performed-by-nicola-benedetti-edward-elgar .
 
 cmk:programme-de-montfort-hall-1778368800 a cmo:Programme ;
@@ -306,7 +306,7 @@ Elgar - Enigma Variations (Theme, IV, XI, VII)
 Ortiz - Papalotes
 Shigihara - Grasswalk from Plants vs. Zombies
 Silvestri - The Avengers (Theme)
-Bizet - Carmen Suite (Les Toreadors)"""^^xsd:string ;
+Bizet - Carmen Suite (Les Toreadors)""" ;
     schema:hasPart cmk:composition-carmen-suite-les-toreadors-georges-bizet,
         cmk:composition-enigma-variations-theme-iv-xi-vii-edward-elgar,
         cmk:composition-grasswalk-from-plants-vs-zombies-laura-shigihara,
@@ -323,7 +323,7 @@ cmk:programme-de-montfort-hall-1778389200 a cmo:Programme ;
     cmo:is-performed-at cmk:de-montfort-hall-1778389200 ;
     cmo:musical-content """Dvořák: Vanda Overture
 Schumann: Cello Concerto
-Brahms: Symphony No. 1"""^^xsd:string ;
+Brahms: Symphony No. 1""" ;
     schema:hasPart cmk:composition-cello-concerto-robert-schumann,
         cmk:composition-symphony-no-1-johannes-brahms,
         cmk:composition-vanda-overture-antonín-dvořák .
@@ -335,7 +335,7 @@ cmk:programme-megaron-athens-concert-hall-1778648200 a cmo:Programme ;
     cmo:is-performed-at cmk:megaron-athens-concert-hall-1778648200 ;
     cmo:musical-content """Dvořák - Vanda Overture
 Schumann - Cello Concerto
-Brahms - Symphony No. 1"""^^xsd:string ;
+Brahms - Symphony No. 1""" ;
     schema:hasPart cmk:composition-cello-concerto-robert-schumann,
         cmk:composition-symphony-no-1-johannes-brahms,
         cmk:composition-vanda-overture-antonín-dvořák .
@@ -347,7 +347,7 @@ cmk:programme-royal-festival-hall-1776689400 a cmo:Programme ;
     cmo:is-performed-at cmk:royal-festival-hall-1776689400 ;
     cmo:musical-content """Elgar - Violin Concerto
 Chaminade - Callirhoë Suite
-Debussy - La Mer"""^^xsd:string ;
+Debussy - La Mer""" ;
     schema:hasPart cmk:composition-callirhoë-suite-cécile-chaminade,
         cmk:composition-la-mer-claude-debussy,
         cmk:composition-violin-concerto-edward-elgar .
@@ -359,7 +359,7 @@ cmk:programme-royal-festival-hall-1776707400 a cmo:Programme ;
     cmo:is-performed-at cmk:royal-festival-hall-1776707400 ;
     cmo:musical-content """Elgar - Violin Concerto
 Chaminade - Callirhoë Suite
-Debussy - La Mer"""^^xsd:string ;
+Debussy - La Mer""" ;
     schema:hasPart cmk:composition-callirhoë-suite-cécile-chaminade,
         cmk:composition-la-mer-claude-debussy,
         cmk:composition-violin-concerto-edward-elgar .
@@ -389,7 +389,7 @@ Bob Dylan – Knockin' on Heaven's Door
 Led Zeppelin – Kashmir
 Vivaldi – 'Summer' from The Four Seasons
 Saint-Saëns – Excerpts from Symphony No. 3, 'Organ'
-Lordi – Hard Rock Hallelujah"""^^xsd:string ;
+Lordi – Hard Rock Hallelujah""" ;
     schema:hasPart cmk:composition-ace-of-spades-motörhead,
         cmk:composition-adagietto-from-symphony-no-5-excerpt-gustav-mahler,
         cmk:composition-allegro-from-symphony-no-10-dmitry-shostakovich,
@@ -414,7 +414,7 @@ cmk:programme-royal-festival-hall-1778453400 a cmo:Programme ;
     cmo:is-performed-at cmk:royal-festival-hall-1778453400 ;
     cmo:musical-content """Dvořák - Vanda Overture
 Schumann - Cello Concerto
-Brahms - Symphony No. 1"""^^xsd:string ;
+Brahms - Symphony No. 1""" ;
     schema:hasPart cmk:composition-cello-concerto-robert-schumann,
         cmk:composition-symphony-no-1-johannes-brahms,
         cmk:composition-vanda-overture-antonín-dvořák .
@@ -423,7 +423,7 @@ cmk:programme-royal-festival-hall-1778475001 a cmo:Programme ;
     cmo:is-performed-at cmk:royal-festival-hall-1778475001 ;
     cmo:musical-content """Cope - Cold Earth
 Rees - I Once Saw The Face Of God
-Drewe - Clap Your Hands"""^^xsd:string ;
+Drewe - Clap Your Hands""" ;
     schema:hasPart cmk:composition-clap-your-hands-drewe,
         cmk:composition-cold-earth-cope,
         cmk:composition-i-once-saw-the-face-of-god-rees .
@@ -435,7 +435,7 @@ cmk:programme-royal-festival-hall-1778481400 a cmo:Programme ;
     cmo:is-performed-at cmk:royal-festival-hall-1778481400 ;
     cmo:musical-content """Dvořák - Vanda Overture
 Schumann - Cello Concerto
-Brahms - Symphony No. 1"""^^xsd:string ;
+Brahms - Symphony No. 1""" ;
     schema:hasPart cmk:composition-cello-concerto-robert-schumann,
         cmk:composition-symphony-no-1-johannes-brahms,
         cmk:composition-vanda-overture-antonín-dvořák .
@@ -447,7 +447,7 @@ cmk:programme-the-anvil-1776647800 a cmo:Programme ;
     cmo:is-performed-at cmk:the-anvil-1776647800 ;
     cmo:musical-content """Elgar - Violin Concerto
 Chaminade - Callirhoë
-Debussy - La Mer"""^^xsd:string ;
+Debussy - La Mer""" ;
     schema:hasPart cmk:composition-callirhoë-cécile-chaminade,
         cmk:composition-la-mer-claude-debussy,
         cmk:composition-violin-concerto-edward-elgar .

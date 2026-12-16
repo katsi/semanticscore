@@ -267,7 +267,7 @@ cmk:programme-barbican-1746918000 a cmo:Programme ;
     cmo:is-performed-at cmk:barbican-1746918000 ;
     cmo:musical-content """Benjamin Britten – Sinfonia da requiem
 Leonard Bernstein – The Age of Anxiety (Symphony No 2) for piano and orchestra
-Pyotr Ilyich Tchaikovsky – Symphony No 6, 'Pathétique'"""^^xsd:string ;
+Pyotr Ilyich Tchaikovsky – Symphony No 6, 'Pathétique'""" ;
     schema:hasPart cmk:composition-sinfonia-da-requiem-benjamin-britten,
         cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky,
         cmk:composition-the-age-of-anxiety-symphony-no-2-for-piano-and-orchestra-leonard-bernstein .
@@ -279,7 +279,7 @@ cmk:programme-barbican-1747504800 a cmo:Programme ;
     cmo:is-performed-at cmk:barbican-1747504800 ;
     cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
 Richard Wagner - Overture: Rienzi
-Richard Strauss - Der Rosenkavalier – Suite"""^^xsd:string ;
+Richard Strauss - Der Rosenkavalier – Suite""" ;
     schema:hasPart cmk:composition-der-rosenkavalier-suite-richard-strauss,
         cmk:composition-overture-rienzi-richard-wagner,
         cmk:composition-piano-concerto-no-3-ludwig-van-beethoven .
@@ -289,7 +289,7 @@ cmk:programme-brighton-dome-1746745800 a cmo:Programme ;
         cmk:pyotr-ilyich-tchaikovsky ;
     cmo:is-performed-at cmk:brighton-dome-1746745800 ;
     cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
-Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'"""^^xsd:string ;
+Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'""" ;
     schema:hasPart cmk:composition-piano-concerto-no-3-ludwig-van-beethoven,
         cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky .
 
@@ -306,7 +306,7 @@ Gene Koshinski - Get It!
 Grażyna Bacewicz - Duets on Folk Themes
 Oscar Navarro - Sevilla from Juego de Ladrones
 Villa-Lobos - Aria from Bachianas Brasileiras No 6 for flute and bassoon
-Holly Harrison - Swoop"""^^xsd:string ;
+Holly Harrison - Swoop""" ;
     schema:hasPart cmk:composition-aria-from-bachianas-brasileiras-no-6-for-flute-and-bassoon-heitor-lobos,
         cmk:composition-duets-on-folk-themes-grażyna-bacewicz,
         cmk:composition-fanfare-for-st-edmundsbury-benjamin-britten,
@@ -326,7 +326,7 @@ Domenico Scarlatti - Sonata in A major K 113
 Frederic Chopin - Ballade No 4 in F minor
 Natalie Beridze - Holy Atoms for piano solo
 Lili Boulanger - D'un vieux jardin and D'un jardin clair from 'Trois Morceaux pour Piano'
-Maurice Ravel - Miroirs"""^^xsd:string ;
+Maurice Ravel - Miroirs""" ;
     schema:hasPart cmk:composition-ballade-no-4-in-f-minor-fryderyk-chopin,
         cmk:composition-d-un-vieux-jardin-and-d-un-jardin-clair-from-trois-morceaux-pour-piano-marie-boulanger,
         cmk:composition-holy-atoms-for-piano-solo-natalia-beridze,
@@ -336,14 +336,14 @@ Maurice Ravel - Miroirs"""^^xsd:string ;
 
 cmk:programme-lso-st-lukes-1747635600 a cmo:Programme ;
     cmo:is-performed-at cmk:lso-st-lukes-1747635600 ;
-    cmo:musical-content "Full programme to be announced."^^xsd:string .
+    cmo:musical-content "Full programme to be announced." .
 
 cmk:programme-saffron-hall-1746835200 a cmo:Programme ;
     cmo:contains-music-by cmk:ludwig-van-beethoven,
         cmk:pyotr-ilyich-tchaikovsky ;
     cmo:is-performed-at cmk:saffron-hall-1746835200 ;
     cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
-Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'"""^^xsd:string ;
+Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'""" ;
     schema:hasPart cmk:composition-piano-concerto-no-3-ludwig-van-beethoven,
         cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky .
 

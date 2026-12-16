@@ -232,7 +232,7 @@ cmk:programme-emperor-and-jupiter a cmo:Programme ;
     cmo:is-performed-at cmk:emperor-and-jupiter ;
     cmo:musical-content """György Kurtág: …quasi una fantasia… op. 27:1
 Ludwig van Beethoven: Piano Concerto no. 5 in E flat major 'Emperor'
-Wolfgang Amadeus Mozart: Symphony no. 41 in C major 'Jupiter'"""^^xsd:string ;
+Wolfgang Amadeus Mozart: Symphony no. 41 in C major 'Jupiter'""" ;
     schema:hasPart cmk:composition-piano-concerto-no-5-in-e-flat-major-emperor-ludwig-van-beethoven,
         cmk:composition-quasi-una-fantasia-op-27-1-györgy-kurtág,
         cmk:composition-symphony-no-41-in-c-major-jupiter-wolfgang-mozart .
@@ -250,7 +250,7 @@ Trad. – Stædelil
 Missy Mazzoli – Quartet for Queen Mab
 Trad. – Shine you no more
 Mari Sainio – Through the waves
-Astor Piazzolla – Libertango"""^^xsd:string ;
+Astor Piazzolla – Libertango""" ;
     schema:hasPart cmk:composition-escalay-waterwheel-hamza-el-din,
         cmk:composition-libertango-astor-piazzolla,
         cmk:composition-polska-from-dorotea-trad,
@@ -262,7 +262,7 @@ Astor Piazzolla – Libertango"""^^xsd:string ;
 cmk:programme-great-greater-mahler a cmo:Programme ;
     cmo:contains-music-by cmk:gustav-mahler ;
     cmo:is-performed-at cmk:great-greater-mahler ;
-    cmo:musical-content "Gustav Mahler: Symphony no. 3 in D minor"^^xsd:string ;
+    cmo:musical-content "Gustav Mahler: Symphony no. 3 in D minor" ;
     schema:hasPart cmk:composition-symphony-no-3-in-d-minor-gustav-mahler .
 
 cmk:programme-may-day-matinee-1 a cmo:Programme ;
@@ -284,7 +284,7 @@ Jaques Brel (arr. Marzi Nyman) - Ne me quitté pas
 Ricardo Mollá - Diamond hands
 Beethoven / Malgoni (arr. Timo Hietala) - Guarda che luna
 Glanzberg Norbert / Henri Content (arr. Marzi Nyman) - Padam, padam
-Trad. / Christian F. Kress - March of the Pori Regiment"""^^xsd:string ;
+Trad. / Christian F. Kress - March of the Pori Regiment""" ;
     schema:hasPart cmk:composition-diamond-hands-ricardo-mollá,
         cmk:composition-ein-tag-wie-gold-max-raabe,
         cmk:composition-guarda-che-luna-beethoven-malgoni-arr-timo-hietala,
@@ -315,7 +315,7 @@ Jaques Brel (arr. Marzi Nyman) - Ne me quitté pas
 Ricardo Mollá - Diamond hands
 Beethoven / Malgoni (arr. Timo Hietala) - Guarda che luna
 Glanzberg Norbert / Henri Content (arr. Marzi Nyman) - Padam, padam
-Trad. / Christian F. Kress - March of the Pori Regiment"""^^xsd:string ;
+Trad. / Christian F. Kress - March of the Pori Regiment""" ;
     schema:hasPart cmk:composition-diamond-hands-ricardo-mollá,
         cmk:composition-ein-tag-wie-gold-max-raabe,
         cmk:composition-guarda-che-luna-beethoven-malgoni-arr-timo-hietala,
@@ -332,7 +332,7 @@ cmk:programme-mother-earth a cmo:Programme ;
         cmk:johannes-brahms ;
     cmo:is-performed-at cmk:mother-earth ;
     cmo:musical-content """Fazil Say: Mother Earth
-Johannes Brahms: Symphony No. 4 in E Minor, Op. 98"""^^xsd:string ;
+Johannes Brahms: Symphony No. 4 in E Minor, Op. 98""" ;
     schema:hasPart cmk:composition-mother-earth-fazıl-say,
         cmk:composition-symphony-no-4-in-e-minor-op-98-johannes-brahms .
 
@@ -345,7 +345,7 @@ cmk:programme-prague-evening a cmo:Programme ;
     cmo:musical-content """Wolfgang Amadeus Mozart: Overture to La clemenza di Tito
 Joseph Haydn: Symphony no. 93 in D major
 Camille Saint-Saëns: Violin Concerto (work title not fully specified)
-Erwin Schulhoff: Five Pieces"""^^xsd:string ;
+Erwin Schulhoff: Five Pieces""" ;
     schema:hasPart cmk:composition-five-pieces-erwin-schulhoff,
         cmk:composition-overture-to-la-clemenza-di-tito-wolfgang-mozart,
         cmk:composition-symphony-no-93-in-d-major-joseph-haydn,
@@ -358,7 +358,7 @@ cmk:programme-spring-paris-0 a cmo:Programme ;
     cmo:is-performed-at cmk:spring-paris-0 ;
     cmo:musical-content """Louise Farrenc: Overture no. 1 in E minor op. 23
 Gabriel Fauré: Pelléas et Mélisande op. 80
-Maurice Ravel: Tzigane"""^^xsd:string ;
+Maurice Ravel: Tzigane""" ;
     schema:hasPart cmk:composition-overture-no-1-in-e-minor-op-23-louise-farrenc,
         cmk:composition-pelléas-et-mélisande-op-80-urbain-fauré,
         cmk:composition-tzigane-maurice-ravel .
@@ -369,7 +369,7 @@ cmk:programme-swansong a cmo:Programme ;
     cmo:is-performed-at cmk:swansong ;
     cmo:musical-content """Arvo Pärt: Swansong
 Arvo Pärt: Adam's Lament
-Dmitri Shostakovich: Symphony No. 15"""^^xsd:string ;
+Dmitri Shostakovich: Symphony No. 15""" ;
     schema:hasPart cmk:composition-adam-s-lament-arvo-pärt,
         cmk:composition-swansong-arvo-pärt,
         cmk:composition-symphony-no-15-dmitry-shostakovich .

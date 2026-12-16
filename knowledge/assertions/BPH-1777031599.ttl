@@ -1,9 +1,7 @@
 @prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
 @prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
 @prefix schema: <https://schema.org/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 cmk:philharmonie-berlin a cmo:ConcertHall ;
-    schema:name "Philharmonie Berlin",
-        "Philharmonie Berlin"^^xsd:string .
+    schema:name "Philharmonie Berlin" .
 

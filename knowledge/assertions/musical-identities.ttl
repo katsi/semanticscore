@@ -3,609 +3,31 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-cmk:actor a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "actor"@en .
-
-cmk:archlutenist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "archlutenist"@en .
-
-cmk:arnold-schoenberg-chor a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "arnold schoenberg chor"@en .
-
-cmk:artistic-planner a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "artistic planner"@en .
-
-cmk:audi-jugendchorakademie a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "audi jugendchorakademie"@en .
-
-cmk:bandoneon a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "bandoneon"@en .
-
-cmk:bandoneon-player a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "bandoneon player"@en .
-
-cmk:baritone-voice a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "baritone voice"@en .
-
-cmk:bass-baritone a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "bass baritone"@en .
-
-cmk:bassoon a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "bassoon"@en .
-
-cmk:bayan-accordion a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "bayan accordion"@en .
-
-cmk:cast a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "cast"@en .
-
-cmk:cello a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "cello"@en .
-
-cmk:chamber-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "chamber ensemble"@en .
-
-cmk:choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir"@en .
-
-cmk:choir-coach a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir coach"@en .
-
-cmk:choir-conductor a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir conductor"@en .
-
-cmk:choir-direction a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir direction"@en .
-
-cmk:choir-director a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir director"@en .
-
-cmk:choir-leader a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir leader"@en .
-
-cmk:choir-master a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir master"@en .
-
-cmk:choir-trainer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choir trainer"@en .
-
-cmk:choirmaster a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choirmaster"@en .
-
-cmk:choreographer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "choreographer"@en .
-
-cmk:chorus-cathedralis-aboensis a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "chorus cathedralis aboensis"@en .
-
-cmk:chorus-master a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "chorus master"@en .
-
-cmk:chorusmaster a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "chorusmaster"@en .
-
-cmk:clarinet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "clarinet"@en .
-
-cmk:collegium-musicum-riga a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "collegium musicum riga"@en .
-
-cmk:coloratura-soprano a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "coloratura soprano"@en .
-
-cmk:conductor-violinist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "conductor violinist"@en .
-
-cmk:costume-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "costume designer"@en .
-
-cmk:counter-tenor a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "counter tenor"@en .
-
-cmk:croatian-baroque-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "croatian baroque ensemble"@en .
-
-cmk:dance-company a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "dance company"@en .
-
-cmk:dancer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "dancer"@en .
-
-cmk:direction a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "direction"@en .
 
 cmk:director a skos:Concept,
         cmo:musical-identity ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "director"@en .
 
-cmk:double-bassist a skos:Concept ;
+cmk:actor a skos:Concept ;
     skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "double bassist"@en .
-
-cmk:dramaturg a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "dramaturg"@en .
-
-cmk:eb-clarinet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "eb clarinet"@en .
-
-cmk:electric-violinist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "electric violinist"@en .
-
-cmk:electronics-performer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "electronics performer"@en .
-
-cmk:ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble"@en .
-
-cmk:ensemble-floridante a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble floridante"@en .
-
-cmk:ensemble-identity a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble identity"@en .
-
-cmk:ensemble-identity-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble identity choir"@en .
-
-cmk:ensemble-identity-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble identity orchestra"@en .
-
-cmk:ensemble-member a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble member"@en .
-
-cmk:ensemble-regence-sonore a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble regence sonore"@en .
-
-cmk:estonian-philharmonic-chamber-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "estonian philharmonic chamber choir"@en .
-
-cmk:finnish-baroque-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "finnish baroque orchestra"@en .
-
-cmk:flute a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "flute"@en .
-
-cmk:french-horn a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "french horn"@en .
-
-cmk:french-hornist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "french hornist"@en .
-
-cmk:georgian-sinfonietta a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "georgian sinfonietta"@en .
-
-cmk:guest a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "guest"@en .
-
-cmk:helmi-consort a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helmi consort"@en .
-
-cmk:helsingin-5-musiikkiluokkien-oppilaita a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin 5 musiikkiluokkien oppilaita"@en .
-
-cmk:helsingin-5-musiikkipainotteisten-luokkien-oppilaita a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin 5 musiikkipainotteisten luokkien oppilaita"@en .
-
-cmk:helsingin-barokkiorkesteri a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin barokkiorkesteri"@en .
-
-cmk:helsingin-kamarikuoro a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin kamarikuoro"@en .
-
-cmk:helsingin-kaupunginorkesteri-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin kaupunginorkesteri ensemble"@en .
-
-cmk:helsingin-konservatorion-nuoret-laulajat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin konservatorion nuoret laulajat"@en .
-
-cmk:helsingin-konservatorion-oppilaita a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsingin konservatorion oppilaita"@en .
-
-cmk:helsinki-baroque-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsinki baroque orchestra"@en .
-
-cmk:helsinki-baroque-orchestra-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsinki baroque orchestra ensemble"@en .
-
-cmk:helsinki-chamber-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsinki chamber choir"@en .
-
-cmk:helsinki-music-centre-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "helsinki music centre choir"@en .
-
-cmk:horn a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "horn"@en .
-
-cmk:hornist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "hornist"@en .
-
-cmk:hortus-musicus-estonia a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "hortus musicus estonia"@en .
-
-cmk:il-suonar-parlante a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "il suonar parlante"@en .
-
-cmk:improvisation-master a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "improvisation master"@en .
-
-cmk:interviewer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "interviewer"@en .
-
-cmk:ita-helsingin-musiikkiopiston-laulajat-ja-puupuhaltajat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ita helsingin musiikkiopiston laulajat ja puupuhaltajat"@en .
-
-cmk:ita-helsingin-musiikkiopiston-pianistit a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ita helsingin musiikkiopiston pianistit"@en .
-
-cmk:ita-helsingin-musiikkiopiston-vaskisoittajat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ita helsingin musiikkiopiston vaskisoittajat"@en .
-
-cmk:itaHelsingin-musiikkiopiston-viulistit-ja-alttoviulistit a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "itaHelsingin musiikkiopiston viulistit ja alttoviulistit"@en .
-
-cmk:itahelsingin-musiikkiopiston-sellistit-ja-kontrabasson-soittajat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "itahelsingin musiikkiopiston sellistit ja kontrabasson soittajat"@en .
-
-cmk:kamarikuoro-kaamos a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "kamarikuoro kaamos"@en .
-
-cmk:kamarikuoro-kampin-laulu a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "kamarikuoro kampin laulu"@en .
-
-cmk:kankarepuiston-ja-merilahden-peruskoulujen-tempo-orkesterit a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "kankarepuiston ja merilahden peruskoulujen tempo orkesterit"@en .
-
-cmk:kapylan-musiikkiopiston-suzuki-viulistit a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "kapylan musiikkiopiston suzuki viulistit"@en .
-
-cmk:key-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "key ensemble"@en .
-
-cmk:kulttuuriosuuskunta-uulu a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "kulttuuriosuuskunta uulu"@en .
-
-cmk:la-mandorle a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "la mandorle"@en .
-
-cmk:lansi-helsingin-musiikkiopiston-oppilaita a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "lansi helsingin musiikkiopiston oppilaita"@en .
-
-cmk:le-concert-de-lhostel-dieu a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "le concert de lhostel dieu"@en .
-
-cmk:le-miroir-de-musique a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "le miroir de musique"@en .
-
-cmk:lecturer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "lecturer"@en .
-
-cmk:lighting-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "lighting designer"@en .
-
-cmk:luoteis-helsingin-musiikkiopiston-jousisoittajat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "luoteis helsingin musiikkiopiston jousisoittajat"@en .
-
-cmk:luoteis-helsingin-musiikkiopiston-pianistit a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "luoteis helsingin musiikkiopiston pianistit"@en .
-
-cmk:mahler-chamber-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "mahler chamber orchestra"@en .
-
-cmk:make-up-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "make up designer"@en .
-
-cmk:mezzosoprano a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "mezzosoprano"@en .
-
-cmk:mieskuoro-laulun-ystavat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "mieskuoro laulun ystavat"@en .
-
-cmk:mikkelin-kaupunginorkesteri a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "mikkelin kaupunginorkesteri"@en .
-
-cmk:moog-player a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "moog player"@en .
-
-cmk:musiikkitalon-kuoro a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "musiikkitalon kuoro"@en .
-
-cmk:oboe a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "oboe"@en .
-
-cmk:orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "orchestra"@en .
-
-cmk:orchestrator a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "orchestrator"@en .
-
-cmk:orfeo-futuro a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "orfeo futuro"@en .
-
-cmk:orfeo-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "orfeo orchestra"@en .
-
-cmk:percussion a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "percussion"@en .
-
-cmk:piano a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "piano"@en .
-
-cmk:piano-duo a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "piano duo"@en .
-
-cmk:pirkanpojat a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "pirkanpojat"@en .
-
-cmk:pori-quartet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "pori quartet"@en .
-
-cmk:purcell-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "purcell choir"@en .
-
-cmk:quartet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "quartet"@en .
-
-cmk:satu-sopanen-martti-manninen-raili-raitala-pekka-louhio a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "satu sopanen martti manninen raili raitala pekka louhio"@en .
-
-cmk:savonlinna-big-band a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "savonlinna big band"@en .
-
-cmk:savonlinna-kvartetti a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "savonlinna kvartetti"@en .
-
-cmk:savonlinnan-orkesteri a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "savonlinnan orkesteri"@en .
-
-cmk:set-and-costume-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "set and costume designer"@en .
-
-cmk:set-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "set designer"@en .
-
-cmk:singer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "singer"@en .
-
-cmk:singer-songwriter a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "singer songwriter"@en .
-
-cmk:soloist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "soloist"@en .
-
-cmk:spira-ensemble a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "spira ensemble"@en .
-
-cmk:stage-director a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "stage director"@en .
-
-cmk:string-quartet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "string quartet"@en .
-
-cmk:suomalainen-barokkiorkesteri a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "suomalainen barokkiorkesteri"@en .
-
-cmk:tampere-opera-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "tampere opera choir"@en .
-
-cmk:tampere-philharmonic-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "tampere philharmonic choir"@en .
-
-cmk:tamperefilharmonia a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "tamperefilharmonia"@en .
-
-cmk:tero-saarinen-company a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "tero saarinen company"@en .
-
-cmk:timpanist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "timpanist"@en .
-
-cmk:turku-conservatory-chamber-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "turku conservatory chamber choir"@en .
-
-cmk:turku-philharmonic-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "turku philharmonic orchestra"@en .
-
-cmk:umo-helsinki-jazz-orchestra a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "umo helsinki jazz orchestra"@en .
-
-cmk:utopia-chamber-choir a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "utopia chamber choir"@en .
-
-cmk:viihdeorkesteri a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "viihdeorkesteri"@en .
-
-cmk:viola a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "viola"@en .
-
-cmk:viola-da-gambist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "viola da gambist"@en .
-
-cmk:violin a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "violin"@en .
-
-cmk:violin-and-conductor a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "violin and conductor"@en .
-
-cmk:violinist-leader a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "violinist leader"@en .
-
-cmk:visual-designer a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "visual designer"@en .
-
-cmk:visualisation-artist a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "visualisation artist"@en .
-
-cmk:visualization a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "visualization"@en .
-
-cmk:vox-armonia a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "vox armonia"@en .
-
-cmk:vox-armonia-quartet a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "vox armonia quartet"@en .
-
-cmk:wranitzky-kapelle a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "wranitzky kapelle"@en .
-
-cmk:zurcher-sing-akademie a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "zurcher sing akademie"@en .
-
-cmo:ensemble-identity-frigg a skos:Concept ;
-    skos:inScheme cmk:musical-identity-scheme ;
-    skos:prefLabel "ensemble identity frigg"@en .
+    skos:prefLabel "actor"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:alto a skos:Concept ;
     skos:broader cmk:vocalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "alto"@en .
+
+cmk:archlutenist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "archlutenist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:arnold-schoenberg-chor a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "arnold schoenberg chor"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:arranger a skos:Concept,
         cmo:musical-identity ;
@@ -619,16 +41,46 @@ cmk:artistic-director a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "artistic director"@en .
 
+cmk:artistic-planner a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "artistic planner"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:audi-jugendchorakademie a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "audi jugendchorakademie"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:bandoneon a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "bandoneon"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:bandoneon-player a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "bandoneon player"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:baritone a skos:Concept,
         cmo:voice-range ;
     skos:broader cmk:vocalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "baritone"@en .
 
+cmk:baritone-voice a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "baritone voice"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:bass a skos:Concept ;
     skos:broader cmk:vocalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "bass"@en .
+
+cmk:bass-baritone a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "bass baritone"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:bassist a skos:Concept,
         cmo:instrumentalist-identity,
@@ -637,12 +89,27 @@ cmk:bassist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "bassist"@en .
 
+cmk:bassoon a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "bassoon"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:bassoonist a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:altLabel "bassoon"@en ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "bassoonist"@en .
+
+cmk:bayan-accordion a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "bayan accordion"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:cast a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "cast"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:cellist a skos:Concept,
         cmo:instrumentalist-identity,
@@ -653,12 +120,102 @@ cmk:cellist a skos:Concept,
     skos:prefLabel "cellist"@en ;
     schema:name "Cellist" .
 
+cmk:cello a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "cello"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:chamber-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "chamber ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-coach a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir coach"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-conductor a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir conductor"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-direction a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir direction"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-director a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir director"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-leader a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir leader"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-master a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir master"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choir-trainer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choir trainer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choirmaster a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choirmaster"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:choreographer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "choreographer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:chorus-cathedralis-aboensis a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "chorus cathedralis aboensis"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:chorus-master a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "chorus master"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:chorusmaster a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "chorusmaster"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:clarinet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "clarinet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:clarinetist a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:altLabel "clarinet"@en ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "clarinetist"@en .
+
+cmk:collegium-musicum-riga a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "collegium musicum riga"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:coloratura-soprano a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "coloratura soprano"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:composer a skos:Concept,
         cmo:musical-identity ;
@@ -674,11 +231,56 @@ cmk:conductor a skos:Concept,
     skos:prefLabel "conductor"@en ;
     schema:name "Conductor" .
 
+cmk:conductor-violinist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "conductor violinist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:costume-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "costume designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:counter-tenor a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "counter tenor"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:countertenor a skos:Concept,
         cmo:voice-range ;
     skos:broader cmk:vocalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "countertenor"@en .
+
+cmk:croatian-baroque-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "croatian baroque ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:dance-company a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "dance company"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:dancer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "dancer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:direction a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "direction"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:double-bassist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "double bassist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:dramaturg a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "dramaturg"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:drummer a skos:Concept,
         cmo:instrumentalist-identity,
@@ -687,16 +289,76 @@ cmk:drummer a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "drummer"@en .
 
+cmk:eb-clarinet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "eb clarinet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:educator a skos:Concept,
         cmo:musical-identity ;
     skos:broader cmk:producer ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "educator"@en .
 
+cmk:electric-violinist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "electric violinist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:electronics-performer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "electronics performer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-floridante a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble floridante"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-identity a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble identity"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-identity-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble identity choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-identity-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble identity orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-member a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble member"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ensemble-regence-sonore a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble regence sonore"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:estonian-philharmonic-chamber-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "estonian philharmonic chamber choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:fidel-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "fidel player"@en .
+
+cmk:finnish-baroque-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "finnish baroque orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:flautist a skos:Concept,
         cmo:instrumentalist-identity ;
@@ -705,6 +367,11 @@ cmk:flautist a skos:Concept,
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "flautist"@en .
+
+cmk:flute a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "flute"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:flutist a skos:Concept ;
     skos:broader cmk:instrumentalist ;
@@ -720,6 +387,26 @@ cmk:fortepiano a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "fortepiano"@en .
+
+cmk:french-horn a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "french horn"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:french-hornist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "french hornist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:georgian-sinfonietta a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "georgian sinfonietta"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:guest a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "guest"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:guitarist a skos:Concept,
         cmo:instrumentalist-identity,
@@ -738,6 +425,71 @@ cmk:harpsichordist a skos:Concept ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "harpsichordist"@en .
 
+cmk:helmi-consort a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helmi consort"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-5-musiikkiluokkien-oppilaita a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin 5 musiikkiluokkien oppilaita"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-5-musiikkipainotteisten-luokkien-oppilaita a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin 5 musiikkipainotteisten luokkien oppilaita"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-barokkiorkesteri a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin barokkiorkesteri"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-kamarikuoro a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin kamarikuoro"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-kaupunginorkesteri-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin kaupunginorkesteri ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-konservatorion-nuoret-laulajat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin konservatorion nuoret laulajat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsingin-konservatorion-oppilaita a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsingin konservatorion oppilaita"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsinki-baroque-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsinki baroque orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsinki-baroque-orchestra-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsinki baroque orchestra ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsinki-chamber-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsinki chamber choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:helsinki-music-centre-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "helsinki music centre choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:horn a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "horn"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:horn-player a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:altLabel "french horn"@en,
@@ -746,11 +498,31 @@ cmk:horn-player a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "horn player"@en .
 
+cmk:hornist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "hornist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:hortus-musicus-estonia a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "hortus musicus estonia"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:host a skos:Concept,
         cmo:musical-identity ;
     skos:broader cmk:performer ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "host"@en .
+
+cmk:il-suonar-parlante a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "il suonar parlante"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:improvisation-master a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "improvisation master"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:interpreter a skos:Concept,
         cmo:musical-identity ;
@@ -758,16 +530,71 @@ cmk:interpreter a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "interpreter"@en .
 
+cmk:interviewer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "interviewer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ita-helsingin-musiikkiopiston-laulajat-ja-puupuhaltajat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ita helsingin musiikkiopiston laulajat ja puupuhaltajat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ita-helsingin-musiikkiopiston-pianistit a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ita helsingin musiikkiopiston pianistit"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:ita-helsingin-musiikkiopiston-vaskisoittajat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ita helsingin musiikkiopiston vaskisoittajat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:itaHelsingin-musiikkiopiston-viulistit-ja-alttoviulistit a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "itaHelsingin musiikkiopiston viulistit ja alttoviulistit"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:itahelsingin-musiikkiopiston-sellistit-ja-kontrabasson-soittajat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "itahelsingin musiikkiopiston sellistit ja kontrabasson soittajat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:journalist a skos:Concept,
         cmo:musical-identity ;
     skos:broader cmk:writer ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "journalist"@en .
 
+cmk:kamarikuoro-kaamos a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "kamarikuoro kaamos"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:kamarikuoro-kampin-laulu a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "kamarikuoro kampin laulu"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:kankarepuiston-ja-merilahden-peruskoulujen-tempo-orkesterit a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "kankarepuiston ja merilahden peruskoulujen tempo orkesterit"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:kantele-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "kantele player"@en .
+
+cmk:kapylan-musiikkiopiston-suzuki-viulistit a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "kapylan musiikkiopiston suzuki viulistit"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:key-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "key ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:keyboardist a skos:Concept,
         cmo:instrumentalist-identity ;
@@ -775,10 +602,65 @@ cmk:keyboardist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "keyboardist"@en .
 
+cmk:kulttuuriosuuskunta-uulu a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "kulttuuriosuuskunta uulu"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:la-mandorle a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "la mandorle"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:lansi-helsingin-musiikkiopiston-oppilaita a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "lansi helsingin musiikkiopiston oppilaita"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:le-concert-de-lhostel-dieu a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "le concert de lhostel dieu"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:le-miroir-de-musique a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "le miroir de musique"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:lecturer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "lecturer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:lighting-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "lighting designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:luoteis-helsingin-musiikkiopiston-jousisoittajat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "luoteis helsingin musiikkiopiston jousisoittajat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:luoteis-helsingin-musiikkiopiston-pianistit a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "luoteis helsingin musiikkiopiston pianistit"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:lutenist a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "lutenist"@en .
+
+cmk:mahler-chamber-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "mahler chamber orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:make-up-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "make up designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:mezzo-soprano a skos:Concept,
         cmo:voice-range ;
@@ -786,10 +668,35 @@ cmk:mezzo-soprano a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "mezzo-soprano"@en .
 
+cmk:mezzosoprano a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "mezzosoprano"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:mieskuoro-laulun-ystavat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "mieskuoro laulun ystavat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:mikkelin-kaupunginorkesteri a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "mikkelin kaupunginorkesteri"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:moog-player a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "moog player"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:mridangam-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "mridangam player"@en .
+
+cmk:musiikkitalon-kuoro a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "musiikkitalon kuoro"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:narrator a skos:Concept,
         cmo:musical-identity ;
@@ -798,6 +705,11 @@ cmk:narrator a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "narrator"@en .
 
+cmk:oboe a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "oboe"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:oboist a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:altLabel "oboe"@en ;
@@ -805,12 +717,37 @@ cmk:oboist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "oboist"@en .
 
+cmk:orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:orchestrator a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "orchestrator"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:orfeo-futuro a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "orfeo futuro"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:orfeo-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "orfeo orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:organist a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "organist"@en ;
-    schema:name "Organist"^^xsd:string .
+    schema:name "Organist" .
+
+cmk:percussion a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "percussion"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:percussionist a skos:Concept,
         cmo:instrumentalist-identity ;
@@ -827,11 +764,41 @@ cmk:pianist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "pianist"@en .
 
+cmk:piano a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "piano"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:piano-duo a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "piano duo"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:pirkanpojat a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "pirkanpojat"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:pori-quartet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "pori quartet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:presenter a skos:Concept,
         cmo:musical-identity ;
     skos:broader cmk:performer ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "presenter"@en .
+
+cmk:purcell-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "purcell choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:quartet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "quartet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:recorder-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
@@ -843,11 +810,56 @@ cmk:recorder-traverso a skos:Concept ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "recorder traverso"@en .
 
+cmk:satu-sopanen-martti-manninen-raili-raitala-pekka-louhio a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "satu sopanen martti manninen raili raitala pekka louhio"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:savonlinna-big-band a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "savonlinna big band"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:savonlinna-kvartetti a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "savonlinna kvartetti"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:savonlinnan-orkesteri a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "savonlinnan orkesteri"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:saxophonist a skos:Concept,
         cmo:instrumentalist-identity ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "saxophonist"@en .
+
+cmk:set-and-costume-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "set and costume designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:set-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "set designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:singer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "singer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:singer-songwriter a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "singer songwriter"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:soloist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "soloist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:soprano a skos:Concept,
         cmo:voice-range ;
@@ -855,16 +867,61 @@ cmk:soprano a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "soprano"@en .
 
+cmk:spira-ensemble a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "spira ensemble"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:stage-director a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "stage director"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:string-quartet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "string quartet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:suomalainen-barokkiorkesteri a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "suomalainen barokkiorkesteri"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:tampere-opera-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "tampere opera choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:tampere-philharmonic-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "tampere philharmonic choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:tamperefilharmonia a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "tamperefilharmonia"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:tenor a skos:Concept,
         cmo:voice-range ;
     skos:broader cmk:vocalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "tenor"@en .
 
+cmk:tero-saarinen-company a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "tero saarinen company"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:theorbist a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "theorbist"@en .
+
+cmk:timpanist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "timpanist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:traverso a skos:Concept ;
     skos:broader cmk:instrumentalist ;
@@ -896,15 +953,60 @@ cmk:tubist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "tubist"@en .
 
+cmk:turku-conservatory-chamber-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "turku conservatory chamber choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:turku-philharmonic-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "turku philharmonic orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:umo-helsinki-jazz-orchestra a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "umo helsinki jazz orchestra"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:utopia-chamber-choir a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "utopia chamber choir"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:viihdeorkesteri a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "viihdeorkesteri"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:viola a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "viola"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:viola-da-gamba-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "viola da gamba player"@en .
 
+cmk:viola-da-gambist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "viola da gambist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
 cmk:viola-darco-player a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "viola darco player"@en .
+
+cmk:violin a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "violin"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:violin-and-conductor a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "violin and conductor"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:violinist a skos:Concept,
         cmo:instrumentalist-identity,
@@ -915,6 +1017,11 @@ cmk:violinist a skos:Concept,
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "violinist"@en ;
     schema:name "Violinist" .
+
+cmk:violinist-leader a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "violinist leader"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:violist a skos:Concept,
         cmo:instrumentalist-identity ;
@@ -927,6 +1034,46 @@ cmk:violist-da-gamba a skos:Concept ;
     skos:broader cmk:instrumentalist ;
     skos:inScheme cmk:musical-identity-scheme ;
     skos:prefLabel "violist da gamba"@en .
+
+cmk:visual-designer a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "visual designer"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:visualisation-artist a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "visualisation artist"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:visualization a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "visualization"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:vox-armonia a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "vox armonia"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:vox-armonia-quartet a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "vox armonia quartet"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:wranitzky-kapelle a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "wranitzky kapelle"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmk:zurcher-sing-akademie a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "zurcher sing akademie"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
+
+cmo:ensemble-identity-frigg a skos:Concept ;
+    skos:inScheme cmk:musical-identity-scheme ;
+    skos:prefLabel "ensemble identity frigg"@en ;
+    skos:topConceptOf cmk:musical-identity-scheme .
 
 cmk:writer a skos:Concept,
         cmo:musical-identity ;
@@ -1025,5 +1172,153 @@ cmk:instrumentalist a skos:Concept,
     skos:prefLabel "instrumentalist"@en .
 
 cmk:musical-identity-scheme a skos:ConceptScheme ;
+    skos:hasTopConcept cmk:actor,
+        cmk:archlutenist,
+        cmk:arnold-schoenberg-chor,
+        cmk:artistic-planner,
+        cmk:audi-jugendchorakademie,
+        cmk:bandoneon,
+        cmk:bandoneon-player,
+        cmk:baritone-voice,
+        cmk:bass-baritone,
+        cmk:bassoon,
+        cmk:bayan-accordion,
+        cmk:cast,
+        cmk:cello,
+        cmk:chamber-ensemble,
+        cmk:choir,
+        cmk:choir-coach,
+        cmk:choir-conductor,
+        cmk:choir-direction,
+        cmk:choir-director,
+        cmk:choir-leader,
+        cmk:choir-master,
+        cmk:choir-trainer,
+        cmk:choirmaster,
+        cmk:choreographer,
+        cmk:chorus-cathedralis-aboensis,
+        cmk:chorus-master,
+        cmk:chorusmaster,
+        cmk:clarinet,
+        cmk:collegium-musicum-riga,
+        cmk:coloratura-soprano,
+        cmk:conductor-violinist,
+        cmk:costume-designer,
+        cmk:counter-tenor,
+        cmk:croatian-baroque-ensemble,
+        cmk:dance-company,
+        cmk:dancer,
+        cmk:direction,
+        cmk:double-bassist,
+        cmk:dramaturg,
+        cmk:eb-clarinet,
+        cmk:electric-violinist,
+        cmk:electronics-performer,
+        cmk:ensemble,
+        cmk:ensemble-floridante,
+        cmk:ensemble-identity,
+        cmk:ensemble-identity-choir,
+        cmk:ensemble-identity-orchestra,
+        cmk:ensemble-member,
+        cmk:ensemble-regence-sonore,
+        cmk:estonian-philharmonic-chamber-choir,
+        cmk:finnish-baroque-orchestra,
+        cmk:flute,
+        cmk:french-horn,
+        cmk:french-hornist,
+        cmk:georgian-sinfonietta,
+        cmk:guest,
+        cmk:helmi-consort,
+        cmk:helsingin-5-musiikkiluokkien-oppilaita,
+        cmk:helsingin-5-musiikkipainotteisten-luokkien-oppilaita,
+        cmk:helsingin-barokkiorkesteri,
+        cmk:helsingin-kamarikuoro,
+        cmk:helsingin-kaupunginorkesteri-ensemble,
+        cmk:helsingin-konservatorion-nuoret-laulajat,
+        cmk:helsingin-konservatorion-oppilaita,
+        cmk:helsinki-baroque-orchestra,
+        cmk:helsinki-baroque-orchestra-ensemble,
+        cmk:helsinki-chamber-choir,
+        cmk:helsinki-music-centre-choir,
+        cmk:horn,
+        cmk:hornist,
+        cmk:hortus-musicus-estonia,
+        cmk:il-suonar-parlante,
+        cmk:improvisation-master,
+        cmk:interviewer,
+        cmk:ita-helsingin-musiikkiopiston-laulajat-ja-puupuhaltajat,
+        cmk:ita-helsingin-musiikkiopiston-pianistit,
+        cmk:ita-helsingin-musiikkiopiston-vaskisoittajat,
+        cmk:itaHelsingin-musiikkiopiston-viulistit-ja-alttoviulistit,
+        cmk:itahelsingin-musiikkiopiston-sellistit-ja-kontrabasson-soittajat,
+        cmk:kamarikuoro-kaamos,
+        cmk:kamarikuoro-kampin-laulu,
+        cmk:kankarepuiston-ja-merilahden-peruskoulujen-tempo-orkesterit,
+        cmk:kapylan-musiikkiopiston-suzuki-viulistit,
+        cmk:key-ensemble,
+        cmk:kulttuuriosuuskunta-uulu,
+        cmk:la-mandorle,
+        cmk:lansi-helsingin-musiikkiopiston-oppilaita,
+        cmk:le-concert-de-lhostel-dieu,
+        cmk:le-miroir-de-musique,
+        cmk:lecturer,
+        cmk:lighting-designer,
+        cmk:luoteis-helsingin-musiikkiopiston-jousisoittajat,
+        cmk:luoteis-helsingin-musiikkiopiston-pianistit,
+        cmk:mahler-chamber-orchestra,
+        cmk:make-up-designer,
+        cmk:mezzosoprano,
+        cmk:mieskuoro-laulun-ystavat,
+        cmk:mikkelin-kaupunginorkesteri,
+        cmk:moog-player,
+        cmk:musiikkitalon-kuoro,
+        cmk:oboe,
+        cmk:orchestra,
+        cmk:orchestrator,
+        cmk:orfeo-futuro,
+        cmk:orfeo-orchestra,
+        cmk:percussion,
+        cmk:piano,
+        cmk:piano-duo,
+        cmk:pirkanpojat,
+        cmk:pori-quartet,
+        cmk:purcell-choir,
+        cmk:quartet,
+        cmk:satu-sopanen-martti-manninen-raili-raitala-pekka-louhio,
+        cmk:savonlinna-big-band,
+        cmk:savonlinna-kvartetti,
+        cmk:savonlinnan-orkesteri,
+        cmk:set-and-costume-designer,
+        cmk:set-designer,
+        cmk:singer,
+        cmk:singer-songwriter,
+        cmk:soloist,
+        cmk:spira-ensemble,
+        cmk:stage-director,
+        cmk:string-quartet,
+        cmk:suomalainen-barokkiorkesteri,
+        cmk:tampere-opera-choir,
+        cmk:tampere-philharmonic-choir,
+        cmk:tamperefilharmonia,
+        cmk:tero-saarinen-company,
+        cmk:timpanist,
+        cmk:turku-conservatory-chamber-choir,
+        cmk:turku-philharmonic-orchestra,
+        cmk:umo-helsinki-jazz-orchestra,
+        cmk:utopia-chamber-choir,
+        cmk:viihdeorkesteri,
+        cmk:viola,
+        cmk:viola-da-gambist,
+        cmk:violin,
+        cmk:violin-and-conductor,
+        cmk:violinist-leader,
+        cmk:visual-designer,
+        cmk:visualisation-artist,
+        cmk:visualization,
+        cmk:vox-armonia,
+        cmk:vox-armonia-quartet,
+        cmk:wranitzky-kapelle,
+        cmk:zurcher-sing-akademie,
+        cmo:ensemble-identity-frigg ;
     schema:name "Musical Identities" .
 
