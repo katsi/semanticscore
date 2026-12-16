@@ -1,0 +1,415 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:einari-jarvinen a foaf:Person ;
+    foaf:familyName "Järvinen" ;
+    foaf:firstName "Einari" ;
+    cmo:known-as-a cmk:tubist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:else-lipasti a foaf:Person ;
+    foaf:familyName "Lipasti" ;
+    foaf:firstName "Else" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:emilia-hoving a foaf:Person ;
+    foaf:familyName "Hoving" ;
+    foaf:firstName "Emilia" ;
+    cmo:conducts-in cmk:the-helsinki-music-centre-concert-hall-1747159200 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:fanny-soderstrom a foaf:Person ;
+    foaf:familyName "Söderström" ;
+    foaf:firstName "Fanny" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-paavo-hall-1748714400 .
+
+cmk:fatima-boix-canto a foaf:Person ;
+    foaf:familyName "Boix Cantó" ;
+    foaf:firstName "Fàtima" ;
+    cmo:known-as-a cmk:clarinetist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:hanna-hasu a foaf:Person ;
+    foaf:familyName "Hasu" ;
+    foaf:firstName "Hanna" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:helmi-lilja-lindholm a foaf:Person ;
+    foaf:familyName "Lindholm" ;
+    foaf:firstName "Helmi-Lilja" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:jingjing-xu a foaf:Person ;
+    foaf:familyName "Xu" ;
+    foaf:firstName "Jingjing" ;
+    cmo:known-as-a cmk:mezzo-soprano ;
+    cmo:sings-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:jino-pievilainen a foaf:Person ;
+    foaf:familyName "Pieviläinen" ;
+    foaf:firstName "Jino" ;
+    cmo:known-as-a cmk:clarinetist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:joana-carneiro a foaf:Person ;
+    foaf:familyName "Carneiro" ;
+    foaf:firstName "Joana" ;
+    cmo:conducts-in cmk:the-helsinki-music-centre-concert-hall-1747936800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:jouko-laivuori a foaf:Person ;
+    foaf:familyName "Laivuori" ;
+    foaf:firstName "Jouko" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:kaisa-kortelainen a foaf:Person ;
+    foaf:familyName "Kortelainen" ;
+    foaf:firstName "Kaisa" ;
+    cmo:known-as-a cmk:flautist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:kristianna-woller a foaf:Person ;
+    foaf:familyName "Woller" ;
+    foaf:firstName "Kristianna" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:leigh-melrose a foaf:Person ;
+    foaf:familyName "Melrose" ;
+    foaf:firstName "Leigh" ;
+    cmo:known-as-a cmk:baritone ;
+    cmo:sings-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:nicholas-collon a foaf:Person ;
+    foaf:familyName "Collon" ;
+    foaf:firstName "Nicholas" ;
+    cmo:conducts-in cmk:the-helsinki-music-centre-concert-hall-1748368800,
+        cmk:the-helsinki-music-centre-concert-hall-1748455200,
+        cmk:the-helsinki-music-centre-concert-hall-1749146400 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:olivia-mikkonen a foaf:Person ;
+    foaf:familyName "Mikkonen" ;
+    foaf:firstName "Olivia" ;
+    cmo:known-as-a cmk:flautist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:pavel-cernoch a foaf:Person ;
+    foaf:familyName "Cernoch" ;
+    foaf:firstName "Pavel" ;
+    cmo:known-as-a cmk:tenor ;
+    cmo:sings-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:pekko-aakko a foaf:Person ;
+    foaf:familyName "Aakko" ;
+    foaf:firstName "Pekko" ;
+    cmo:known-as-a cmk:bassoonist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:stefan-dohr a foaf:Person ;
+    foaf:familyName "Dohr" ;
+    foaf:firstName "Stefan" ;
+    cmo:known-as-a cmk:horn-player ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1749146400 .
+
+cmk:the-helsinki-music-centre-concert-hall a cmo:ConcertHall ;
+    rdfs:label "The Helsinki Music Centre, Concert Hall" .
+
+cmk:the-helsinki-music-centre-paavo-hall a cmo:ConcertHall ;
+    rdfs:label "The Helsinki Music Centre, Paavo Hall" .
+
+cmk:tomas-nunez a foaf:Person ;
+    foaf:familyName "Nuñez" ;
+    foaf:firstName "Tomas" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-paavo-hall-1748714400 .
+
+cmk:tommi-hyytinen a foaf:Person ;
+    foaf:familyName "Hyytinen" ;
+    foaf:firstName "Tommi" ;
+    cmo:known-as-a cmk:horn-player ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:tuukka-vihtkari a foaf:Person ;
+    foaf:familyName "Vihtkari" ;
+    foaf:firstName "Tuukka" ;
+    cmo:known-as-a cmk:bassoonist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747936800 .
+
+cmk:tuuli-talvitie a foaf:Person ;
+    foaf:familyName "Talvitie" ;
+    foaf:firstName "Tuuli" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-paavo-hall-1748714400 .
+
+cmk:viggo-sundqvist a foaf:Person ;
+    foaf:familyName "Sundqvist" ;
+    foaf:firstName "Viggo" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:vilma-tikkanen a foaf:Person ;
+    foaf:familyName "Tikkanen" ;
+    foaf:firstName "Vilma" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:the-helsinki-music-centre-concert-hall-1747159200 .
+
+cmk:composition-art-is-calling-for-me-i-want-to-be-a-prima-donna-victor-herbert a schema:MusicComposition ;
+    schema:composer cmk:victor-herbert ;
+    schema:name "Art Is Calling for Me (I Want to Be a Prima Donna)" .
+
+cmk:composition-burn3-nathan-daughtrey a schema:MusicComposition ;
+    schema:composer cmk:nathan-daughtrey ;
+    schema:name "Burn3" .
+
+cmk:composition-clarinet-concerto-no-4-e-minor-woo-20-louis-spohr a schema:MusicComposition ;
+    schema:composer cmk:louis-spohr ;
+    schema:name "Clarinet Concerto No. 4 E Minor WoO 20" .
+
+cmk:composition-concertino-for-bassoon-and-orchestra-marcel-bitsch a schema:MusicComposition ;
+    schema:composer cmk:marcel-bitsch ;
+    schema:name "Concertino for bassoon and orchestra" .
+
+cmk:composition-concerto-for-horn-and-orchestra-hans-abrahamsen a schema:MusicComposition ;
+    schema:composer cmk:hans-abrahamsen ;
+    schema:name "Concerto for Horn and Orchestra" .
+
+cmk:composition-concerto-for-orchestra-béla-bartók a schema:MusicComposition ;
+    schema:composer cmk:béla-bartók ;
+    schema:name "Concerto for Orchestra" .
+
+cmk:composition-concerto-for-two-violins-d-minor-bwv-1043-sebastian-bach a schema:MusicComposition ;
+    schema:composer cmk:johann-sebastian-bach ;
+    schema:name "Concerto for two violins D Minor BWV 1043" .
+
+cmk:composition-extracts-from-the-opera-the-damnation-of-faust-hector-berlioz a schema:MusicComposition ;
+    schema:composer cmk:hector-berlioz ;
+    schema:name "Extracts from the opera \"The Damnation of Faust\"" .
+
+cmk:composition-fantaisie-for-flute-and-orchestra-georges-hüe a schema:MusicComposition ;
+    schema:composer cmk:georges-hüe ;
+    schema:name "Fantaisie for flute and orchestra" .
+
+cmk:composition-faust-and-hélène-marie-boulanger a schema:MusicComposition ;
+    schema:composer cmk:lili-boulanger ;
+    schema:name "Faust and Hélène" .
+
+cmk:composition-histoire-du-tango-astor-piazzolla a schema:MusicComposition ;
+    schema:composer cmk:astor-piazzolla ;
+    schema:name "Histoire du Tango" .
+
+cmk:composition-new-work-world-premiere-tytti-arola a schema:MusicComposition ;
+    schema:name "New work, world premiere" .
+
+cmk:composition-o-dieu-que-de-bijoux-ah-je-ris-de-me-voir-from-faust-charles-françois-gounod a schema:MusicComposition ;
+    schema:composer cmk:charles-françois-gounod ;
+    schema:name "\"O Dieu! que de bijoux! .... Ah! je ris de me voir\" from Faust" .
+
+cmk:composition-polonaise-brillante-d-major-op-4-henryk-wieniawski a schema:MusicComposition ;
+    schema:composer cmk:henryk-wieniawski ;
+    schema:name "Polonaise brillante D Major Op. 4" .
+
+cmk:composition-sechs-stücken-op-6-anton-webern a schema:MusicComposition ;
+    schema:composer cmk:anton-webern ;
+    schema:name "Sechs Stücken Op. 6" .
+
+cmk:composition-sextet-for-wind-instruments-and-piano-francis-poulenc a schema:MusicComposition ;
+    schema:composer cmk:francis-poulenc ;
+    schema:name "Sextet for wind instruments and piano" .
+
+cmk:composition-symphony-no-1-d-major-gustav-mahler a schema:MusicComposition ;
+    schema:composer cmk:gustav-mahler ;
+    schema:name "Symphony No. 1 D Major" .
+
+cmk:composition-trio-aram-khachaturian a schema:MusicComposition ;
+    schema:name "Trio" .
+
+cmk:composition-trumpet-concerto-e-flat-major-alexander-arutjunjan a schema:MusicComposition ;
+    schema:name "Trumpet Concerto E flat Major" .
+
+cmk:composition-tuubakonsertto-bruce-broughton a schema:MusicComposition ;
+    schema:composer cmk:bruce-broughton ;
+    schema:name "Tuubakonsertto" .
+
+cmk:paavo-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:helsinki-music-centre ;
+    schema:name "Paavo Hall" .
+
+cmk:programme-the-helsinki-music-centre-concert-hall-1747159200 a cmo:Programme ;
+    cmo:contains-music-by cmk:alexander-arutiunian,
+        cmk:bruce-broughton,
+        cmk:charles-françois-gounod,
+        cmk:georges-hüe,
+        cmk:henryk-wieniawski,
+        cmk:johann-sebastian-bach,
+        cmk:louis-spohr,
+        cmk:marcel-bitsch,
+        cmk:victor-herbert ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1747159200 ;
+    cmo:musical-content """J.S. Bach: Concerto for two violins D Minor BWV 1043
+Louis Spohr: Clarinet Concerto No. 4 E Minor WoO 20
+Georges Hüe: Fantaisie for flute and orchestra
+Victor Herbert (arr. Jerome Cohen): Art Is Calling for Me (I Want to Be a Prima Donna)
+Bruce Broughton: Tuubakonsertto
+Marcel Bitsch: Concertino for bassoon and orchestra
+Alexander Arutjunjan: Trumpet Concerto E flat Major
+Henryk Wieniawski: Polonaise brillante D Major Op. 4
+Charles Gounod: "O Dieu! que de bijoux! .... Ah! je ris de me voir" from Faust"""^^xsd:string ;
+    schema:hasPart cmk:composition-art-is-calling-for-me-i-want-to-be-a-prima-donna-victor-herbert,
+        cmk:composition-clarinet-concerto-no-4-e-minor-woo-20-louis-spohr,
+        cmk:composition-concertino-for-bassoon-and-orchestra-marcel-bitsch,
+        cmk:composition-concerto-for-two-violins-d-minor-bwv-1043-sebastian-bach,
+        cmk:composition-fantaisie-for-flute-and-orchestra-georges-hüe,
+        cmk:composition-o-dieu-que-de-bijoux-ah-je-ris-de-me-voir-from-faust-charles-françois-gounod,
+        cmk:composition-polonaise-brillante-d-major-op-4-henryk-wieniawski,
+        cmk:composition-trumpet-concerto-e-flat-major-alexander-arutjunjan,
+        cmk:composition-tuubakonsertto-bruce-broughton .
+
+cmk:programme-the-helsinki-music-centre-concert-hall-1747936800 a cmo:Programme ;
+    cmo:contains-music-by cmk:béla-bartók,
+        cmk:francis-poulenc,
+        cmk:hector-berlioz,
+        cmk:lili-boulanger ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1747936800 ;
+    cmo:musical-content """Hector Berlioz: Extracts from the opera "The Damnation of Faust"
+Lili Boulanger: Faust and Hélène
+Béla Bartók: Concerto for Orchestra
+Francis Poulenc: Sextet for wind instruments and piano"""^^xsd:string ;
+    schema:hasPart cmk:composition-concerto-for-orchestra-béla-bartók,
+        cmk:composition-extracts-from-the-opera-the-damnation-of-faust-hector-berlioz,
+        cmk:composition-faust-and-hélène-marie-boulanger,
+        cmk:composition-sextet-for-wind-instruments-and-piano-francis-poulenc .
+
+cmk:programme-the-helsinki-music-centre-concert-hall-1748368800 a cmo:Programme ;
+    cmo:contains-music-by cmk:betsy-jolas,
+        cmk:jean-sibelius,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1748368800 ;
+    cmo:musical-content """Betsy Jolas: A Little Summer Suite, Finnish premiere
+Jean Sibelius: Violin Concerto D Minor Op. 47
+Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74"""^^xsd:string ;
+    schema:hasPart cmk:composition-a-little-summer-suite-finnish-premiere-betsy-jolas,
+        cmk:composition-symphony-no-6-b-minor-op-74-pyotr-tchaikovsky,
+        cmk:composition-violin-concerto-d-minor-op-47-jean-sibelius .
+
+cmk:programme-the-helsinki-music-centre-concert-hall-1748455200 a cmo:Programme ;
+    cmo:contains-music-by cmk:betsy-jolas,
+        cmk:jean-sibelius,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1748455200 ;
+    cmo:musical-content """Betsy Jolas: A Little Summer Suite, Finnish premiere
+Jean Sibelius: Violin Concerto D Minor Op. 47
+Pyotr Tchaikovsky: Symphony No. 6 B Minor Op. 74"""^^xsd:string ;
+    schema:hasPart cmk:composition-a-little-summer-suite-finnish-premiere-betsy-jolas,
+        cmk:composition-symphony-no-6-b-minor-op-74-pyotr-tchaikovsky,
+        cmk:composition-violin-concerto-d-minor-op-47-jean-sibelius .
+
+cmk:programme-the-helsinki-music-centre-concert-hall-1749146400 a cmo:Programme ;
+    cmo:contains-music-by cmk:anton-webern,
+        cmk:gustav-mahler,
+        cmk:hans-abrahamsen ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-concert-hall-1749146400 ;
+    cmo:musical-content """Anton Webern: Sechs Stücken Op. 6
+Hans Abrahamsen: Concerto for Horn and Orchestra
+Gustav Mahler: Symphony No. 1 D Major"""^^xsd:string ;
+    schema:hasPart cmk:composition-concerto-for-horn-and-orchestra-hans-abrahamsen,
+        cmk:composition-sechs-stücken-op-6-anton-webern,
+        cmk:composition-symphony-no-1-d-major-gustav-mahler .
+
+cmk:programme-the-helsinki-music-centre-paavo-hall-1748714400 a cmo:Programme ;
+    cmo:contains-music-by cmk:aram-khachatryan,
+        cmk:astor-piazzolla,
+        cmk:nathan-daughtrey ;
+    cmo:is-performed-at cmk:the-helsinki-music-centre-paavo-hall-1748714400 ;
+    cmo:musical-content """Nathan Daughtrey: Burn3
+Aram Khachaturian: Trio
+Astor Piazzolla: Histoire du Tango
+Tytti Arola: New work, world premiere"""^^xsd:string ;
+    schema:hasPart cmk:composition-burn3-nathan-daughtrey,
+        cmk:composition-histoire-du-tango-astor-piazzolla,
+        cmk:composition-new-work-world-premiere-tytti-arola,
+        cmk:composition-trio-aram-khachaturian .
+
+cmk:composition-a-little-summer-suite-finnish-premiere-betsy-jolas a schema:MusicComposition ;
+    schema:composer cmk:betsy-jolas ;
+    schema:name "A Little Summer Suite, Finnish premiere" .
+
+cmk:composition-symphony-no-6-b-minor-op-74-pyotr-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Symphony No. 6 B Minor Op. 74" .
+
+cmk:composition-violin-concerto-d-minor-op-47-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:name "Violin Concerto D Minor Op. 47" .
+
+cmk:helsinki-music-centre a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1888459> ;
+    schema:addressLocality cmk:helsinki ;
+    schema:latitude 60.173611111111 ;
+    schema:longitude 24.935 ;
+    schema:name "Helsinki Music Centre" ;
+    schema:streetAddress "Mannerheimintie 13a" .
+
+cmk:the-helsinki-music-centre-concert-hall-1748368800 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-concert-hall-1748368800 ;
+    schema:location cmk:concert-hall ;
+    schema:name "Nicholas Collon & Augustin Hadelich" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-20T19:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008703"^^xsd:anyURI .
+
+cmk:the-helsinki-music-centre-concert-hall-1748455200 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-concert-hall-1748455200 ;
+    schema:location cmk:concert-hall ;
+    schema:name "Nicholas Collon & Augustin Hadelich" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-21T19:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008704"^^xsd:anyURI .
+
+cmk:the-helsinki-music-centre-concert-hall-1749146400 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-concert-hall-1749146400 ;
+    schema:location cmk:concert-hall ;
+    schema:name "Nicholas Collon & Stefan Dohr" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-29T19:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008705"^^xsd:anyURI .
+
+cmk:the-helsinki-music-centre-paavo-hall-1748714400 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-paavo-hall-1748714400 ;
+    schema:location cmk:paavo-hall ;
+    schema:name "Chamber Music Concert: Primitive Force" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-24T15:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008701"^^xsd:anyURI .
+
+cmk:concert-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:helsinki-music-centre ;
+    schema:name "Concert Hall" .
+
+cmk:the-helsinki-music-centre-concert-hall-1747936800 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-concert-hall-1747936800 ;
+    schema:location cmk:concert-hall ;
+    schema:name "FRSO & Joana Carneiro" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-15T19:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008702"^^xsd:anyURI .
+
+cmk:the-helsinki-music-centre-concert-hall-1747159200 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-helsinki-music-centre-concert-hall-1747159200 ;
+    schema:location cmk:concert-hall ;
+    schema:name "FRSO young soloists" ;
+    schema:organizer cmk:rso ;
+    schema:startDate "2026-05-06T19:00:00"^^xsd:dateTime ;
+    schema:url "https://yle.fi/aihe/a/20-10008699"^^xsd:anyURI .
+

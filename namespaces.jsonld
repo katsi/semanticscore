@@ -11,6 +11,9 @@
     "xsd":    "http://www.w3.org/2001/XMLSchema#",
     "sh":     "http://www.w3.org/ns/shacl#",
     "skos":   "http://www.w3.org/2004/02/skos/core#",
-    "ui":     "https://knowledge.semanticscore.net/ui-ontology/"
+    "ui":     "https://knowledge.semanticscore.net/ui-ontology/",
+    "wd":     "http://www.wikidata.org/entity/",
+    "obo":    "http://purl.obolibrary.org/obo/",
+    "prov":   "http://www.w3.org/ns/prov#"
   }
 }

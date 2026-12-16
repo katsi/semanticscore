@@ -1,0 +1,493 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:atte-kilpelainen a foaf:Person ;
+    foaf:familyName "Kilpeläinen" ;
+    foaf:firstName "Atte" ;
+    cmo:known-as-a cmk:violist ;
+    cmo:performs-in cmk:encounters-club-string-crossings .
+
+cmk:beata-antikainen a foaf:Person ;
+    foaf:familyName "Antikainen" ;
+    foaf:firstName "Beata" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:performs-in cmk:encounters-club-string-crossings .
+
+cmk:final-rehearsal-41 a mo:Performance ;
+    schema:location cmk:concert-hall ;
+    schema:name "Final rehearsal" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-04-24T10:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/final-rehearsal-41"^^xsd:anyURI .
+
+cmk:final-rehearsal-42 a mo:Performance ;
+    schema:location cmk:concert-hall ;
+    schema:name "Final rehearsal" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-08T10:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/final-rehearsal-42"^^xsd:anyURI .
+
+cmk:final-rehearsal-43 a mo:Performance ;
+    schema:location cmk:concert-hall ;
+    schema:name "Final rehearsal" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-22T10:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/final-rehearsal-43"^^xsd:anyURI .
+
+cmk:jukka-pekka-saraste a foaf:Person ;
+    foaf:familyName "Saraste" ;
+    foaf:firstName "Jukka-Pekka" ;
+    cmo:conducts-in cmk:great-greater-mahler,
+        cmk:mother-earth ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kamran-omarli a foaf:Person ;
+    foaf:familyName "Omarli" ;
+    foaf:firstName "Kamran" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:performs-in cmk:encounters-club-string-crossings .
+
+cmk:karen-cargill a foaf:Person ;
+    foaf:familyName "Cargill" ;
+    foaf:firstName "Karen" ;
+    cmo:known-as-a cmk:mezzo-soprano ;
+    cmo:sings-in cmk:great-greater-mahler .
+
+cmk:kirill-gerstein a foaf:Person ;
+    foaf:familyName "Gerstein" ;
+    foaf:firstName "Kirill" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:performs-in cmk:emperor-and-jupiter .
+
+cmk:kreeta-julia-heikkila a foaf:Person ;
+    foaf:familyName "Heikkilä" ;
+    foaf:firstName "Kreeta-Julia" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:performs-in cmk:encounters-club-string-crossings .
+
+cmk:lilja-haatainen a foaf:Person ;
+    foaf:familyName "Haatainen" ;
+    foaf:firstName "Lilja" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:performs-in cmk:prague-evening .
+
+cmk:little-overture-55 a mo:Performance ;
+    schema:location cmk:main-foyer ;
+    schema:name "Little Overture" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-04-16T18:15:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/little-overture-55"^^xsd:anyURI .
+
+cmk:little-overture-56 a mo:Performance ;
+    schema:location cmk:main-foyer ;
+    schema:name "Little Overture" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-08T18:15:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/little-overture-56"^^xsd:anyURI .
+
+cmk:little-overture-57 a mo:Performance ;
+    schema:location cmk:main-foyer ;
+    schema:name "Little Overture" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-22T18:15:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/little-overture-57"^^xsd:anyURI .
+
+cmk:malin-broman a foaf:Person ;
+    foaf:familyName "Broman" ;
+    foaf:firstName "Malin" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:performs-in cmk:spring-paris-0 .
+
+cmk:maria-ylipaa a foaf:Person ;
+    foaf:familyName "Ylipää" ;
+    foaf:firstName "Maria" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:sings-in cmk:may-day-matinee-1,
+        cmk:may-day-matinee-2 .
+
+cmk:pekka-kuusisto a foaf:Person ;
+    foaf:familyName "Kuusisto" ;
+    foaf:firstName "Pekka" ;
+    cmo:conducts-in cmk:emperor-and-jupiter ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:risto-joost a foaf:Person ;
+    foaf:familyName "Joost" ;
+    foaf:firstName "Risto" ;
+    cmo:conducts-in cmk:swansong ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:thomas-bugnot a foaf:Person ;
+    foaf:familyName "Bugnot" ;
+    foaf:firstName "Thomas" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:may-day-matinee-1,
+        cmk:may-day-matinee-2 .
+
+cmk:victor-alvarez-alegria a foaf:Person ;
+    foaf:familyName "Álvarez Alegría" ;
+    foaf:firstName "Víctor" ;
+    cmo:known-as-a cmk:trombonist ;
+    cmo:plays-in cmk:may-day-matinee-1,
+        cmk:may-day-matinee-2 .
+
+cmk:composition-adam-s-lament-arvo-pärt a schema:MusicComposition ;
+    schema:composer cmk:arvo-pärt ;
+    schema:name "Adam's Lament" .
+
+cmk:composition-escalay-waterwheel-hamza-el-din a schema:MusicComposition ;
+    schema:composer cmk:hamza-el-din ;
+    schema:name "Escalay \"Waterwheel\"" .
+
+cmk:composition-five-pieces-erwin-schulhoff a schema:MusicComposition ;
+    schema:composer cmk:erwin-schulhoff ;
+    schema:name "Five Pieces" .
+
+cmk:composition-libertango-astor-piazzolla a schema:MusicComposition ;
+    schema:composer cmk:astor-piazzolla ;
+    schema:name "Libertango" .
+
+cmk:composition-mother-earth-fazıl-say a schema:MusicComposition ;
+    schema:composer cmk:fazıl-say ;
+    schema:name "Mother Earth" .
+
+cmk:composition-overture-no-1-in-e-minor-op-23-louise-farrenc a schema:MusicComposition ;
+    schema:composer cmk:louise-farrenc ;
+    schema:name "Overture no. 1 in E minor op. 23" .
+
+cmk:composition-overture-to-la-clemenza-di-tito-wolfgang-mozart a schema:MusicComposition ;
+    schema:composer cmk:wa-mozart ;
+    schema:name "Overture to La clemenza di Tito" .
+
+cmk:composition-pelléas-et-mélisande-op-80-urbain-fauré a schema:MusicComposition ;
+    schema:composer cmk:gabriel-fauré ;
+    schema:name "Pelléas et Mélisande op. 80" .
+
+cmk:composition-piano-concerto-no-5-in-e-flat-major-emperor-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Piano Concerto no. 5 in E flat major 'Emperor'" .
+
+cmk:composition-polska-from-dorotea-trad a schema:MusicComposition ;
+    schema:name "Polska from Dorotea" .
+
+cmk:composition-quartet-for-queen-mab-missy-mazzoli a schema:MusicComposition ;
+    schema:composer cmk:missy-mazzoli ;
+    schema:name "Quartet for Queen Mab" .
+
+cmk:composition-quasi-una-fantasia-op-27-1-györgy-kurtág a schema:MusicComposition ;
+    schema:composer cmk:györgy-kurtág ;
+    schema:name "…quasi una fantasia… op. 27:1" .
+
+cmk:composition-shine-you-no-more-trad a schema:MusicComposition ;
+    schema:name "Shine you no more" .
+
+cmk:composition-stædelil-trad a schema:MusicComposition ;
+    schema:name "Stædelil" .
+
+cmk:composition-swansong-arvo-pärt a schema:MusicComposition ;
+    schema:composer cmk:arvo-pärt ;
+    schema:name "Swansong" .
+
+cmk:composition-symphony-no-15-dmitry-shostakovich a schema:MusicComposition ;
+    schema:composer cmk:dmitri-shostakovich ;
+    schema:name "Symphony No. 15" .
+
+cmk:composition-symphony-no-3-in-d-minor-gustav-mahler a schema:MusicComposition ;
+    schema:composer cmk:gustav-mahler ;
+    schema:name "Symphony no. 3 in D minor" .
+
+cmk:composition-symphony-no-4-in-e-minor-op-98-johannes-brahms a schema:MusicComposition ;
+    schema:composer cmk:johannes-brahms ;
+    schema:name "Symphony No. 4 in E Minor, Op. 98" .
+
+cmk:composition-symphony-no-41-in-c-major-jupiter-wolfgang-mozart a schema:MusicComposition ;
+    schema:composer cmk:wa-mozart ;
+    schema:name "Symphony no. 41 in C major 'Jupiter'" .
+
+cmk:composition-symphony-no-93-in-d-major-joseph-haydn a schema:MusicComposition ;
+    schema:composer cmk:joseph-haydn ;
+    schema:name "Symphony no. 93 in D major" .
+
+cmk:composition-through-the-waves-mari-sainio a schema:MusicComposition ;
+    schema:composer cmk:mari-sainio ;
+    schema:name "Through the waves" .
+
+cmk:composition-tzigane-maurice-ravel a schema:MusicComposition ;
+    schema:composer cmk:maurice-ravel ;
+    schema:name "Tzigane" .
+
+cmk:composition-violin-concerto-work-title-not-fully-specified-camille-saint-saëns a schema:MusicComposition ;
+    schema:composer cmk:camille-saint-saëns ;
+    schema:name "Violin Concerto (work title not fully specified)" .
+
+cmk:programme-emperor-and-jupiter a cmo:Programme ;
+    cmo:contains-music-by cmk:györgy-kurtág,
+        cmk:ludwig-van-beethoven,
+        cmk:wa-mozart ;
+    cmo:is-performed-at cmk:emperor-and-jupiter ;
+    cmo:musical-content """György Kurtág: …quasi una fantasia… op. 27:1
+Ludwig van Beethoven: Piano Concerto no. 5 in E flat major 'Emperor'
+Wolfgang Amadeus Mozart: Symphony no. 41 in C major 'Jupiter'"""^^xsd:string ;
+    schema:hasPart cmk:composition-piano-concerto-no-5-in-e-flat-major-emperor-ludwig-van-beethoven,
+        cmk:composition-quasi-una-fantasia-op-27-1-györgy-kurtág,
+        cmk:composition-symphony-no-41-in-c-major-jupiter-wolfgang-mozart .
+
+cmk:programme-encounters-club-string-crossings a cmo:Programme ;
+    cmo:contains-music-by cmk:astor-piazzolla,
+        cmk:hamza-el-din,
+        cmk:mari-sainio,
+        cmk:missy-mazzoli,
+        cmk:trad-traditional ;
+    cmo:is-performed-at cmk:encounters-club-string-crossings ;
+    cmo:musical-content """Trad. – Polska from Dorotea
+Hamza El Din – Escalay "Waterwheel"
+Trad. – Stædelil
+Missy Mazzoli – Quartet for Queen Mab
+Trad. – Shine you no more
+Mari Sainio – Through the waves
+Astor Piazzolla – Libertango"""^^xsd:string ;
+    schema:hasPart cmk:composition-escalay-waterwheel-hamza-el-din,
+        cmk:composition-libertango-astor-piazzolla,
+        cmk:composition-polska-from-dorotea-trad,
+        cmk:composition-quartet-for-queen-mab-missy-mazzoli,
+        cmk:composition-shine-you-no-more-trad,
+        cmk:composition-stædelil-trad,
+        cmk:composition-through-the-waves-mari-sainio .
+
+cmk:programme-great-greater-mahler a cmo:Programme ;
+    cmo:contains-music-by cmk:gustav-mahler ;
+    cmo:is-performed-at cmk:great-greater-mahler ;
+    cmo:musical-content "Gustav Mahler: Symphony no. 3 in D minor"^^xsd:string ;
+    schema:hasPart cmk:composition-symphony-no-3-in-d-minor-gustav-mahler .
+
+cmk:programme-may-day-matinee-1 a cmo:Programme ;
+    cmo:contains-music-by cmk:friedrich-hollaender,
+        cmk:henri-content,
+        cmk:julian-weill,
+        cmk:ludwig-van-beethoven,
+        cmk:max-raabe,
+        cmk:monica-zetterlund,
+        cmk:norbert-glanzberg,
+        cmk:richard-wagner ;
+    cmo:is-performed-at cmk:may-day-matinee-1 ;
+    cmo:musical-content """Richard Wagner - Lohengrin, III näytöksen alkusoitto
+Kurt Weill (arr. Marzi Nyman) - Mack the Knife from Threepenny Opera
+Max Raabe (arr. Sampo Kasurinen) - Ein Tag wie Gold
+Monica Zetterlund (arr. Sampo Kasurinen) - Oodi Helsingille
+Friedrich Hollaender (arr. Marzi Nyman) - The Kleptomaniac
+Jaques Brel (arr. Marzi Nyman) - Ne me quitté pas
+Ricardo Mollá - Diamond hands
+Beethoven / Malgoni (arr. Timo Hietala) - Guarda che luna
+Glanzberg Norbert / Henri Content (arr. Marzi Nyman) - Padam, padam
+Trad. / Christian F. Kress - March of the Pori Regiment"""^^xsd:string ;
+    schema:hasPart cmk:composition-diamond-hands-ricardo-mollá,
+        cmk:composition-ein-tag-wie-gold-max-raabe,
+        cmk:composition-guarda-che-luna-beethoven-malgoni-arr-timo-hietala,
+        cmk:composition-lohengrin-iii-näytöksen-alkusoitto-richard-wagner,
+        cmk:composition-mack-the-knife-from-threepenny-opera-julian-weill,
+        cmk:composition-march-of-the-pori-regiment-trad-christian-f-kress,
+        cmk:composition-ne-me-quitté-pas-jaques-brel-arr-marzi-nyman,
+        cmk:composition-oodi-helsingille-monica-zetterlund,
+        cmk:composition-padam-padam-glanzberg-norbert-henri-content-arr-marzi-nyman,
+        cmk:composition-the-kleptomaniac-friedrich-hollaender .
+
+cmk:programme-may-day-matinee-2 a cmo:Programme ;
+    cmo:contains-music-by cmk:friedrich-hollaender,
+        cmk:henri-content,
+        cmk:julian-weill,
+        cmk:ludwig-van-beethoven,
+        cmk:max-raabe,
+        cmk:monica-zetterlund,
+        cmk:norbert-glanzberg,
+        cmk:richard-wagner ;
+    cmo:is-performed-at cmk:may-day-matinee-2 ;
+    cmo:musical-content """Richard Wagner - Lohengrin, III näytöksen alkusoitto
+Kurt Weill (arr. Marzi Nyman) - Mack the Knife from Threepenny Opera
+Max Raabe (arr. Sampo Kasurinen) - Ein Tag wie Gold
+Monica Zetterlund (arr. Sampo Kasurinen) - Oodi Helsingille
+Friedrich Hollaender (arr. Marzi Nyman) - The Kleptomaniac
+Jaques Brel (arr. Marzi Nyman) - Ne me quitté pas
+Ricardo Mollá - Diamond hands
+Beethoven / Malgoni (arr. Timo Hietala) - Guarda che luna
+Glanzberg Norbert / Henri Content (arr. Marzi Nyman) - Padam, padam
+Trad. / Christian F. Kress - March of the Pori Regiment"""^^xsd:string ;
+    schema:hasPart cmk:composition-diamond-hands-ricardo-mollá,
+        cmk:composition-ein-tag-wie-gold-max-raabe,
+        cmk:composition-guarda-che-luna-beethoven-malgoni-arr-timo-hietala,
+        cmk:composition-lohengrin-iii-näytöksen-alkusoitto-richard-wagner,
+        cmk:composition-mack-the-knife-from-threepenny-opera-julian-weill,
+        cmk:composition-march-of-the-pori-regiment-trad-christian-f-kress,
+        cmk:composition-ne-me-quitté-pas-jaques-brel-arr-marzi-nyman,
+        cmk:composition-oodi-helsingille-monica-zetterlund,
+        cmk:composition-padam-padam-glanzberg-norbert-henri-content-arr-marzi-nyman,
+        cmk:composition-the-kleptomaniac-friedrich-hollaender .
+
+cmk:programme-mother-earth a cmo:Programme ;
+    cmo:contains-music-by cmk:fazıl-say,
+        cmk:johannes-brahms ;
+    cmo:is-performed-at cmk:mother-earth ;
+    cmo:musical-content """Fazil Say: Mother Earth
+Johannes Brahms: Symphony No. 4 in E Minor, Op. 98"""^^xsd:string ;
+    schema:hasPart cmk:composition-mother-earth-fazıl-say,
+        cmk:composition-symphony-no-4-in-e-minor-op-98-johannes-brahms .
+
+cmk:programme-prague-evening a cmo:Programme ;
+    cmo:contains-music-by cmk:camille-saint-saëns,
+        cmk:erwin-schulhoff,
+        cmk:joseph-haydn,
+        cmk:wa-mozart ;
+    cmo:is-performed-at cmk:prague-evening ;
+    cmo:musical-content """Wolfgang Amadeus Mozart: Overture to La clemenza di Tito
+Joseph Haydn: Symphony no. 93 in D major
+Camille Saint-Saëns: Violin Concerto (work title not fully specified)
+Erwin Schulhoff: Five Pieces"""^^xsd:string ;
+    schema:hasPart cmk:composition-five-pieces-erwin-schulhoff,
+        cmk:composition-overture-to-la-clemenza-di-tito-wolfgang-mozart,
+        cmk:composition-symphony-no-93-in-d-major-joseph-haydn,
+        cmk:composition-violin-concerto-work-title-not-fully-specified-camille-saint-saëns .
+
+cmk:programme-spring-paris-0 a cmo:Programme ;
+    cmo:contains-music-by cmk:gabriel-fauré,
+        cmk:louise-farrenc,
+        cmk:maurice-ravel ;
+    cmo:is-performed-at cmk:spring-paris-0 ;
+    cmo:musical-content """Louise Farrenc: Overture no. 1 in E minor op. 23
+Gabriel Fauré: Pelléas et Mélisande op. 80
+Maurice Ravel: Tzigane"""^^xsd:string ;
+    schema:hasPart cmk:composition-overture-no-1-in-e-minor-op-23-louise-farrenc,
+        cmk:composition-pelléas-et-mélisande-op-80-urbain-fauré,
+        cmk:composition-tzigane-maurice-ravel .
+
+cmk:programme-swansong a cmo:Programme ;
+    cmo:contains-music-by cmk:arvo-pärt,
+        cmk:dmitri-shostakovich ;
+    cmo:is-performed-at cmk:swansong ;
+    cmo:musical-content """Arvo Pärt: Swansong
+Arvo Pärt: Adam's Lament
+Dmitri Shostakovich: Symphony No. 15"""^^xsd:string ;
+    schema:hasPart cmk:composition-adam-s-lament-arvo-pärt,
+        cmk:composition-swansong-arvo-pärt,
+        cmk:composition-symphony-no-15-dmitry-shostakovich .
+
+cmk:composition-diamond-hands-ricardo-mollá a schema:MusicComposition ;
+    schema:name "Diamond hands" .
+
+cmk:composition-ein-tag-wie-gold-max-raabe a schema:MusicComposition ;
+    schema:composer cmk:max-raabe ;
+    schema:name "Ein Tag wie Gold" .
+
+cmk:composition-guarda-che-luna-beethoven-malgoni-arr-timo-hietala a schema:MusicComposition ;
+    schema:name "Guarda che luna" .
+
+cmk:composition-lohengrin-iii-näytöksen-alkusoitto-richard-wagner a schema:MusicComposition ;
+    schema:composer cmk:richard-wagner ;
+    schema:name "Lohengrin, III näytöksen alkusoitto" .
+
+cmk:composition-mack-the-knife-from-threepenny-opera-julian-weill a schema:MusicComposition ;
+    schema:composer cmk:julian-weill ;
+    schema:name "Mack the Knife from Threepenny Opera" .
+
+cmk:composition-march-of-the-pori-regiment-trad-christian-f-kress a schema:MusicComposition ;
+    schema:name "March of the Pori Regiment" .
+
+cmk:composition-ne-me-quitté-pas-jaques-brel-arr-marzi-nyman a schema:MusicComposition ;
+    schema:name "Ne me quitté pas" .
+
+cmk:composition-oodi-helsingille-monica-zetterlund a schema:MusicComposition ;
+    schema:composer cmk:monica-zetterlund ;
+    schema:name "Oodi Helsingille" .
+
+cmk:composition-padam-padam-glanzberg-norbert-henri-content-arr-marzi-nyman a schema:MusicComposition ;
+    schema:name "Padam, padam" .
+
+cmk:composition-the-kleptomaniac-friedrich-hollaender a schema:MusicComposition ;
+    schema:composer cmk:friedrich-hollaender ;
+    schema:name "The Kleptomaniac" .
+
+cmk:helsinki-music-centre a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1888459> ;
+    schema:addressLocality cmk:helsinki ;
+    schema:latitude 60.173611111111 ;
+    schema:longitude 24.935 ;
+    schema:name "Helsinki Music Centre" ;
+    schema:streetAddress "Mannerheimintie 13a" .
+
+cmk:mother-earth a mo:Performance ;
+    cmo:has-programme cmk:programme-mother-earth ;
+    schema:name "Mother Earth" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-22T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/mother-earth"^^xsd:anyURI .
+
+cmk:prague-evening a mo:Performance ;
+    cmo:has-programme cmk:programme-prague-evening ;
+    schema:name "Prague Evening" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-08T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/prague-evening"^^xsd:anyURI .
+
+cmk:spring-paris-0 a mo:Performance ;
+    cmo:has-programme cmk:programme-spring-paris-0 ;
+    schema:name "Spring in Paris" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-04-16T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/spring-paris-0"^^xsd:anyURI .
+
+cmk:swansong a mo:Performance ;
+    cmo:has-programme cmk:programme-swansong ;
+    schema:name "Swansong" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-13T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/swansong"^^xsd:anyURI .
+
+cmk:emperor-and-jupiter a mo:Performance ;
+    cmo:has-programme cmk:programme-emperor-and-jupiter ;
+    schema:name "Emperor and Jupiter" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-04-24T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/emperor-and-jupiter"^^xsd:anyURI .
+
+cmk:great-greater-mahler a mo:Performance ;
+    cmo:has-programme cmk:programme-great-greater-mahler ;
+    schema:name "Great, greater, Mahler" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-27T19:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/great-greater-mahler"^^xsd:anyURI .
+
+cmk:main-foyer a cmo:ConcertHall ;
+    schema:containedInPlace cmk:helsinki-music-centre ;
+    schema:name "Main Foyer" .
+
+cmk:may-day-matinee-1 a mo:Performance ;
+    cmo:has-programme cmk:programme-may-day-matinee-1 ;
+    schema:location cmk:concert-hall ;
+    schema:name "May Day Matinee" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-01T12:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/may-day-matinee-1"^^xsd:anyURI .
+
+cmk:may-day-matinee-2 a mo:Performance ;
+    cmo:has-programme cmk:programme-may-day-matinee-2 ;
+    schema:location cmk:concert-hall ;
+    schema:name "May Day Matinee" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-05-01T14:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/may-day-matinee-2"^^xsd:anyURI .
+
+cmk:concert-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:helsinki-music-centre ;
+    schema:name "Concert Hall" .
+
+cmk:encounters-club-string-crossings a mo:Performance ;
+    cmo:has-programme cmk:programme-encounters-club-string-crossings ;
+    schema:location cmk:main-foyer ;
+    schema:name "Encounters Club – String Crossings" ;
+    schema:organizer cmk:helsinginkaupunginorkesteri ;
+    schema:startDate "2026-04-24T21:00:00"^^xsd:dateTime ;
+    schema:url "https://helsinginkaupunginorkesteri.fi/en/concerts/encounters-club-string-crossings"^^xsd:anyURI .
+

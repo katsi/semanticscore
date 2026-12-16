@@ -1,15 +1,28 @@
 PREFIX cmo: <https://knowledge.semanticscore.net/ontology/>
-PREFIX mo: <http://purl.org/ontology/mo/>
-PREFIX time: <http://www.w3.org/2006/time#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX schema: <https://schema.org/>
 
+# Which composers' music is performed at which event. Works with both data layouts:
+#   old layout:      programme cmo:contains-music-by composer
+#   Finnish layout:  programme schema:hasPart / schema:composer composer
+# and both directions of the link between programme and event (is-performed-at, has-programme).
+# No date restriction: the site is an archive of past and future events.
+# cmo:featured-at (composer to event) drives the site's facets; cmo:features is the same fact in the
+# direction the Finnish ontology uses.
 CONSTRUCT {
-    ?composer cmo:featured-at ?event 
+    ?composer cmo:featured-at ?event .
+    ?event cmo:features ?composer .
 }
 WHERE {
-    ?programme cmo:contains-music-by ?composer ;
-        cmo:is-performed-at ?event .
-    ?event schema:startDate ?time .
-    FILTER(?time > xsd:dateTime(SUBSTR(STR(NOW()), 1, 19)))
+    {
+        { ?programme schema:hasPart/schema:composer ?composer }
+        UNION
+        { ?programme cmo:contains-music-by ?composer }
+    }
+    {
+        { ?programme cmo:is-performed-at ?event }
+        UNION
+        { ?event cmo:has-programme ?programme }
+        UNION
+        { ?event cmo:hasProgramme ?programme }
+    }
 }

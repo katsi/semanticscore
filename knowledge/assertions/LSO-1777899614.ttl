@@ -1,0 +1,430 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:antonio-pappano a foaf:Person ;
+    foaf:familyName "Pappano" ;
+    foaf:firstName "Antonio" ;
+    cmo:conducts-in cmk:barbican-1746918000,
+        cmk:brighton-dome-1746745800,
+        cmk:saffron-hall-1746835200 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:callum-speirs a foaf:Person ;
+    foaf:familyName "Speirs" ;
+    foaf:firstName "Callum" ;
+    cmo:known-as-a cmk:percussionist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:charlie-cooper a foaf:Person ;
+    foaf:familyName "Cooper" ;
+    foaf:firstName "Charlie" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:daisy-elliott a foaf:Person ;
+    foaf:familyName "Elliott" ;
+    foaf:firstName "Daisy" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:denis-kozhukhin a foaf:Person ;
+    foaf:familyName "Kozhukhin" ;
+    foaf:firstName "Denis" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:barbican-1746918000,
+        cmk:brighton-dome-1746745800,
+        cmk:saffron-hall-1746835200 .
+
+cmk:giorgi-gigashvili a foaf:Person ;
+    foaf:familyName "Gigashvili" ;
+    foaf:firstName "Giorgi" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:lso-st-lukes-1747179600 .
+
+cmk:hania-wozniak a foaf:Person ;
+    foaf:familyName "Wozniak" ;
+    foaf:firstName "Hania" ;
+    cmo:known-as-a cmk:flautist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:helena-thomas a foaf:Person ;
+    foaf:familyName "Thomas" ;
+    foaf:firstName "Helena" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:jess-mcnulty a foaf:Person ;
+    foaf:familyName "McNulty" ;
+    foaf:firstName "Jess" ;
+    cmo:known-as-a cmk:flautist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:josh-law a foaf:Person ;
+    foaf:familyName "Law" ;
+    foaf:firstName "Josh" ;
+    cmo:known-as-a cmk:violist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:julie-piggott a foaf:Person ;
+    foaf:familyName "Piggott" ;
+    foaf:firstName "Julie" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:kathryn-titcomb a foaf:Person ;
+    foaf:familyName "Titcomb" ;
+    foaf:firstName "Kathryn" ;
+    cmo:known-as-a cmk:clarinetist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:leif-ove-andsnes a foaf:Person ;
+    foaf:familyName "Andsnes" ;
+    foaf:firstName "Leif Ove" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:barbican-1747504800 .
+
+cmk:lidia-moscoso-bernal a foaf:Person ;
+    foaf:familyName "Moscoso Bernal" ;
+    foaf:firstName "Lidia" ;
+    cmo:known-as-a cmk:oboist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:lso-st-lukes-1746799200 a mo:Performance ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "LSO St Luke's Open Morning" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-09T10:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/lso-st-lukes-open-morning-9-may-2026/"^^xsd:anyURI .
+
+cmk:maria-odea a foaf:Person ;
+    foaf:familyName "O'Dea" ;
+    foaf:firstName "Maria" ;
+    cmo:known-as-a cmk:bassoonist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:mark-withers a foaf:Person ;
+    foaf:familyName "Withers" ;
+    foaf:firstName "Mark" ;
+    cmo:known-as-a cmk:presenter ;
+    cmo:performs-in cmk:lso-st-lukes-1746720600 .
+
+cmk:milton-mermikides a foaf:Person ;
+    foaf:familyName "Mermikides" ;
+    foaf:firstName "Milton" ;
+    cmo:known-as-a cmk:presenter ;
+    cmo:performs-in cmk:lso-st-lukes-1747197600 .
+
+cmk:miriam-alperovich a foaf:Person ;
+    foaf:familyName "Alperovich" ;
+    foaf:firstName "Miriam" ;
+    cmo:known-as-a cmk:bassoonist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:nathalie-stutzmann a foaf:Person ;
+    foaf:familyName "Stutzmann" ;
+    foaf:firstName "Nathalie" ;
+    cmo:conducts-in cmk:barbican-1747504800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:niamh-rodgers a foaf:Person ;
+    foaf:familyName "Rodgers" ;
+    foaf:firstName "Niamh" ;
+    cmo:known-as-a cmk:horn-player ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:nina-garvey a foaf:Person ;
+    foaf:familyName "Garvey" ;
+    foaf:firstName "Nina" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:rowena-taylor a foaf:Person ;
+    foaf:familyName "Taylor" ;
+    foaf:firstName "Rowena" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:sean-hartman a foaf:Person ;
+    foaf:familyName "Hartman" ;
+    foaf:firstName "Sean" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:vanessa-king a foaf:Person ;
+    foaf:familyName "King" ;
+    foaf:firstName "Vanessa" ;
+    cmo:known-as-a cmk:presenter ;
+    cmo:performs-in cmk:lso-st-lukes-1747630200,
+        cmk:lso-st-lukes-1747635600 .
+
+cmk:yuno-akiyama a foaf:Person ;
+    foaf:familyName "Akiyama" ;
+    foaf:firstName "Yuno" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:lso-st-lukes-1746720600 .
+
+cmk:brighton-dome a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q915814> ;
+    schema:addressLocality cmk:brighton-and-hove ;
+    schema:latitude 50.8234 ;
+    schema:longitude -0.1384 ;
+    schema:name "Brighton Dome" ;
+    schema:streetAddress "Church Street and New Road, Brighton, East Sussex, BN1 1EE, England" .
+
+cmk:composition-aria-from-bachianas-brasileiras-no-6-for-flute-and-bassoon-heitor-lobos a schema:MusicComposition ;
+    schema:composer cmk:heitor-villa-lobos ;
+    schema:name "Aria from Bachianas Brasileiras No 6 for flute and bassoon" .
+
+cmk:composition-ballade-no-4-in-f-minor-fryderyk-chopin a schema:MusicComposition ;
+    schema:composer cmk:frédéric-chopin ;
+    schema:name "Ballade No 4 in F minor" .
+
+cmk:composition-d-un-vieux-jardin-and-d-un-jardin-clair-from-trois-morceaux-pour-piano-marie-boulanger a schema:MusicComposition ;
+    schema:composer cmk:lili-boulanger ;
+    schema:name "D'un vieux jardin and D'un jardin clair from 'Trois Morceaux pour Piano'" .
+
+cmk:composition-der-rosenkavalier-suite-richard-strauss a schema:MusicComposition ;
+    schema:composer cmk:richard-strauss ;
+    schema:name "Der Rosenkavalier – Suite",
+        "Der Rosenkavalier – suite" .
+
+cmk:composition-duets-on-folk-themes-grażyna-bacewicz a schema:MusicComposition ;
+    schema:composer cmk:grażyna-bacewicz ;
+    schema:name "Duets on Folk Themes" .
+
+cmk:composition-fanfare-for-st-edmundsbury-benjamin-britten a schema:MusicComposition ;
+    schema:composer cmk:benjamin-britten ;
+    schema:name "Fanfare for St Edmundsbury" .
+
+cmk:composition-get-it-gene-koshinski a schema:MusicComposition ;
+    schema:composer cmk:gene-koshinski ;
+    schema:name "Get It!" .
+
+cmk:composition-holy-atoms-for-piano-solo-natalia-beridze a schema:MusicComposition ;
+    schema:composer cmk:natalia-beridze ;
+    schema:name "Holy Atoms for piano solo" .
+
+cmk:composition-miroirs-maurice-ravel a schema:MusicComposition ;
+    schema:composer cmk:maurice-ravel ;
+    schema:name "Miroirs" .
+
+cmk:composition-overture-rienzi-richard-wagner a schema:MusicComposition ;
+    schema:composer cmk:richard-wagner ;
+    schema:name "Overture: Rienzi" .
+
+cmk:composition-sevilla-from-juego-de-ladrones-óscar-navarro a schema:MusicComposition ;
+    schema:composer cmk:óscar-navarro ;
+    schema:name "Sevilla from Juego de Ladrones" .
+
+cmk:composition-sinfonia-da-requiem-benjamin-britten a schema:MusicComposition ;
+    schema:composer cmk:benjamin-britten ;
+    schema:name "Sinfonia da requiem" .
+
+cmk:composition-sonata-in-a-major-k-113-domenico-scarlatti a schema:MusicComposition ;
+    schema:composer cmk:domenico-scarlatti ;
+    schema:name "Sonata in A major K 113" .
+
+cmk:composition-sonata-in-c-major-k-847-domenico-scarlatti a schema:MusicComposition ;
+    schema:composer cmk:domenico-scarlatti ;
+    schema:name "Sonata in C major K 847" .
+
+cmk:composition-swoop-holly-harrison a schema:MusicComposition ;
+    schema:composer cmk:holly-harrison ;
+    schema:name "Swoop" .
+
+cmk:composition-the-age-of-anxiety-symphony-no-2-for-piano-and-orchestra-leonard-bernstein a schema:MusicComposition ;
+    schema:composer cmk:leonard-bernstein ;
+    schema:name "The Age of Anxiety (Symphony No 2) for piano and orchestra" .
+
+cmk:lso-st-lukes a cmo:Venue ;
+    owl:sameAs <https://musicbrainz.org/place/463f85c3-5a0b-4115-a751-579cf9c29c22> ;
+    schema:addressLocality cmk:london ;
+    schema:name "LSO St Luke's" .
+
+cmk:lso-st-lukes-1747197600 a mo:Performance ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "Music of the Body" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-13T18:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/music-of-the-body/"^^xsd:anyURI .
+
+cmk:lso-st-lukes-1747630200 a mo:Performance ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "Musical Storytelling" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-16T10:30:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/musical-storytelling-16-may-26-10-30am/"^^xsd:anyURI .
+
+cmk:programme-barbican-1746918000 a cmo:Programme ;
+    cmo:contains-music-by cmk:benjamin-britten,
+        cmk:leonard-bernstein,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:barbican-1746918000 ;
+    cmo:musical-content """Benjamin Britten – Sinfonia da requiem
+Leonard Bernstein – The Age of Anxiety (Symphony No 2) for piano and orchestra
+Pyotr Ilyich Tchaikovsky – Symphony No 6, 'Pathétique'"""^^xsd:string ;
+    schema:hasPart cmk:composition-sinfonia-da-requiem-benjamin-britten,
+        cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky,
+        cmk:composition-the-age-of-anxiety-symphony-no-2-for-piano-and-orchestra-leonard-bernstein .
+
+cmk:programme-barbican-1747504800 a cmo:Programme ;
+    cmo:contains-music-by cmk:ludwig-van-beethoven,
+        cmk:richard-strauss,
+        cmk:richard-wagner ;
+    cmo:is-performed-at cmk:barbican-1747504800 ;
+    cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
+Richard Wagner - Overture: Rienzi
+Richard Strauss - Der Rosenkavalier – Suite"""^^xsd:string ;
+    schema:hasPart cmk:composition-der-rosenkavalier-suite-richard-strauss,
+        cmk:composition-overture-rienzi-richard-wagner,
+        cmk:composition-piano-concerto-no-3-ludwig-van-beethoven .
+
+cmk:programme-brighton-dome-1746745800 a cmo:Programme ;
+    cmo:contains-music-by cmk:ludwig-van-beethoven,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:brighton-dome-1746745800 ;
+    cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
+Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'"""^^xsd:string ;
+    schema:hasPart cmk:composition-piano-concerto-no-3-ludwig-van-beethoven,
+        cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky .
+
+cmk:programme-lso-st-lukes-1746720600 a cmo:Programme ;
+    cmo:contains-music-by cmk:benjamin-britten,
+        cmk:gene-koshinski,
+        cmk:grażyna-bacewicz,
+        cmk:heitor-villa-lobos,
+        cmk:holly-harrison,
+        cmk:óscar-navarro ;
+    cmo:is-performed-at cmk:lso-st-lukes-1746720600 ;
+    cmo:musical-content """Benjamin Britten - Fanfare for St Edmundsbury
+Gene Koshinski - Get It!
+Grażyna Bacewicz - Duets on Folk Themes
+Oscar Navarro - Sevilla from Juego de Ladrones
+Villa-Lobos - Aria from Bachianas Brasileiras No 6 for flute and bassoon
+Holly Harrison - Swoop"""^^xsd:string ;
+    schema:hasPart cmk:composition-aria-from-bachianas-brasileiras-no-6-for-flute-and-bassoon-heitor-lobos,
+        cmk:composition-duets-on-folk-themes-grażyna-bacewicz,
+        cmk:composition-fanfare-for-st-edmundsbury-benjamin-britten,
+        cmk:composition-get-it-gene-koshinski,
+        cmk:composition-sevilla-from-juego-de-ladrones-óscar-navarro,
+        cmk:composition-swoop-holly-harrison .
+
+cmk:programme-lso-st-lukes-1747179600 a cmo:Programme ;
+    cmo:contains-music-by cmk:domenico-scarlatti,
+        cmk:frédéric-chopin,
+        cmk:lili-boulanger,
+        cmk:maurice-ravel,
+        cmk:natalia-beridze ;
+    cmo:is-performed-at cmk:lso-st-lukes-1747179600 ;
+    cmo:musical-content """Domenico Scarlatti - Sonata in C major K 847
+Domenico Scarlatti - Sonata in A major K 113
+Frederic Chopin - Ballade No 4 in F minor
+Natalie Beridze - Holy Atoms for piano solo
+Lili Boulanger - D'un vieux jardin and D'un jardin clair from 'Trois Morceaux pour Piano'
+Maurice Ravel - Miroirs"""^^xsd:string ;
+    schema:hasPart cmk:composition-ballade-no-4-in-f-minor-fryderyk-chopin,
+        cmk:composition-d-un-vieux-jardin-and-d-un-jardin-clair-from-trois-morceaux-pour-piano-marie-boulanger,
+        cmk:composition-holy-atoms-for-piano-solo-natalia-beridze,
+        cmk:composition-miroirs-maurice-ravel,
+        cmk:composition-sonata-in-a-major-k-113-domenico-scarlatti,
+        cmk:composition-sonata-in-c-major-k-847-domenico-scarlatti .
+
+cmk:programme-lso-st-lukes-1747635600 a cmo:Programme ;
+    cmo:is-performed-at cmk:lso-st-lukes-1747635600 ;
+    cmo:musical-content "Full programme to be announced."^^xsd:string .
+
+cmk:programme-saffron-hall-1746835200 a cmo:Programme ;
+    cmo:contains-music-by cmk:ludwig-van-beethoven,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:saffron-hall-1746835200 ;
+    cmo:musical-content """Ludwig van Beethoven - Piano Concerto No 3
+Pyotr Ilyich Tchaikovsky - Symphony No 6, 'Pathétique'"""^^xsd:string ;
+    schema:hasPart cmk:composition-piano-concerto-no-3-ludwig-van-beethoven,
+        cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky .
+
+cmk:saffron-hall a cmo:ConcertHall,
+        cmo:Venue ;
+    schema:name "Saffron Hall" .
+
+cmk:barbican a cmo:ConcertHall,
+        cmo:Venue ;
+    owl:sameAs <https://musicbrainz.org/place/f819a3d3-11cb-41ed-874c-a7c8343ed9df> ;
+    schema:addressLocality cmk:london ;
+    schema:latitude 51.5202 ;
+    schema:longitude -0.095 ;
+    schema:name "Barbican" ;
+    schema:streetAddress "Silk Street, London EC2Y 8DS, United Kingdom" .
+
+cmk:lso-st-lukes-1747179600 a mo:Performance ;
+    cmo:has-programme cmk:programme-lso-st-lukes-1747179600 ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "ECHO Rising Stars: Giorgi Gigashvili" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-13T13:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/echo-rising-stars-giorgi-gigashvili/"^^xsd:anyURI .
+
+cmk:lso-st-lukes-1747635600 a mo:Performance ;
+    cmo:has-programme cmk:programme-lso-st-lukes-1747635600 ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "Musical Storytelling" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-16T12:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/musical-storytelling-16-may-26-12pm/"^^xsd:anyURI .
+
+cmk:barbican-1746918000 a mo:Performance ;
+    cmo:has-programme cmk:programme-barbican-1746918000 ;
+    schema:location cmk:barbican ;
+    schema:name "Britten, Bernstein and Tchaikovsky" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-10T19:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/britten-bernstein-and-tchaikovsky-10-may-26/"^^xsd:anyURI .
+
+cmk:barbican-1747504800 a mo:Performance ;
+    cmo:has-programme cmk:programme-barbican-1747504800 ;
+    schema:location cmk:barbican ;
+    schema:name "Beethoven, Wagner and Strauss" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-14T19:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/beethoven-wagner-and-strauss-14-may-26/"^^xsd:anyURI .
+
+cmk:brighton-dome-1746745800 a mo:Performance ;
+    cmo:has-programme cmk:programme-brighton-dome-1746745800 ;
+    schema:location cmk:brighton-dome ;
+    schema:name "On Tour at the Brighton Festival" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-08T19:30:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/on-tour-in-brighton-8-may-26/"^^xsd:anyURI .
+
+cmk:composition-piano-concerto-no-3-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Piano Concerto No 3" .
+
+cmk:composition-symphony-no-6-pathétique-pyotr-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Symphony No 6, 'Pathétique'" .
+
+cmk:saffron-hall-1746835200 a mo:Performance ;
+    cmo:has-programme cmk:programme-saffron-hall-1746835200 ;
+    schema:location cmk:saffron-hall ;
+    schema:name "On Tour in Saffron Walden" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-09T19:00:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/on-tour-in-saffron-walden-9-may-26/"^^xsd:anyURI .
+
+cmk:jerwood-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:lso-st-lukes ;
+    schema:name "Jerwood Hall" .
+
+cmk:lso-st-lukes-1746720600 a mo:Performance ;
+    cmo:has-programme cmk:programme-lso-st-lukes-1746720600 ;
+    schema:location cmk:jerwood-hall ;
+    schema:name "Relaxed Free Friday Lunchtime Concert: Orchestral Artistry Showcase" ;
+    schema:organizer cmk:london-symphony-orchestra ;
+    schema:startDate "2026-05-08T12:30:00"^^xsd:dateTime ;
+    schema:url "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-orchestral-artistry-showcase-8-may-26/"^^xsd:anyURI .
+

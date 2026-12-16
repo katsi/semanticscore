@@ -1,0 +1,587 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:alison-mosshart a foaf:Person ;
+    foaf:familyName "Mosshart" ;
+    foaf:firstName "Alison" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:sings-in cmk:royal-festival-hall-1776906600 .
+
+cmk:angie-newman a foaf:Person ;
+    foaf:familyName "Newman" ;
+    foaf:firstName "Angie" ;
+    cmo:known-as-a cmk:interpreter ;
+    cmo:performs-in cmk:de-montfort-hall-1778368800 .
+
+cmk:canterbury-multiple-venues-1779343200 a mo:Performance ;
+    schema:location cmk:marlowe-theatre ;
+    schema:name "Philharmonia Festival in Canterbury" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-17T10:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/philharmonia-festival-in-canterbury/"^^xsd:anyURI .
+
+cmk:cristian-macelaru a foaf:Person ;
+    foaf:familyName "Măcelaru" ;
+    foaf:firstName "Cristian" ;
+    cmo:conducts-in cmk:royal-festival-hall-1776689400,
+        cmk:royal-festival-hall-1776707400,
+        cmk:the-anvil-1776647800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:diana-salazar a foaf:Person ;
+    foaf:familyName "Salazar" ;
+    foaf:firstName "Diana" ;
+    cmo:known-as-a cmk:host ;
+    cmo:performs-in cmk:royal-festival-hall-1778475000 .
+
+cmk:hayley-cramer a foaf:Person ;
+    foaf:familyName "Cramer" ;
+    foaf:firstName "Hayley" ;
+    cmo:known-as-a cmk:drummer ;
+    cmo:plays-in cmk:royal-festival-hall-1776906600 .
+
+cmk:jonathan-noyce a foaf:Person ;
+    foaf:familyName "Noyce" ;
+    foaf:firstName "Jonathan" ;
+    cmo:known-as-a cmk:bassist ;
+    cmo:plays-in cmk:royal-festival-hall-1776906600 .
+
+cmk:judith-webster a foaf:Person ;
+    foaf:familyName "Webster" ;
+    foaf:firstName "Judith" ;
+    cmo:known-as-a cmk:host ;
+    cmo:performs-in cmk:royal-festival-hall-1778475000 .
+
+cmk:kian-soltani a foaf:Person ;
+    foaf:familyName "Soltani" ;
+    foaf:firstName "Kian" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:de-montfort-hall-1778389200,
+        cmk:megaron-athens-concert-hall-1778648200,
+        cmk:royal-festival-hall-1778453400,
+        cmk:royal-festival-hall-1778481400 .
+
+cmk:kira-doherty a foaf:Person ;
+    foaf:familyName "Doherty" ;
+    foaf:firstName "Kira" ;
+    cmo:known-as-a cmk:host ;
+    cmo:performs-in cmk:royal-festival-hall-1778475000 .
+
+cmk:leonidas-kavakos a foaf:Person ;
+    foaf:familyName "Kavakos" ;
+    foaf:firstName "Leonidas" ;
+    cmo:conducts-in cmk:de-montfort-hall-1778389200,
+        cmk:megaron-athens-concert-hall-1778648200,
+        cmk:royal-festival-hall-1778453400,
+        cmk:royal-festival-hall-1778481400 ;
+    cmo:known-as-a cmk:conductor,
+        cmk:violinist .
+
+cmk:lucy-drever a foaf:Person ;
+    foaf:familyName "Drever" ;
+    foaf:firstName "Lucy" ;
+    cmo:known-as-a cmk:presenter ;
+    cmo:performs-in cmk:de-montfort-hall-1778368800 .
+
+cmk:marzi-nyman a foaf:Person ;
+    foaf:familyName "Nyman" ;
+    foaf:firstName "Marzi" ;
+    cmo:known-as-a cmk:guitarist ;
+    cmo:plays-in cmk:royal-festival-hall-1776906600 .
+
+cmk:mert-yalniz a foaf:Person ;
+    foaf:familyName "Yalniz" ;
+    foaf:firstName "Mert" ;
+    cmo:conducts-in cmk:de-montfort-hall-1778368800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:mica-sefia a foaf:Person ;
+    foaf:familyName "Sefia" ;
+    foaf:firstName "Mica" ;
+    cmo:known-as-a cmk:host ;
+    cmo:performs-in cmk:royal-festival-hall-1778475000 .
+
+cmk:mr-lordi a foaf:Person ;
+    foaf:familyName "Lordi" ;
+    foaf:firstName "Mr" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:sings-in cmk:royal-festival-hall-1776906600 .
+
+cmk:nicola-benedetti a foaf:Person ;
+    foaf:familyName "Benedetti" ;
+    foaf:firstName "Nicola" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:royal-festival-hall-1776689400,
+        cmk:royal-festival-hall-1776707400,
+        cmk:the-anvil-1776647800 .
+
+cmk:pete-friesen a foaf:Person ;
+    foaf:familyName "Friesen" ;
+    foaf:firstName "Pete" ;
+    cmo:known-as-a cmk:guitarist ;
+    cmo:plays-in cmk:royal-festival-hall-1776906600 .
+
+cmk:royal-festival-hall-1776546000 a mo:Performance ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Southbank Centre - behind the scenes tour" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-17T13:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/southbank-april-backstage-tour/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1778471400 a mo:Performance ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Southbank Centre - behind the scenes tour" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-07T15:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/southbank-may-backstage-tour/"^^xsd:anyURI .
+
+cmk:santtu-matias-rouvali a foaf:Person ;
+    foaf:familyName "Rouvali" ;
+    foaf:firstName "Santtu-Matias" ;
+    cmo:conducts-in cmk:royal-festival-hall-1776906600 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:suzi-quatro a foaf:Person ;
+    foaf:familyName "Quatro" ;
+    foaf:firstName "Suzi" ;
+    cmo:known-as-a cmk:bassist,
+        cmk:vocalist ;
+    cmo:plays-in cmk:royal-festival-hall-1776906600 ;
+    cmo:sings-in cmk:royal-festival-hall-1776906600 .
+
+cmk:basingstoke-multiple-venues-1776614400 a mo:Performance ;
+    cmo:has-programme cmk:programme-basingstoke-multiple-venues-1776614400 ;
+    schema:location cmk:the-anvil ;
+    schema:name "Philharmonia Festival in Basingstoke" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-18T10:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/philharmonia-festival-in-basingstoke/"^^xsd:anyURI .
+
+cmk:composition-ace-of-spades-motörhead a schema:MusicComposition ;
+    schema:name "Ace of Spades" .
+
+cmk:composition-adagietto-from-symphony-no-5-excerpt-gustav-mahler a schema:MusicComposition ;
+    schema:composer cmk:gustav-mahler ;
+    schema:name "Adagietto from Symphony No. 5 [excerpt]" .
+
+cmk:composition-allegro-from-symphony-no-10-dmitry-shostakovich a schema:MusicComposition ;
+    schema:composer cmk:dmitri-shostakovich ;
+    schema:name "Allegro from Symphony No. 10" .
+
+cmk:composition-callirhoë-cécile-chaminade a schema:MusicComposition ;
+    schema:composer cmk:cécile-chaminade ;
+    schema:name "Callirhoë" .
+
+cmk:composition-can-the-can-mike-chapman-nicky-chinn a schema:MusicComposition ;
+    schema:name "Can the Can" .
+
+cmk:composition-carmen-suite-les-toreadors-georges-bizet a schema:MusicComposition ;
+    schema:composer cmk:georges-bizet ;
+    schema:name "Carmen Suite (Les Toreadors)" .
+
+cmk:composition-clap-your-hands-drewe a schema:MusicComposition ;
+    schema:name "Clap Your Hands" .
+
+cmk:composition-cold-earth-cope a schema:MusicComposition ;
+    schema:name "Cold Earth" .
+
+cmk:composition-doing-it-to-death-the-kills a schema:MusicComposition ;
+    schema:name "Doing it to Death" .
+
+cmk:composition-enigma-variations-theme-iv-xi-vii-edward-elgar a schema:MusicComposition ;
+    schema:composer cmk:edward-elgar ;
+    schema:name "Enigma Variations (Theme, IV, XI, VII)" .
+
+cmk:composition-enter-sandman-metallica a schema:MusicComposition ;
+    schema:name "Enter Sandman" .
+
+cmk:composition-excerpts-from-symphony-no-3-organ-camille-saint-saëns a schema:MusicComposition ;
+    schema:composer cmk:camille-saint-saëns ;
+    schema:name "Excerpts from Symphony No. 3, 'Organ'" .
+
+cmk:composition-grasswalk-from-plants-vs-zombies-laura-shigihara a schema:MusicComposition ;
+    schema:composer cmk:laura-shigihara ;
+    schema:name "Grasswalk from Plants vs. Zombies" .
+
+cmk:composition-hard-rock-hallelujah-lordi a schema:MusicComposition ;
+    schema:name "Hard Rock Hallelujah" .
+
+cmk:composition-i-once-saw-the-face-of-god-rees a schema:MusicComposition ;
+    schema:name "I Once Saw The Face Of God" .
+
+cmk:composition-kashmir-led-zeppelin a schema:MusicComposition ;
+    schema:composer cmk:led-zeppelin ;
+    schema:name "Kashmir" .
+
+cmk:composition-knockin-on-heaven-s-door-bob-dylan a schema:MusicComposition ;
+    schema:name "Knockin' on Heaven's Door" .
+
+cmk:composition-mars-from-the-planets-gustav-holst a schema:MusicComposition ;
+    schema:composer cmk:gustav-holst ;
+    schema:name "Mars from 'The Planets'" .
+
+cmk:composition-orion-metallica a schema:MusicComposition ;
+    schema:name "Orion" .
+
+cmk:composition-overture-don-giovanni-wolfgang-mozart a schema:MusicComposition ;
+    schema:composer cmk:wa-mozart ;
+    schema:name "Overture, Don Giovanni" .
+
+cmk:composition-papalotes-cristina-ortiz a schema:MusicComposition ;
+    schema:composer cmk:cristina-ortiz ;
+    schema:name "Papalotes" .
+
+cmk:composition-ride-of-the-valkyries-from-die-walküre-richard-wagner a schema:MusicComposition ;
+    schema:composer cmk:richard-wagner ;
+    schema:name "'Ride of the Valkyries' from Die Walküre" .
+
+cmk:composition-steampunk-blizzard-nelson a schema:MusicComposition ;
+    schema:name "Steampunk Blizzard" .
+
+cmk:composition-summer-from-the-four-seasons-antonio-vivaldi a schema:MusicComposition ;
+    schema:composer cmk:antonio-vivaldi ;
+    schema:name "'Summer' from The Four Seasons" .
+
+cmk:composition-symphony-no-5-1st-movement-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Symphony No 5 (1st movement)" .
+
+cmk:composition-the-avengers-theme-alan-silvestri a schema:MusicComposition ;
+    schema:composer cmk:alan-silvestri ;
+    schema:name "The Avengers (Theme)" .
+
+cmk:composition-the-firebird-suite-1919-finale-igor-stravinsky a schema:MusicComposition ;
+    schema:composer cmk:igor-stravinsky ;
+    schema:name "The Firebird Suite (1919) (Finale)" .
+
+cmk:composition-the-iron-foundry-aleksandr-mosolov a schema:MusicComposition ;
+    schema:composer cmk:aleksandr-mosolov ;
+    schema:name "The Iron Foundry" .
+
+cmk:composition-violin-concerto-performed-by-nicola-benedetti-edward-elgar a schema:MusicComposition ;
+    schema:composer cmk:edward-elgar ;
+    schema:name "Violin Concerto (performed by Nicola Benedetti)" .
+
+cmk:marlowe-theatre a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6772005> ;
+    schema:addressLocality cmk:canterbury ;
+    schema:latitude 51.281 ;
+    schema:longitude 1.07851 ;
+    schema:name "Marlowe Theatre" ;
+    schema:streetAddress "The Friars, Canterbury, Kent, CT1 2AS, England" .
+
+cmk:megaron-athens-concert-hall a cmo:Venue ;
+    owl:sameAs <https://musicbrainz.org/place/173f740d-4bfb-4a39-b426-3c712d872ae7> ;
+    schema:addressLocality cmk:athens ;
+    schema:latitude 37.981111 ;
+    schema:longitude 23.754167 ;
+    schema:name "Megaron – Athens Concert Hall" ;
+    schema:streetAddress "Vas. Sofias, Athens 115 21" .
+
+cmk:programme-basingstoke-multiple-venues-1776614400 a cmo:Programme ;
+    cmo:contains-music-by cmk:edward-elgar ;
+    cmo:is-performed-at cmk:basingstoke-multiple-venues-1776614400 ;
+    cmo:musical-content "Elgar - Violin Concerto (performed by Nicola Benedetti)"^^xsd:string ;
+    schema:hasPart cmk:composition-violin-concerto-performed-by-nicola-benedetti-edward-elgar .
+
+cmk:programme-de-montfort-hall-1778368800 a cmo:Programme ;
+    cmo:contains-music-by cmk:alan-silvestri,
+        cmk:cristina-ortiz,
+        cmk:edward-elgar,
+        cmk:georges-bizet,
+        cmk:igor-stravinsky,
+        cmk:laura-shigihara,
+        cmk:ludwig-van-beethoven,
+        cmk:wa-mozart ;
+    cmo:is-performed-at cmk:de-montfort-hall-1778368800 ;
+    cmo:musical-content """Mozart - Overture, Don Giovanni
+Beethoven - Symphony No 5 (1st movement)
+Stravinsky - The Firebird Suite (1919) (Finale)
+Elgar - Enigma Variations (Theme, IV, XI, VII)
+Ortiz - Papalotes
+Shigihara - Grasswalk from Plants vs. Zombies
+Silvestri - The Avengers (Theme)
+Bizet - Carmen Suite (Les Toreadors)"""^^xsd:string ;
+    schema:hasPart cmk:composition-carmen-suite-les-toreadors-georges-bizet,
+        cmk:composition-enigma-variations-theme-iv-xi-vii-edward-elgar,
+        cmk:composition-grasswalk-from-plants-vs-zombies-laura-shigihara,
+        cmk:composition-overture-don-giovanni-wolfgang-mozart,
+        cmk:composition-papalotes-cristina-ortiz,
+        cmk:composition-symphony-no-5-1st-movement-ludwig-van-beethoven,
+        cmk:composition-the-avengers-theme-alan-silvestri,
+        cmk:composition-the-firebird-suite-1919-finale-igor-stravinsky .
+
+cmk:programme-de-montfort-hall-1778389200 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:johannes-brahms,
+        cmk:robert-schumann ;
+    cmo:is-performed-at cmk:de-montfort-hall-1778389200 ;
+    cmo:musical-content """Dvořák: Vanda Overture
+Schumann: Cello Concerto
+Brahms: Symphony No. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-robert-schumann,
+        cmk:composition-symphony-no-1-johannes-brahms,
+        cmk:composition-vanda-overture-antonín-dvořák .
+
+cmk:programme-megaron-athens-concert-hall-1778648200 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:johannes-brahms,
+        cmk:robert-schumann ;
+    cmo:is-performed-at cmk:megaron-athens-concert-hall-1778648200 ;
+    cmo:musical-content """Dvořák - Vanda Overture
+Schumann - Cello Concerto
+Brahms - Symphony No. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-robert-schumann,
+        cmk:composition-symphony-no-1-johannes-brahms,
+        cmk:composition-vanda-overture-antonín-dvořák .
+
+cmk:programme-royal-festival-hall-1776689400 a cmo:Programme ;
+    cmo:contains-music-by cmk:claude-debussy,
+        cmk:cécile-chaminade,
+        cmk:edward-elgar ;
+    cmo:is-performed-at cmk:royal-festival-hall-1776689400 ;
+    cmo:musical-content """Elgar - Violin Concerto
+Chaminade - Callirhoë Suite
+Debussy - La Mer"""^^xsd:string ;
+    schema:hasPart cmk:composition-callirhoë-suite-cécile-chaminade,
+        cmk:composition-la-mer-claude-debussy,
+        cmk:composition-violin-concerto-edward-elgar .
+
+cmk:programme-royal-festival-hall-1776707400 a cmo:Programme ;
+    cmo:contains-music-by cmk:claude-debussy,
+        cmk:cécile-chaminade,
+        cmk:edward-elgar ;
+    cmo:is-performed-at cmk:royal-festival-hall-1776707400 ;
+    cmo:musical-content """Elgar - Violin Concerto
+Chaminade - Callirhoë Suite
+Debussy - La Mer"""^^xsd:string ;
+    schema:hasPart cmk:composition-callirhoë-suite-cécile-chaminade,
+        cmk:composition-la-mer-claude-debussy,
+        cmk:composition-violin-concerto-edward-elgar .
+
+cmk:programme-royal-festival-hall-1776906600 a cmo:Programme ;
+    cmo:contains-music-by cmk:aleksandr-mosolov,
+        cmk:antonio-vivaldi,
+        cmk:camille-saint-saëns,
+        cmk:dmitri-shostakovich,
+        cmk:gustav-holst,
+        cmk:gustav-mahler,
+        cmk:led-zeppelin,
+        cmk:richard-wagner ;
+    cmo:is-performed-at cmk:royal-festival-hall-1776906600 ;
+    cmo:musical-content """Wagner – 'Ride of the Valkyries' from Die Walküre
+Metallica – Orion
+Mike Chapman & Nicky Chinn – Can the Can
+Shostakovich – Allegro from Symphony No. 10
+Metallica – Enter Sandman
+Nelson – Steampunk Blizzard
+The Kills – Doing it to Death
+Mosolov – The Iron Foundry
+Holst – Mars from 'The Planets'
+Motörhead – Ace of Spades
+Mahler – Adagietto from Symphony No. 5 [excerpt]
+Bob Dylan – Knockin' on Heaven's Door
+Led Zeppelin – Kashmir
+Vivaldi – 'Summer' from The Four Seasons
+Saint-Saëns – Excerpts from Symphony No. 3, 'Organ'
+Lordi – Hard Rock Hallelujah"""^^xsd:string ;
+    schema:hasPart cmk:composition-ace-of-spades-motörhead,
+        cmk:composition-adagietto-from-symphony-no-5-excerpt-gustav-mahler,
+        cmk:composition-allegro-from-symphony-no-10-dmitry-shostakovich,
+        cmk:composition-can-the-can-mike-chapman-nicky-chinn,
+        cmk:composition-doing-it-to-death-the-kills,
+        cmk:composition-enter-sandman-metallica,
+        cmk:composition-excerpts-from-symphony-no-3-organ-camille-saint-saëns,
+        cmk:composition-hard-rock-hallelujah-lordi,
+        cmk:composition-kashmir-led-zeppelin,
+        cmk:composition-knockin-on-heaven-s-door-bob-dylan,
+        cmk:composition-mars-from-the-planets-gustav-holst,
+        cmk:composition-orion-metallica,
+        cmk:composition-ride-of-the-valkyries-from-die-walküre-richard-wagner,
+        cmk:composition-steampunk-blizzard-nelson,
+        cmk:composition-summer-from-the-four-seasons-antonio-vivaldi,
+        cmk:composition-the-iron-foundry-aleksandr-mosolov .
+
+cmk:programme-royal-festival-hall-1778453400 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:johannes-brahms,
+        cmk:robert-schumann ;
+    cmo:is-performed-at cmk:royal-festival-hall-1778453400 ;
+    cmo:musical-content """Dvořák - Vanda Overture
+Schumann - Cello Concerto
+Brahms - Symphony No. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-robert-schumann,
+        cmk:composition-symphony-no-1-johannes-brahms,
+        cmk:composition-vanda-overture-antonín-dvořák .
+
+cmk:programme-royal-festival-hall-1778475001 a cmo:Programme ;
+    cmo:is-performed-at cmk:royal-festival-hall-1778475001 ;
+    cmo:musical-content """Cope - Cold Earth
+Rees - I Once Saw The Face Of God
+Drewe - Clap Your Hands"""^^xsd:string ;
+    schema:hasPart cmk:composition-clap-your-hands-drewe,
+        cmk:composition-cold-earth-cope,
+        cmk:composition-i-once-saw-the-face-of-god-rees .
+
+cmk:programme-royal-festival-hall-1778481400 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:johannes-brahms,
+        cmk:robert-schumann ;
+    cmo:is-performed-at cmk:royal-festival-hall-1778481400 ;
+    cmo:musical-content """Dvořák - Vanda Overture
+Schumann - Cello Concerto
+Brahms - Symphony No. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-robert-schumann,
+        cmk:composition-symphony-no-1-johannes-brahms,
+        cmk:composition-vanda-overture-antonín-dvořák .
+
+cmk:programme-the-anvil-1776647800 a cmo:Programme ;
+    cmo:contains-music-by cmk:claude-debussy,
+        cmk:cécile-chaminade,
+        cmk:edward-elgar ;
+    cmo:is-performed-at cmk:the-anvil-1776647800 ;
+    cmo:musical-content """Elgar - Violin Concerto
+Chaminade - Callirhoë
+Debussy - La Mer"""^^xsd:string ;
+    schema:hasPart cmk:composition-callirhoë-cécile-chaminade,
+        cmk:composition-la-mer-claude-debussy,
+        cmk:composition-violin-concerto-edward-elgar .
+
+cmk:royal-festival-hall-1778475001 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1778475001 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Music of Today: Composers' Academy" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-07T18:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/music-of-today-composers-academy-2026/"^^xsd:anyURI .
+
+cmk:southbank-centre a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2339207> ;
+    schema:addressLocality cmk:london-borough-of-lambeth ;
+    schema:latitude 51.506064 ;
+    schema:longitude -0.116306 ;
+    schema:name "Southbank Centre" .
+
+cmk:composition-callirhoë-suite-cécile-chaminade a schema:MusicComposition ;
+    schema:composer cmk:cécile-chaminade ;
+    schema:name "Callirhoë Suite" .
+
+cmk:de-montfort-hall a cmo:ConcertHall ;
+    schema:name "De Montfort Hall" .
+
+cmk:the-anvil a cmo:Venue ;
+    owl:sameAs <https://musicbrainz.org/place/70927aff-84da-4005-9337-f306a1fb16bf> ;
+    schema:addressLocality cmk:basingstoke ;
+    schema:latitude 51.266677 ;
+    schema:longitude -1.088933 ;
+    schema:name "The Anvil" .
+
+cmk:composition-la-mer-claude-debussy a schema:MusicComposition ;
+    schema:composer cmk:claude-debussy ;
+    schema:name "La Mer",
+        "La mer" .
+
+cmk:composition-violin-concerto-edward-elgar a schema:MusicComposition ;
+    schema:composer cmk:edward-elgar ;
+    schema:name "Violin Concerto" .
+
+cmk:de-montfort-hall-1778389200 a mo:Performance ;
+    cmo:has-programme cmk:programme-de-montfort-hall-1778389200 ;
+    schema:location cmk:de-montfort-hall ;
+    schema:name "Leicester: Leonidas Kavakos and Kian Soltani" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-06T19:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/leicester-leonidas-kavakos-and-kian-soltani/"^^xsd:anyURI .
+
+cmk:megaron-athens-concert-hall-1778648200 a mo:Performance ;
+    cmo:has-programme cmk:programme-megaron-athens-concert-hall-1778648200 ;
+    schema:location cmk:megaron-athens-concert-hall ;
+    schema:name "Athens: Leonidas Kavakos and Kian Soltani" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-09T20:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/athens-leonidas-kavakos-and-kian-soltani/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1776689400 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1776689400 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Open Rehearsal: Nicola Benedetti plays Elgar" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-19T10:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/open-rehearsal-nicola-benedet/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1776707400 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1776707400 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Nicola Benedetti plays Elgar" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-19T15:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/nicola-benedetti-plays-elgar/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1778453400 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1778453400 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Open Rehearsal: Kavakos conducts Dvořák, Schumann & Brahms" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-07T10:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/open-rehearsal-kavakos-2/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1778481400 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1778481400 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Kavakos conducts Dvořák, Schumann & Brahms" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-07T19:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/kavakos-conducts-dvorak-schumann-brahms/"^^xsd:anyURI .
+
+cmk:the-anvil-1776647800 a mo:Performance ;
+    cmo:has-programme cmk:programme-the-anvil-1776647800 ;
+    schema:location cmk:the-anvil ;
+    schema:name "Basingstoke: Nicola Benedetti plays Elgar" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-18T19:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/basingstoke-nicola-benedetti-plays-elgar/"^^xsd:anyURI .
+
+cmk:composition-cello-concerto-robert-schumann a schema:MusicComposition ;
+    schema:composer cmk:robert-schumann ;
+    schema:name "Cello Concerto" .
+
+cmk:composition-symphony-no-1-johannes-brahms a schema:MusicComposition ;
+    schema:composer cmk:johannes-brahms ;
+    schema:name "Symphony No. 1" .
+
+cmk:composition-vanda-overture-antonín-dvořák a schema:MusicComposition ;
+    schema:composer cmk:antonín-dvořák ;
+    schema:name "Vanda Overture" .
+
+cmk:de-montfort-hall-1778368800 a mo:Performance ;
+    cmo:has-programme cmk:programme-de-montfort-hall-1778368800 ;
+    schema:location cmk:de-montfort-hall ;
+    schema:name "Leicester: Orchestra Unwrapped" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-06T13:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/leicester-orchestra-unwrapped-2025-26/"^^xsd:anyURI .
+
+cmk:royal-festival-hall-1778475000 a mo:Performance ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Philharmonia debates... Music & Mentoring" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-05-07T18:00:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/philharmonia-debates-music-mentoring/"^^xsd:anyURI .
+
+cmk:royal-festival-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:southbank-centre ;
+    schema:name "Royal Festival Hall" .
+
+cmk:royal-festival-hall-1776906600 a mo:Performance ;
+    cmo:has-programme cmk:programme-royal-festival-hall-1776906600 ;
+    schema:location cmk:royal-festival-hall ;
+    schema:name "Forged in Sound: Heavy Metal Orchestrated" ;
+    schema:organizer cmk:philharmonia-orchestra ;
+    schema:startDate "2026-04-22T19:30:00"^^xsd:dateTime ;
+    schema:url "https://philharmonia.co.uk/whats-on/forged-in-sound-heavy-metal-orchestrated/"^^xsd:anyURI .
+

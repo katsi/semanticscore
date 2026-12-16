@@ -1,0 +1,130 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:albrecht-maurer a foaf:Person ;
+    foaf:familyName "Maurer" ;
+    foaf:firstName "Albrecht" ;
+    cmo:known-as-a cmk:instrumentalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:joško-ćaleta a foaf:Person ;
+    foaf:familyName "Ćaleta" ;
+    foaf:firstName "Joško" ;
+    cmo:known-as-a cmk:conductor,
+        cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:jure-miloš a foaf:Person ;
+    foaf:familyName "Miloš" ;
+    foaf:firstName "Jure" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:katarina-livljanić a foaf:Person ;
+    foaf:familyName "Livljanić" ;
+    foaf:firstName "Katarina" ;
+    cmo:known-as-a cmk:conductor,
+        cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:magdalena-kožená a foaf:Person ;
+    foaf:familyName "Kožená" ;
+    foaf:firstName "Magdalena" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:sings-in cmk:isarphilharmonie-1746577200,
+        cmk:isarphilharmonie-1746663600,
+        cmk:isarphilharmonie-1746746400 .
+
+cmk:milivoj-rilov a foaf:Person ;
+    foaf:familyName "Rilov" ;
+    foaf:firstName "Milivoj" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:nikola-damjanović a foaf:Person ;
+    foaf:familyName "Damjanović" ;
+    foaf:firstName "Nikola" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:norbert-rodenkirchen a foaf:Person ;
+    foaf:familyName "Rodenkirchen" ;
+    foaf:firstName "Norbert" ;
+    cmo:known-as-a cmk:flautist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:orlandosaal-1746626400 a mo:Performance ;
+    schema:location cmk:orlandosaal ;
+    schema:name "Musik-Express" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-08T10:00:00"^^xsd:dateTime .
+
+cmk:orlandosaal-1746633600 a mo:Performance ;
+    schema:location cmk:orlandosaal ;
+    schema:name "Musik-Express" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-08T12:00:00"^^xsd:dateTime .
+
+cmk:orlandosaal-1746712800 a mo:Performance ;
+    schema:location cmk:orlandosaal ;
+    schema:name "Musik-Express" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-09T11:00:00"^^xsd:dateTime .
+
+cmk:orlandosaal-1746723600 a mo:Performance ;
+    schema:location cmk:orlandosaal ;
+    schema:name "Musik-Express" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-09T14:00:00"^^xsd:dateTime .
+
+cmk:simon-rattle a foaf:Person ;
+    foaf:familyName "Rattle" ;
+    foaf:firstName "Simon" ;
+    cmo:conducts-in cmk:isarphilharmonie-1746577200,
+        cmk:isarphilharmonie-1746663600,
+        cmk:isarphilharmonie-1746746400 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:srecko-damjanović a foaf:Person ;
+    foaf:familyName "Damjanović" ;
+    foaf:firstName "Srecko" ;
+    cmo:known-as-a cmk:vocalist ;
+    cmo:performs-in cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 .
+
+cmk:germanisches-nationalmuseum-aufseßsaal a cmo:Venue ;
+    schema:name "Germanisches Nationalmuseum, Aufseßsaal" .
+
+cmk:isarphilharmonie-1746577200 a mo:Performance ;
+    schema:location cmk:isarphilharmonie ;
+    schema:name "Sir Simon Rattle & Magdalena Kožená" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-07T20:00:00"^^xsd:dateTime .
+
+cmk:isarphilharmonie-1746663600 a mo:Performance ;
+    schema:location cmk:isarphilharmonie ;
+    schema:name "Sir Simon Rattle & Magdalena Kožená" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-08T20:00:00"^^xsd:dateTime .
+
+cmk:isarphilharmonie-1746746400 a mo:Performance ;
+    schema:location cmk:isarphilharmonie ;
+    schema:name "Sir Simon Rattle & Magdalena Kožená" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-09T19:00:00"^^xsd:dateTime .
+
+cmk:isarphilharmonie a cmo:Venue ;
+    schema:name "Isarphilharmonie" .
+
+cmk:orlandosaal a cmo:Venue ;
+    schema:name "Orlandosaal" .
+
+cmk:germanisches-nationalmuseum-aufseßsaal-1746489600 a mo:Performance ;
+    schema:location cmk:germanisches-nationalmuseum-aufseßsaal ;
+    schema:name "Heretical Angels" ;
+    schema:organizer cmk:symphonieorchester-des-bayerischen-rundfunks ;
+    schema:startDate "2026-05-06T19:00:00"^^xsd:dateTime .
+

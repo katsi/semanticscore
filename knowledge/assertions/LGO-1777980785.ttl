@@ -1,0 +1,27 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:großer-saal a cmo:ConcertHall ;
+    schema:name "Großer Saal"^^xsd:string .
+
+cmk:michael-schönheit a foaf:Person ;
+    foaf:familyName "Schönheit" ;
+    foaf:firstName "Michael" ;
+    cmo:known-as-a cmk:organist ;
+    cmo:plays-in cmk:großer-saal-1746097200,
+        cmk:großer-saal-1746104400 .
+
+cmk:großer-saal-1746097200 a mo:Performance ;
+    schema:name "Orgel-Zwergenkonzert - Bilder einer Ausstellung"^^xsd:string ;
+    schema:organizer cmk:leipzig-gewandhaus-orchestra ;
+    schema:startDate "2026-05-05T09:00:00"^^xsd:dateTime .
+
+cmk:großer-saal-1746104400 a mo:Performance ;
+    schema:name "Orgel-Zwergenkonzert - Bilder einer Ausstellung"^^xsd:string ;
+    schema:organizer cmk:leipzig-gewandhaus-orchestra ;
+    schema:startDate "2026-05-05T11:00:00"^^xsd:dateTime .
+

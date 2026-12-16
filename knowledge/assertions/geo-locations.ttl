@@ -1,0 +1,36 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+cmk:finland a skos:Concept,
+        schema:Country ;
+    owl:sameAs <http://www.wikidata.org/entity/Q33> ;
+    skos:inScheme cmk:geo-locations ;
+    skos:prefLabel "Finland"@en ;
+    schema:name "Finland" .
+
+cmk:germany a skos:Concept,
+        schema:Country ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183> ;
+    skos:inScheme cmk:geo-locations ;
+    skos:prefLabel "Germany"@en ;
+    schema:name "Germany" .
+
+cmk:netherlands a skos:Concept,
+        schema:Country ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55> ;
+    skos:inScheme cmk:geo-locations ;
+    skos:prefLabel "Netherlands"@en ;
+    schema:name "Netherlands" .
+
+cmk:united-kingdom a skos:Concept,
+        schema:Country ;
+    owl:sameAs <http://www.wikidata.org/entity/Q145> ;
+    skos:inScheme cmk:geo-locations ;
+    skos:prefLabel "United Kingdom"@en ;
+    schema:name "United Kingdom" .
+
+cmk:geo-locations a skos:ConceptScheme ;
+    skos:prefLabel "Geographic locations"@en .
+

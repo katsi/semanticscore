@@ -1,0 +1,282 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:antti-rissanen a foaf:Person ;
+    foaf:familyName "Rissanen" ;
+    foaf:firstName "Antti" ;
+    cmo:conducts-in cmk:hyvinkaasali-20250912T1900,
+        cmk:hyvinkaasali-20260912T1900 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:hameenlinnan-raatihuone a cmo:Venue ;
+    rdfs:label "Hämeenlinnan Raatihuone" .
+
+cmk:hyvinkaan-kaupungintalo a cmo:Venue ;
+    rdfs:label "Hyvinkään kaupungintalo" .
+
+cmk:hyvinkaan-orkesterin-kamarimusiikkiyhtye a foaf:Group ;
+    rdfs:label "Hyvinkään Orkesterin kamarimusiikkiyhtye" ;
+    cmo:known-as-a cmk:chamber-ensemble ;
+    cmo:performs-in cmk:hameenlinnan-raatihuone-20250827T1800,
+        cmk:hyvinkaan-kaupungintalo-20250826T1900 .
+
+cmk:hyvinkaasali a cmo:ConcertHall,
+        cmo:Venue ;
+    rdfs:label "Hyvinkääsali" .
+
+cmk:janne-nisonen a foaf:Person ;
+    foaf:familyName "Nisonen" ;
+    foaf:firstName "Janne" ;
+    cmo:conducts-in cmk:hyvinkaasali-20250924T1900,
+        cmk:hyvinkaasali-20260924T1900 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:jukka-untamala a foaf:Person ;
+    foaf:familyName "Untamala" ;
+    foaf:firstName "Jukka" ;
+    cmo:conducts-in cmk:hyvinkaasali-20251022T1900,
+        cmk:hyvinkaasali-20261022T1900 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kirill-kozlovsky a foaf:Person ;
+    foaf:familyName "Kozlovsky" ;
+    foaf:firstName "Kirill" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:hyvinkaasali-20250924T1900,
+        cmk:hyvinkaasali-20260924T1900 .
+
+cmk:lilja-haatainen a foaf:Person ;
+    foaf:familyName "Haatainen" ;
+    foaf:firstName "Lilja" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:hyvinkaasali-20251231T1800,
+        cmk:hyvinkaasali-20261231T1800 .
+
+cmk:malla-vivolin a foaf:Person ;
+    foaf:familyName "Vivolin" ;
+    foaf:firstName "Malla" ;
+    cmo:known-as-a cmk:flautist,
+        cmk:flutist ;
+    cmo:plays-in cmk:hyvinkaasali-20251022T1900,
+        cmk:hyvinkaasali-20261022T1900 .
+
+cmk:marjukka-tepponen a foaf:Person ;
+    foaf:familyName "Tepponen" ;
+    foaf:firstName "Marjukka" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:hyvinkaasali-20251119T1900,
+        cmk:hyvinkaasali-20261119T1900 .
+
+cmk:pauli-hanhiniemi a foaf:Person ;
+    foaf:familyName "Hanhiniemi" ;
+    foaf:firstName "Pauli" ;
+    cmo:known-as-a cmk:soloist ;
+    cmo:performs-in cmk:hyvinkaasali-20250912T1900,
+        cmk:hyvinkaasali-20260912T1900 .
+
+cmk:tuomas-pirila a foaf:Person ;
+    foaf:familyName "Pirilä" ;
+    foaf:firstName "Tuomas" ;
+    cmo:conducts-in cmk:hyvinkaasali-20251119T1900,
+        cmk:hyvinkaasali-20251231T1800,
+        cmk:hyvinkaasali-20261119T1900,
+        cmk:hyvinkaasali-20261231T1800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:chamber-ensemble a cmo:musical-identity .
+
+cmk:composition-adagio-pianosonaatista-jousiorkesterisovitus-viktor-ullmann a schema:MusicComposition ;
+    schema:composer cmk:viktor-ullmann ;
+    schema:name "Adagio (pianosonaatista, jousiorkesterisovitus)" .
+
+cmk:composition-des-knaben-wunderhorn-gustav-mahler a schema:MusicComposition ;
+    schema:composer cmk:gustav-mahler ;
+    schema:dateCreated "1887"^^xsd:gYear ;
+    schema:name "Des Knaben Wunderhorn" .
+
+cmk:composition-hamlet-franz-liszt a schema:MusicComposition ;
+    schema:composer cmk:franz-liszt ;
+    schema:name "Hamlet" .
+
+cmk:composition-huilukvartetto-nro-1-d-duuri-wa-mozart a schema:MusicComposition ;
+    schema:composer cmk:wa-mozart ;
+    schema:name "Huilukvartetto nro 1 D-duuri" .
+
+cmk:composition-intermezzo-op-161-helvi-leiviskä a schema:MusicComposition ;
+    schema:composer cmk:helvi-leiviskä ;
+    schema:dateCreated "1940"^^xsd:gYear ;
+    schema:name "Intermezzo op. 16/1" .
+
+cmk:composition-kamarisinfonia-op-73a-dmitri-shostakovich a schema:MusicComposition ;
+    schema:composer cmk:dmitri-shostakovich ;
+    schema:name "Kamarisinfonia op. 73a" .
+
+cmk:composition-klarinettikvintetto-op-115-johannes-brahms a schema:MusicComposition ;
+    schema:composer cmk:johannes-brahms ;
+    schema:name "Klarinettikvintetto op. 115" .
+
+cmk:composition-rising-joan-tower a schema:MusicComposition ;
+    schema:composer cmk:joan-tower ;
+    schema:dateCreated "2009"^^xsd:gYear ;
+    schema:name "Rising" .
+
+cmk:composition-sinfonia-nro-4-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Sinfonia nro 4" .
+
+cmk:composition-symphony-no-4-pyotr-ilyich-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Symphony No. 4" .
+
+cmk:composition-terral-sebastian-fagerlund a schema:MusicComposition ;
+    schema:composer cmk:sebastian-fagerlund ;
+    schema:dateCreated "2021"^^xsd:gYear ;
+    schema:name "Terral" .
+
+cmk:composition-vier-temperamente-neljä-temperamenttia-paul-hindemith a schema:MusicComposition ;
+    schema:composer cmk:paul-hindemith ;
+    schema:name "Vier Temperamente (Neljä temperamenttia)" .
+
+cmk:flautist a cmo:musical-identity .
+
+cmk:flutist a cmo:musical-identity .
+
+cmk:pianist a cmo:musical-identity .
+
+cmk:soloist a cmo:musical-identity .
+
+cmk:soprano a cmo:musical-identity .
+
+cmk:violinist a cmo:musical-identity .
+
+cmk:hameenlinnan-raatihuone-20250827T1800 a mo:Performance ;
+    cmo:performed-work cmk:kamarimusiikkia-kesaillassa ;
+    schema:name "Kamarimusiikkia kesäillassa" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-08-27T18:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/kamarimusiikkia-kesäillassa2/"^^xsd:anyURI .
+
+cmk:hyvinkaan-kaupungintalo-20250826T1900 a mo:Performance ;
+    cmo:performed-work cmk:kamarimusiikkia-kesaillassa ;
+    schema:name "Kamarimusiikkia kesäillassa" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-08-26T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/kamarimusiikkia-kesäillassa/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20250912T1900 a mo:Performance ;
+    cmo:performed-work cmk:sydan-vasta-puolillaan ;
+    schema:name "Sydän vasta puolillaan" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-09-12T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/sydän-vasta-puolillaan/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20251231T1800 a mo:Performance ;
+    cmo:performed-work cmk:uv-a-la-francaise ;
+    schema:name "UV! À la française" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-12-31T18:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/uv!-à-la-française/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20260912T1900 a mo:Performance ;
+    cmo:has-programme cmk:sydan-vasta-puolillaan ;
+    schema:name "Sydän vasta puolillaan" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2026-09-12T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/konsertit/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20261231T1800 a mo:Performance ;
+    cmo:has-programme cmk:uv-a-la-francaise ;
+    schema:name "UV! À la française" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2026-12-31T18:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/konsertit/"^^xsd:anyURI .
+
+cmk:kamarimusiikkia-kesaillassa a cmo:Programme ;
+    rdfs:label "Kamarimusiikkia kesäillassa" ;
+    cmo:is-performed-at cmk:hameenlinnan-raatihuone-20250827T1800,
+        cmk:hyvinkaan-kaupungintalo-20250826T1900 ;
+    schema:hasPart cmk:composition-huilukvartetto-nro-1-d-duuri-wa-mozart,
+        cmk:composition-klarinettikvintetto-op-115-johannes-brahms,
+        cmk:composition-rising-joan-tower .
+
+cmk:sydan-vasta-puolillaan a cmo:Programme ;
+    rdfs:label "Sydän vasta puolillaan" .
+
+cmk:tarinoita a cmo:Programme ;
+    rdfs:label "Tarinoita" ;
+    cmo:is-performed-at cmk:hyvinkaasali-20251119T1900,
+        cmk:hyvinkaasali-20261119T1900 ;
+    schema:hasPart cmk:composition-des-knaben-wunderhorn-gustav-mahler,
+        cmk:composition-hamlet-franz-liszt,
+        cmk:composition-symphony-no-4-pyotr-ilyich-tchaikovsky .
+
+cmk:terral-maa-kutsuu a cmo:Programme ;
+    rdfs:label "Terral - Maa kutsuu" ;
+    cmo:is-performed-at cmk:hyvinkaasali-20251022T1900,
+        cmk:hyvinkaasali-20261022T1900 ;
+    schema:hasPart cmk:composition-intermezzo-op-161-helvi-leiviskä,
+        cmk:composition-sinfonia-nro-4-ludwig-van-beethoven,
+        cmk:composition-terral-sebastian-fagerlund .
+
+cmk:uv-a-la-francaise a cmo:Programme ;
+    rdfs:label "UV! À la française" .
+
+cmk:vaiennetut-aanet a cmo:Programme ;
+    rdfs:label "Vaiennetut äänet" ;
+    cmo:is-performed-at cmk:hyvinkaasali-20250924T1900,
+        cmk:hyvinkaasali-20260924T1900 ;
+    schema:hasPart cmk:composition-adagio-pianosonaatista-jousiorkesterisovitus-viktor-ullmann,
+        cmk:composition-kamarisinfonia-op-73a-dmitri-shostakovich,
+        cmk:composition-vier-temperamente-neljä-temperamenttia-paul-hindemith .
+
+cmk:hyvinkaasali-20250924T1900 a mo:Performance ;
+    cmo:performed-work cmk:vaiennetut-aanet ;
+    schema:name "Vaiennetut äänet" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-09-24T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/vaiennetut-äänet/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20251022T1900 a mo:Performance ;
+    cmo:performed-work cmk:terral-maa-kutsuu ;
+    schema:name "Terral - Maa kutsuu" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-10-22T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/terral-maa-kutsuu/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20251119T1900 a mo:Performance ;
+    cmo:performed-work cmk:tarinoita ;
+    schema:name "Tarinoita" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2025-11-19T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/tarinoita/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20260924T1900 a mo:Performance ;
+    cmo:has-programme cmk:vaiennetut-aanet ;
+    schema:name "Vaiennetut äänet" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2026-09-24T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/konsertit/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20261022T1900 a mo:Performance ;
+    cmo:has-programme cmk:terral-maa-kutsuu ;
+    schema:name "Terral - Maa kutsuu" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2026-10-22T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/konsertit/"^^xsd:anyURI .
+
+cmk:hyvinkaasali-20261119T1900 a mo:Performance ;
+    cmo:has-programme cmk:tarinoita ;
+    schema:name "Tarinoita" ;
+    schema:organizer cmk:hyvinkaanorkesteri ;
+    schema:startDate "2026-11-19T19:00:00"^^xsd:dateTime ;
+    schema:url "https://hyvinkaanorkesteri.fi/konsertit/"^^xsd:anyURI .
+
+cmk:conductor a cmo:musical-identity .
+
+cmk:hyvinkaanorkesteri a schema:Organization .
+
