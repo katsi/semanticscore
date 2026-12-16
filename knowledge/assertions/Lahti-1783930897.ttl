@@ -1,0 +1,769 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:aarne-pelkonen a foaf:Person ;
+    foaf:familyName "Pelkonen" ;
+    foaf:firstName "Aarne" ;
+    cmo:known-as-a cmk:singer ;
+    cmo:sings-in cmk:sibelius-hall-20261030T1300,
+        cmk:sibelius-hall-20261030T1830 .
+
+cmk:ako-kiiski a foaf:Person ;
+    foaf:familyName "Kiiski" ;
+    foaf:firstName "Ako" ;
+    cmo:conducts-in cmk:sibelius-hall-20261030T1300,
+        cmk:sibelius-hall-20261030T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:andreas-brantelid a foaf:Person ;
+    foaf:familyName "Brantelid" ;
+    foaf:firstName "Andreas" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:sibelius-hall-20261008T1830 .
+
+cmk:andrid-poca a foaf:Person ;
+    foaf:familyName "Poca" ;
+    foaf:firstName "Andrid" ;
+    cmo:conducts-in cmk:sibelius-hall-20261008T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:anton-mejias a foaf:Person ;
+    foaf:familyName "Mejias" ;
+    foaf:firstName "Anton" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:sibelius-hall-20260917T1830 .
+
+cmk:atte-kilpinen a foaf:Person ;
+    foaf:familyName "Kilpinen" ;
+    foaf:firstName "Atte" ;
+    cmo:known-as-a cmk:choreographer,
+        cmk:dancer ;
+    cmo:performs-in cmk:sibelius-hall-20261001T1830 .
+
+cmk:barbara-dragan a foaf:Person ;
+    foaf:familyName "Dragan" ;
+    foaf:firstName "Barbara" ;
+    cmo:conducts-in cmk:sibelius-hall-20261015T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:carmen-atte-kilpinen a cmo:Programme .
+
+cmk:dominante-murtosointu a foaf:Person ;
+    foaf:familyName "Murtosointu" ;
+    foaf:firstName "Dominante &" ;
+    cmo:known-as-a cmk:ensemble ;
+    cmo:performs-in cmk:sibelius-hall-20260829T1700 .
+
+cmk:eeva-kontu a foaf:Person ;
+    foaf:familyName "Kontu" ;
+    foaf:firstName "Eeva" ;
+    cmo:conducts-in cmk:sibelius-hall-20261209T1830,
+        cmk:sibelius-hall-20261210T1300,
+        cmk:sibelius-hall-20261210T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:emilia-hoving a foaf:Person ;
+    foaf:familyName "Hoving" ;
+    foaf:firstName "Emilia" ;
+    cmo:conducts-in cmk:sibelius-hall-20261126T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:gabriel-kivivuori-sereno a foaf:Person ;
+    foaf:familyName "Kivivuori-Sereno" ;
+    foaf:firstName "Gabriel" ;
+    cmo:known-as-a cmk:baritone ;
+    cmo:sings-in cmk:sibelius-hall-20260829T1700 .
+
+cmk:hannu-lintu a foaf:Person ;
+    foaf:familyName "Lintu" ;
+    foaf:firstName "Hannu" ;
+    cmo:conducts-in cmk:sibelius-hall-20260827T1830,
+        cmk:sibelius-hall-20260828T1830,
+        cmk:sibelius-hall-20260829T1700,
+        cmk:sibelius-hall-20260917T1830,
+        cmk:sibelius-hall-20270903T1830,
+        cmk:sibelius-hall-20270904T1700,
+        cmk:turku-concert-hall-20260821T1800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:heroic-cello a cmo:Programme .
+
+cmk:iloa-string-quartet a foaf:Person ;
+    foaf:familyName "Quartet" ;
+    foaf:firstName "ILOA String" ;
+    cmo:known-as-a cmk:ensemble ;
+    cmo:performs-in cmk:sibelius-hall-20260829T1430 .
+
+cmk:independence-day-concert a cmo:Programme .
+
+cmk:inmo-yang a foaf:Person ;
+    foaf:familyName "Yang" ;
+    foaf:firstName "Inmo" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:sibelius-hall-20260827T1830,
+        cmk:sibelius-hall-20260828T1530 .
+
+cmk:iris-candelaria a foaf:Person ;
+    foaf:familyName "Candelaria" ;
+    foaf:firstName "Iris" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:sibelius-hall-20261206T1500,
+        cmk:verkatehdas-vanaja-sali-hameenlinna-20261208T1900 .
+
+cmk:javier-perianes a foaf:Person ;
+    foaf:familyName "Perianes" ;
+    foaf:firstName "Javier" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:sibelius-hall-20261126T1830 .
+
+cmk:jean-sibelius-day-gala-concert a cmo:Programme .
+
+cmk:johanna-iivanainen a foaf:Person ;
+    foaf:familyName "Iivanainen" ;
+    foaf:firstName "Johanna" ;
+    cmo:known-as-a cmk:singer ;
+    cmo:sings-in cmk:sibelius-hall-20261030T1300,
+        cmk:sibelius-hall-20261030T1830 .
+
+cmk:jukka-untamala a foaf:Person ;
+    foaf:familyName "Untamala" ;
+    foaf:firstName "Jukka" ;
+    cmo:conducts-in cmk:sibelius-hall-20261206T1500,
+        cmk:verkatehdas-vanaja-sali-hameenlinna-20261208T1900 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kirill-gerstein a foaf:Person ;
+    foaf:familyName "Gerstein" ;
+    foaf:firstName "Kirill" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:sibelius-hall-20260828T1830 .
+
+cmk:lahti-symphony-orchestra-x-rajaton-a-legend-for-25-years a cmo:Programme .
+
+cmk:laila-olavi-unforgettable a cmo:Programme .
+
+cmk:laura-voutilainen a foaf:Person ;
+    foaf:familyName "Voutilainen" ;
+    foaf:firstName "Laura" ;
+    cmo:known-as-a cmk:singer ;
+    cmo:sings-in cmk:sibelius-hall-20261209T1830,
+        cmk:sibelius-hall-20261210T1300,
+        cmk:sibelius-hall-20261210T1830 .
+
+cmk:lilja-haatainen a foaf:Person ;
+    foaf:familyName "Haatainen" ;
+    foaf:firstName "Lilja" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:sibelius-hall-20270903T1830 .
+
+cmk:matilda-lloyd a foaf:Person ;
+    foaf:familyName "Lloyd" ;
+    foaf:firstName "Matilda" ;
+    cmo:known-as-a cmk:trumpeter ;
+    cmo:plays-in cmk:sibelius-hall-20261015T1830 .
+
+cmk:mihails-culpajevs a foaf:Person ;
+    foaf:familyName "Čulpajevs" ;
+    foaf:firstName "Mihails" ;
+    cmo:known-as-a cmk:tenor ;
+    cmo:sings-in cmk:sibelius-hall-20260829T1700 .
+
+cmk:mikael-loponen a foaf:Person ;
+    foaf:familyName "Loponen" ;
+    foaf:firstName "Mikael" ;
+    cmo:conducts-in cmk:sibelius-hall-20261112T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:olga-heikkila a foaf:Person ;
+    foaf:familyName "Heikkilä" ;
+    foaf:firstName "Olga" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:sibelius-hall-20260829T1700 .
+
+cmk:opening-concert-symphonie-fantastique a cmo:Programme .
+
+cmk:ossi-tanner a foaf:Person ;
+    foaf:familyName "Tanner" ;
+    foaf:firstName "Ossi" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:sibelius-hall-20260828T1530 .
+
+cmk:parisian-dreams a cmo:Programme .
+
+cmk:petrus-kahkonen a foaf:Person ;
+    foaf:familyName "Kähkönen" ;
+    foaf:firstName "Petrus" ;
+    cmo:known-as-a cmk:singer ;
+    cmo:sings-in cmk:sibelius-hall-20261209T1830,
+        cmk:sibelius-hall-20261210T1300,
+        cmk:sibelius-hall-20261210T1830 .
+
+cmk:programme-sibelius-hall-20260827T1830 a cmo:Programme ;
+    rdfs:label "SIBELIUS-FESTIVAALI 2026: OPENING CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20260827T1830 ;
+    schema:hasPart cmk:composition-don-juan-richard-strauss,
+        cmk:composition-symphony-no-2-jean-sibelius,
+        cmk:composition-violin-concerto-jean-sibelius .
+
+cmk:programme-sibelius-hall-20260828T1830 a cmo:Programme ;
+    rdfs:label "SIBELIUS FESTIVAL 2026: SYMPHONY CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20260828T1830 ;
+    schema:hasPart cmk:composition-finlandia-jean-sibelius,
+        cmk:composition-piano-concerto-ferruccio-busoni,
+        cmk:composition-symphony-no-3-jean-sibelius,
+        cmk:composition-valse-triste-jean-sibelius .
+
+cmk:programme-sibelius-hall-20260829T1430 a cmo:Programme ;
+    rdfs:label "SIBELIUS FESTIVAL 2026: CHAMBER MUSIC CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20260828T1530,
+        cmk:sibelius-hall-20260829T1430 ;
+    schema:hasPart cmk:composition-four-pieces-op-115-jean-sibelius,
+        cmk:composition-sonata-for-violin-and-piano-in-e-flat-major-op-18-richard-strauss,
+        cmk:composition-three-pieces-op-116-jean-sibelius .
+
+cmk:programme-sibelius-hall-20260829T1700 a cmo:Programme ;
+    rdfs:label "SIBELIUS FESTIVAL 2026: FINAL CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20260829T1700 ;
+    schema:hasPart cmk:composition-bardi-jean-sibelius,
+        cmk:composition-night-ride-and-sunrise-jean-sibelius,
+        cmk:composition-symphony-no-4-jean-sibelius,
+        cmk:composition-the-bells-sergei-rachmaninoff .
+
+cmk:programme-sibelius-hall-20260917T1830 a cmo:Programme ;
+    rdfs:label "OPENING CONCERT: SYMPHONIE FANTASTIQUE" ;
+    cmo:is-performed-at cmk:sibelius-hall-20260917T1830 ;
+    schema:hasPart cmk:composition-batteria-sauli-zinovjev,
+        cmk:composition-piano-concerto-no-2-camille-saint-saëns,
+        cmk:composition-symphonie-fantastique-hector-berlioz .
+
+cmk:programme-sibelius-hall-20261001T1830 a cmo:Programme ;
+    rdfs:label "CARMEN & ATTE KILPINEN" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261001T1830 ;
+    schema:hasPart cmk:composition-carmen-suite-georges-bizet-rodion-štšedrin,
+        cmk:composition-slavonic-dances-op-46-antonín-dvořák .
+
+cmk:programme-sibelius-hall-20261008T1830 a cmo:Programme ;
+    rdfs:label "HEROIC CELLO" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261008T1830 ;
+    schema:hasPart cmk:composition-sinfonia-concertante-sergei-prokofiev,
+        cmk:composition-symphony-no-2-sergei-rachmaninoff .
+
+cmk:programme-sibelius-hall-20261015T1830 a cmo:Programme ;
+    rdfs:label "THE MAGIC OF THE TRUMPET" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261015T1830 ;
+    schema:hasPart cmk:composition-les-préludes-franz-liszt,
+        cmk:composition-symphony-no-4-italian-felix-mendelssohn,
+        cmk:composition-trumpet-concerto-alexander-arutiunian .
+
+cmk:programme-sibelius-hall-20261112T1830 a cmo:Programme ;
+    rdfs:label "SHOSTAKOVICH ENCRYPYTED" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261112T1830 ;
+    schema:hasPart cmk:composition-symphony-no-9-dmitri-shostakovich,
+        cmk:composition-variaciones-concertantes-alberto-ginastera,
+        cmk:composition-violin-concerto-no-2-dmitri-shostakovich .
+
+cmk:programme-sibelius-hall-20261126T1830 a cmo:Programme ;
+    rdfs:label "PARISIAN DREAMS" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261126T1830 ;
+    schema:hasPart cmk:composition-carmen-suite-no-1-georges-bizet,
+        cmk:composition-nights-in-the-gardens-of-spain-manuel-de-falla,
+        cmk:composition-piano-concerto-in-g-major-maurice-ravel,
+        cmk:composition-the-firebird-suite-igor-stravinsky .
+
+cmk:programme-sibelius-hall-20261206T1500 a cmo:Programme ;
+    rdfs:label "INDEPENDENCE DAY CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20261206T1500 ;
+    schema:hasPart cmk:composition-day-night-day-outi-tarkiainen,
+        cmk:composition-finlandia-jean-sibelius,
+        cmk:composition-luonnotar-jean-sibelius,
+        cmk:composition-metsänhaltija-jean-sibelius .
+
+cmk:programme-sibelius-hall-20270903T1830 a cmo:Programme ;
+    rdfs:label "SIBELIUS FESTIVAL 2027: SYMPHONY CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20270903T1830 ;
+    schema:hasPart cmk:composition-fantasia-poetica-väinö-raitio,
+        cmk:composition-four-humoresques-op-89-jean-sibelius,
+        cmk:composition-le-prophéte-ernst-pingoud,
+        cmk:composition-symphony-no-6-jean-sibelius,
+        cmk:composition-symphony-no-7-jean-sibelius,
+        cmk:composition-two-humoresques-op-87-jean-sibelius .
+
+cmk:programme-sibelius-hall-20270904T1700 a cmo:Programme ;
+    rdfs:label "SIBELIUS FESTIVAL 2027: FINAL CONCERT" ;
+    cmo:is-performed-at cmk:sibelius-hall-20270904T1700 ;
+    schema:hasPart cmk:composition-luonnotar-jean-sibelius,
+        cmk:composition-marea-magnus-lindberg,
+        cmk:composition-midnight-sun-variations-outi-tarkiainen,
+        cmk:composition-mirage-kaija-saariaho,
+        cmk:composition-oceanides-jean-sibelius,
+        cmk:composition-tapiola-jean-sibelius .
+
+cmk:programme-turku-concert-hall-20260821T1800 a cmo:Programme ;
+    rdfs:label "SINFONIA LAHTI & HANNU LINTU: SIBELIUS IN TURKU" ;
+    cmo:is-performed-at cmk:turku-concert-hall-20260821T1800 ;
+    schema:hasPart cmk:composition-angels-and-visitations-einojuhani-rautavaara,
+        cmk:composition-finlandia-jean-sibelius,
+        cmk:composition-music-to-the-play-death-jean-sibelius,
+        cmk:composition-symphony-no-2-jean-sibelius .
+
+cmk:programme-verkatehdas-vanaja-sali-hameenlinna-20261208T1900 a cmo:Programme ;
+    rdfs:label "JEAN SIBELIUS DAY GALA CONCERT" ;
+    cmo:is-performed-at cmk:verkatehdas-vanaja-sali-hameenlinna-20261208T1900 ;
+    schema:hasPart cmk:composition-day-night-day-outi-tarkiainen,
+        cmk:composition-finlandia-jean-sibelius,
+        cmk:composition-luonnotar-jean-sibelius,
+        cmk:composition-metsänhaltija-jean-sibelius .
+
+cmk:rajaton-vocal-ensemble a foaf:Person ;
+    foaf:familyName "Vocal Ensemble" ;
+    foaf:firstName "Rajaton" ;
+    cmo:known-as-a cmk:ensemble ;
+    cmo:performs-in cmk:sibelius-hall-20260911T1300,
+        cmk:sibelius-hall-20260911T1830 .
+
+cmk:rumon-gamba a foaf:Person ;
+    foaf:familyName "Gamba" ;
+    foaf:firstName "Rumon" ;
+    cmo:conducts-in cmk:sibelius-hall-20260911T1300,
+        cmk:sibelius-hall-20260911T1830,
+        cmk:sibelius-hall-20261001T1830 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:senja-rummukainen a foaf:Person ;
+    foaf:familyName "Rummukainen" ;
+    foaf:firstName "Senja" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:sibelius-hall-20270904T1700 .
+
+cmk:shostakovich-encrypyted a cmo:Programme .
+
+cmk:sibelius-festival-2026-chamber-music-concert-1 a cmo:Programme .
+
+cmk:sibelius-festival-2026-chamber-music-concert-2 a cmo:Programme .
+
+cmk:sibelius-festival-2026-final-concert a cmo:Programme .
+
+cmk:sibelius-festival-2026-opening-concert a cmo:Programme .
+
+cmk:sibelius-festival-2026-symphony-concert a cmo:Programme .
+
+cmk:sibelius-festival-2027-final-concert a cmo:Programme .
+
+cmk:sibelius-festival-2027-symphony-concert a cmo:Programme .
+
+cmk:sibelius-hall a cmo:ConcertHall,
+        cmo:Venue .
+
+cmk:sinfonia-lahti-hannu-lintu-sibelius-in-turku a cmo:Programme .
+
+cmk:swinging-christmas-christmas-concert a cmo:Programme .
+
+cmk:tami-pohjola a foaf:Person ;
+    foaf:familyName "Pohjola" ;
+    foaf:firstName "Tami" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:plays-in cmk:sibelius-hall-20261112T1830 .
+
+cmk:the-magic-of-the-trumpet a cmo:Programme .
+
+cmk:turku-concert-hall a cmo:ConcertHall,
+        cmo:Venue .
+
+cmk:tuuli-takala a foaf:Person ;
+    foaf:familyName "Takala" ;
+    foaf:firstName "Tuuli" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:sibelius-hall-20270904T1700 .
+
+cmk:verkatehdas-vanaja-sali-hameenlinna a cmo:ConcertHall,
+        cmo:Venue .
+
+cmk:yl-male-voice-choir a foaf:Person ;
+    foaf:familyName "Choir" ;
+    foaf:firstName "YL Male Voice" ;
+    cmo:known-as-a cmk:ensemble ;
+    cmo:performs-in cmk:sibelius-hall-20260828T1830 .
+
+cmk:baritone a cmo:musical-identity .
+
+cmk:choreographer a cmo:musical-identity .
+
+cmk:composition-angels-and-visitations-einojuhani-rautavaara a schema:MusicComposition ;
+    schema:composer cmk:einojuhani-rautavaara ;
+    schema:name "Angels and Visitations" .
+
+cmk:composition-bardi-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1913"^^xsd:gYear ;
+    schema:name "Bardi" .
+
+cmk:composition-batteria-sauli-zinovjev a schema:MusicComposition ;
+    schema:composer cmk:sauli-zinovjev ;
+    schema:name "Batteria" .
+
+cmk:composition-carmen-suite-georges-bizet-rodion-štšedrin a schema:MusicComposition ;
+    schema:composer cmk:georges-bizet-rodion-štšedrin ;
+    schema:name "Carmen Suite" .
+
+cmk:composition-carmen-suite-no-1-georges-bizet a schema:MusicComposition ;
+    schema:composer cmk:georges-bizet ;
+    schema:name "Carmen Suite No. 1" .
+
+cmk:composition-don-juan-richard-strauss a schema:MusicComposition ;
+    schema:composer cmk:richard-strauss ;
+    schema:dateCreated "1888"^^xsd:gYear ;
+    schema:name "Don Juan" .
+
+cmk:composition-fantasia-poetica-väinö-raitio a schema:MusicComposition ;
+    schema:composer cmk:väinö-raitio ;
+    schema:dateCreated "1923"^^xsd:gYear ;
+    schema:name "Fantasia Poetica" .
+
+cmk:composition-four-humoresques-op-89-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1919"^^xsd:gYear ;
+    schema:name "Four Humoresques Op. 89" .
+
+cmk:composition-four-pieces-op-115-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1929"^^xsd:gYear ;
+    schema:name "Four Pieces Op. 115" .
+
+cmk:composition-le-prophéte-ernst-pingoud a schema:MusicComposition ;
+    schema:composer cmk:ernst-pingoud ;
+    schema:dateCreated "1924"^^xsd:gYear ;
+    schema:name "Le Prophéte" .
+
+cmk:composition-les-préludes-franz-liszt a schema:MusicComposition ;
+    schema:composer cmk:franz-liszt ;
+    schema:name "Les Préludes" .
+
+cmk:composition-marea-magnus-lindberg a schema:MusicComposition ;
+    schema:composer cmk:magnus-lindberg ;
+    schema:dateCreated "1990"^^xsd:gYear ;
+    schema:name "Marea" .
+
+cmk:composition-midnight-sun-variations-outi-tarkiainen a schema:MusicComposition ;
+    schema:composer cmk:outi-tarkiainen ;
+    schema:dateCreated "2019"^^xsd:gYear ;
+    schema:name "Midnight Sun Variations" .
+
+cmk:composition-mirage-kaija-saariaho a schema:MusicComposition ;
+    schema:composer cmk:kaija-saariaho ;
+    schema:dateCreated "2007"^^xsd:gYear ;
+    schema:name "Mirage" .
+
+cmk:composition-music-to-the-play-death-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:name "Music to the play Death" .
+
+cmk:composition-night-ride-and-sunrise-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1908"^^xsd:gYear ;
+    schema:name "Night Ride and Sunrise" .
+
+cmk:composition-nights-in-the-gardens-of-spain-manuel-de-falla a schema:MusicComposition ;
+    schema:composer cmk:manuel-de-falla ;
+    schema:name "Nights in the Gardens of Spain" .
+
+cmk:composition-oceanides-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1914"^^xsd:gYear ;
+    schema:name "Oceanides" .
+
+cmk:composition-piano-concerto-ferruccio-busoni a schema:MusicComposition ;
+    schema:composer cmk:ferruccio-busoni ;
+    schema:dateCreated "1903"^^xsd:gYear ;
+    schema:name "Piano Concerto" .
+
+cmk:composition-piano-concerto-in-g-major-maurice-ravel a schema:MusicComposition ;
+    schema:composer cmk:maurice-ravel ;
+    schema:name "Piano Concerto in G major" .
+
+cmk:composition-piano-concerto-no-2-camille-saint-saëns a schema:MusicComposition ;
+    schema:composer cmk:camille-saint-saëns ;
+    schema:name "Piano Concerto No. 2" .
+
+cmk:composition-sinfonia-concertante-sergei-prokofiev a schema:MusicComposition ;
+    schema:composer cmk:sergei-prokofiev ;
+    schema:name "Sinfonia Concertante" .
+
+cmk:composition-slavonic-dances-op-46-antonín-dvořák a schema:MusicComposition ;
+    schema:composer cmk:antonín-dvořák ;
+    schema:name "Slavonic Dances, Op. 46" .
+
+cmk:composition-sonata-for-violin-and-piano-in-e-flat-major-op-18-richard-strauss a schema:MusicComposition ;
+    schema:composer cmk:richard-strauss ;
+    schema:dateCreated "1887"^^xsd:gYear ;
+    schema:name "Sonata for Violin and Piano in E Flat Major, Op. 18" .
+
+cmk:composition-symphonie-fantastique-hector-berlioz a schema:MusicComposition ;
+    schema:composer cmk:hector-berlioz ;
+    schema:name "Symphonie fantastique" .
+
+cmk:composition-symphony-no-2-sergei-rachmaninoff a schema:MusicComposition ;
+    schema:composer cmk:sergei-rachmaninoff ;
+    schema:name "Symphony No. 2" .
+
+cmk:composition-symphony-no-3-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1907"^^xsd:gYear ;
+    schema:name "Symphony No. 3" .
+
+cmk:composition-symphony-no-4-italian-felix-mendelssohn a schema:MusicComposition ;
+    schema:composer cmk:felix-mendelssohn ;
+    schema:name "Symphony No. 4 'Italian'" .
+
+cmk:composition-symphony-no-4-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1911"^^xsd:gYear ;
+    schema:name "Symphony No. 4" .
+
+cmk:composition-symphony-no-6-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1923"^^xsd:gYear ;
+    schema:name "Symphony No. 6" .
+
+cmk:composition-symphony-no-7-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1924"^^xsd:gYear ;
+    schema:name "Symphony No. 7" .
+
+cmk:composition-symphony-no-9-dmitri-shostakovich a schema:MusicComposition ;
+    schema:composer cmk:dmitri-shostakovich ;
+    schema:name "Symphony No. 9" .
+
+cmk:composition-tapiola-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1926"^^xsd:gYear ;
+    schema:name "Tapiola" .
+
+cmk:composition-the-bells-sergei-rachmaninoff a schema:MusicComposition ;
+    schema:composer cmk:sergei-rachmaninoff ;
+    schema:dateCreated "1913"^^xsd:gYear ;
+    schema:name "The Bells" .
+
+cmk:composition-the-firebird-suite-igor-stravinsky a schema:MusicComposition ;
+    schema:composer cmk:igor-stravinsky ;
+    schema:name "The Firebird, Suite" .
+
+cmk:composition-three-pieces-op-116-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1929"^^xsd:gYear ;
+    schema:name "Three Pieces Op. 116" .
+
+cmk:composition-trumpet-concerto-alexander-arutiunian a schema:MusicComposition ;
+    schema:composer cmk:alexander-arutiunian ;
+    schema:name "Trumpet Concerto" .
+
+cmk:composition-two-humoresques-op-87-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1919"^^xsd:gYear ;
+    schema:name "Two Humoresques Op. 87" .
+
+cmk:composition-valse-triste-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1904"^^xsd:gYear ;
+    schema:name "Valse Triste" .
+
+cmk:composition-variaciones-concertantes-alberto-ginastera a schema:MusicComposition ;
+    schema:composer cmk:alberto-ginastera ;
+    schema:name "Variaciones concertantes" .
+
+cmk:composition-violin-concerto-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1905"^^xsd:gYear ;
+    schema:name "Violin Concerto" .
+
+cmk:composition-violin-concerto-no-2-dmitri-shostakovich a schema:MusicComposition ;
+    schema:composer cmk:dmitri-shostakovich ;
+    schema:name "Violin Concerto No. 2" .
+
+cmk:dancer a cmo:musical-identity .
+
+cmk:tenor a cmo:musical-identity .
+
+cmk:trumpeter a cmo:musical-identity .
+
+cmk:cellist a cmo:musical-identity .
+
+cmk:composition-day-night-day-outi-tarkiainen a schema:MusicComposition ;
+    schema:composer cmk:outi-tarkiainen ;
+    schema:name "Day Night Day" .
+
+cmk:composition-metsänhaltija-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:name "Metsänhaltija" .
+
+cmk:composition-symphony-no-2-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1902"^^xsd:gYear ;
+    schema:name "Symphony No. 2" .
+
+cmk:sibelius-hall-20260829T1430 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2026: CHAMBER MUSIC CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-29T14:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/sibelius-festival/concerts/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20260911T1300 a mo:Performance ;
+    schema:name "LAHTI SYMPHONY ORCHESTRA X RAJATON – A LEGEND FOR 25 YEARS" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-09-11T13:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20260911T1830 a mo:Performance ;
+    schema:name "LAHTI SYMPHONY ORCHESTRA X RAJATON – A LEGEND FOR 25 YEARS" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-09-11T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:turku-concert-hall-20260821T1800 a mo:Performance ;
+    schema:name "SINFONIA LAHTI & HANNU LINTU: SIBELIUS IN TURKU" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-21T18:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/"^^xsd:anyURI .
+
+cmk:composition-luonnotar-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1913"^^xsd:gYear ;
+    schema:name "Luonnotar" .
+
+cmk:sibelius-hall-20260827T1830 a mo:Performance ;
+    schema:name "SIBELIUS-FESTIVAALI 2026: OPENING CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-27T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/sibelius-festival/concerts/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20260828T1530 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2026: CHAMBER MUSIC CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-28T15:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/sibelius-festival/concerts/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20260917T1830 a mo:Performance ;
+    schema:name "OPENING CONCERT: SYMPHONIE FANTASTIQUE" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-09-17T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261001T1830 a mo:Performance ;
+    schema:name "CARMEN & ATTE KILPINEN" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-10-01T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261008T1830 a mo:Performance ;
+    schema:name "HEROIC CELLO" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-10-08T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261015T1830 a mo:Performance ;
+    schema:name "THE MAGIC OF THE TRUMPET" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-10-15T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261030T1300 a mo:Performance ;
+    schema:name "LAILA & OLAVI: UNFORGETTABLE" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-10-30T13:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261030T1830 a mo:Performance ;
+    schema:name "LAILA & OLAVI: UNFORGETTABLE" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-10-30T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/2/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261112T1830 a mo:Performance ;
+    schema:name "SHOSTAKOVICH ENCRYPYTED" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-11-12T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261126T1830 a mo:Performance ;
+    schema:name "PARISIAN DREAMS" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-11-26T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261206T1500 a mo:Performance ;
+    schema:name "INDEPENDENCE DAY CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-12-06T15:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261209T1830 a mo:Performance ;
+    schema:name "SWINGING CHRISTMAS – Christmas Concert" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-12-09T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261210T1300 a mo:Performance ;
+    schema:name "SWINGING CHRISTMAS – Christmas Concert" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-12-10T13:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20261210T1830 a mo:Performance ;
+    schema:name "SWINGING CHRISTMAS – Christmas Concert" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-12-10T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20270903T1830 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2027: SYMPHONY CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2027-09-03T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/6/"^^xsd:anyURI .
+
+cmk:soprano a cmo:musical-identity .
+
+cmk:verkatehdas-vanaja-sali-hameenlinna-20261208T1900 a mo:Performance ;
+    schema:name "JEAN SIBELIUS DAY GALA CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-12-08T19:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/3/"^^xsd:anyURI .
+
+cmk:violinist a cmo:musical-identity .
+
+cmk:composition-finlandia-jean-sibelius a schema:MusicComposition ;
+    schema:composer cmk:jean-sibelius ;
+    schema:dateCreated "1900"^^xsd:gYear ;
+    schema:name "Finlandia" .
+
+cmk:ensemble a cmo:musical-identity .
+
+cmk:pianist a cmo:musical-identity .
+
+cmk:sibelius-hall-20260828T1830 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2026: SYMPHONY CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-28T18:30:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/sibelius-festival/concerts/"^^xsd:anyURI .
+
+cmk:sibelius-hall-20270904T1700 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2027: FINAL CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2027-09-04T17:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/concerts/page/6/"^^xsd:anyURI .
+
+cmk:singer a cmo:musical-identity .
+
+cmk:sibelius-hall-20260829T1700 a mo:Performance ;
+    schema:name "SIBELIUS FESTIVAL 2026: FINAL CONCERT" ;
+    schema:organizer cmk:sinfonialahti ;
+    schema:startDate "2026-08-29T17:00:00"^^xsd:dateTime ;
+    schema:url "https://sinfonialahti.fi/en/sibelius-festival/concerts/"^^xsd:anyURI .
+
+cmk:conductor a cmo:musical-identity .
+
+cmk:sinfonialahti a schema:Organization .
+

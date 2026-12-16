@@ -16,12 +16,12 @@ Then start the server:
 
 import html as _html
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 
 from rdflib import Graph, Literal, URIRef
-from rdflib.namespace import RDF, SH
+from rdflib.namespace import OWL, RDF, SH
 
 # ---------------------------------------------------------------------------
 # Paths
@@ -1867,8 +1867,21 @@ def generate_home_md() -> str:
     og = Graph()
     og.parse(str(orgs_file), format="turtle")
 
+    # Events per organisation, counted from the data itself (an orchestra is indexed when it has events).
+    events = Counter()
+    for ttl in sorted(ASSERTIONS_DIR.glob("*.ttl")):
+        if ttl.stat().st_size <= 1:
+            continue
+        ag = Graph()
+        ag.parse(str(ttl), format="turtle")
+        for org in ag.objects(None, _SCHEMA.organizer):
+            events[org] += 1
+
     orgs = []
     for subj in og.subjects(RDF.type, _SCHEMA.Organization):
+        # Old registry entries that are the same organisation as another entry (owl:sameAs) are not listed twice.
+        if any(o != subj and (o, RDF.type, _SCHEMA.Organization) in og for o in og.objects(subj, OWL.sameAs)):
+            continue
         name_vals = list(og.objects(subj, _SCHEMA.name))
         name = next(
             (str(v) for v in name_vals if getattr(v, "language", None) == "en"),
@@ -1876,8 +1889,8 @@ def generate_home_md() -> str:
         )
         url      = str(og.value(subj, _SCHEMA.url) or "")
         acronym  = str(og.value(subj, _CMO.acronym) or "")
-        has_l1   = bool(list(ASSERTIONS_DIR.glob(f"{acronym}-layer1-*.ttl"))) if acronym else False
-        orgs.append({"name": name, "url": url, "acronym": acronym, "indexed": has_l1})
+        n_events = events.get(subj, 0)
+        orgs.append({"name": name, "url": url, "acronym": acronym, "events": n_events, "indexed": n_events > 0})
 
     orgs.sort(key=lambda o: o["name"].lower())
     indexed = [o for o in orgs if o["indexed"]]
@@ -1886,7 +1899,7 @@ def generate_home_md() -> str:
     def org_row(o):
         domain = o["url"].split("/")[2] if "//" in o["url"] else o["url"]
         link   = f"[{domain}]({o['url']})" if o["url"] else "—"
-        return f"| {o['name']} | {o['acronym']} | {link} |"
+        return f"| {o['name']} | {o['acronym']} | {o['events']} | {link} |"
 
     lines = [
         "# Semantic Score",
@@ -1900,14 +1913,14 @@ def generate_home_md() -> str:
         "",
         "### Indexed",
         "",
-        "| Orchestra | Acronym | Website |",
-        "|---|---|---|",
+        "| Orchestra | Acronym | Events | Website |",
+        "|---|---|---|---|",
         *[org_row(o) for o in indexed],
         "",
         "### Not yet indexed",
         "",
-        "| Orchestra | Acronym | Website |",
-        "|---|---|---|",
+        "| Orchestra | Acronym | Events | Website |",
+        "|---|---|---|---|",
         *[org_row(o) for o in pending],
         "",
     ]

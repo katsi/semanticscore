@@ -1,0 +1,443 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:abel-selaocoe a foaf:Person ;
+    foaf:familyName "Selaocoe" ;
+    foaf:firstName "Abel" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:abel-selaocoe-concert-march-19-2026,
+        cmk:abel-selaocoe-concert-march-20-2026,
+        cmk:abel-selaocoe-concert-march-21-2026,
+        cmk:abel-selaocoe-concert-march-22-2026,
+        cmk:finale-concert-2027 .
+
+cmk:alice-sara-ott a foaf:Person ;
+    foaf:familyName "Ott" ;
+    foaf:firstName "Alice Sara" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:inaugural-concert-2026 .
+
+cmk:bode-museum a cmo:Venue ;
+    schema:name "Bode Museum"^^xsd:string .
+
+cmk:dso-berlin-art-week-2026 a mo:Performance ;
+    schema:location cmk:wilhelm-studios ;
+    schema:name "DSO@Berlin Art Week 2026"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-09-13T15:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/concert-types/dsoberlin-art-week/"^^xsd:anyURI .
+
+cmk:elbphilharmonie-hamburg a cmo:ConcertHall ;
+    schema:name "Elbphilharmonie Hamburg"^^xsd:string .
+
+cmk:fazil-say a foaf:Person ;
+    foaf:familyName "Say" ;
+    foaf:firstName "Fazıl" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:finale-concert-2027 .
+
+cmk:ferro-ton-festival-2027-may-28 a mo:Performance ;
+    schema:location cmk:hall-c ;
+    schema:name "FERRO:TON Festival Day 1"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-28T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/ferroton-festival/"^^xsd:anyURI .
+
+cmk:ferro-ton-festival-2027-may-30 a mo:Performance ;
+    schema:location cmk:hall-c ;
+    schema:name "FERRO:TON Festival Day 3"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-30T14:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/ferroton-festival/"^^xsd:anyURI .
+
+cmk:francesco-tristano a foaf:Person ;
+    foaf:familyName "Tristano" ;
+    foaf:firstName "Francesco" ;
+    cmo:known-as-a cmk:pianist ;
+    cmo:plays-in cmk:ferro-ton-festival-2027-may-29 .
+
+cmk:geheimes-staatsarchiv-preussischer-kulturbesitz a cmo:Venue ;
+    schema:name "Geheimes Staatsarchiv Preußischer Kulturbesitz"^^xsd:string .
+
+cmk:haus-der-kulturen-der-welt a cmo:Venue ;
+    schema:name "Haus der Kulturen der Welt"^^xsd:string .
+
+cmk:haus-des-rundfunks a cmo:Venue ;
+    schema:name "Haus des Rundfunks"^^xsd:string .
+
+cmk:iris-berben a foaf:Person ;
+    foaf:familyName "Berben" ;
+    foaf:firstName "Iris" ;
+    cmo:known-as-a cmk:narrator ;
+    cmo:narrates-in cmk:dream-requiem-concert-2027 .
+
+cmk:jean-guihen-queyras a foaf:Person ;
+    foaf:familyName "Queyras" ;
+    foaf:firstName "Jean-Guihen" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:romantic-climax-concert-2027-may-7,
+        cmk:romantic-climax-concert-2027-may-8 .
+
+cmk:kazuki-yamada a foaf:Person ;
+    foaf:familyName "Yamada" ;
+    foaf:firstName "Kazuki" ;
+    cmo:conducts-in cmk:bohemian-american-concert-2027,
+        cmk:dream-requiem-concert-2027,
+        cmk:finale-concert-2027,
+        cmk:inaugural-concert-2026,
+        cmk:romantic-climax-concert-2027-may-7,
+        cmk:romantic-climax-concert-2027-may-8,
+        cmk:spiritual-concert-2026 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:lee-reynolds a foaf:Person ;
+    foaf:familyName "Reynolds" ;
+    foaf:firstName "Lee" ;
+    cmo:conducts-in cmk:new-years-day-2027,
+        cmk:new-years-eve-2026 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:museum-fotografiska a cmo:Venue ;
+    schema:name "Museum Fotografiska"^^xsd:string .
+
+cmk:museum-fuer-fotografie a cmo:Venue ;
+    schema:name "Museum für Fotografie"^^xsd:string .
+
+cmk:pablo-ferrandz a foaf:Person ;
+    foaf:familyName "Ferrández" ;
+    foaf:firstName "Pablo" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:bohemian-american-concert-2027 .
+
+cmk:quasimodo a cmo:Venue ;
+    schema:name "Quasimodo"^^xsd:string .
+
+cmk:regula-muehlemann a foaf:Person ;
+    foaf:familyName "Mühlemann" ;
+    foaf:firstName "Regula" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:dream-requiem-concert-2027 .
+
+cmk:villa-elisabeth a cmo:Venue ;
+    schema:name "Villa Elisabeth"^^xsd:string .
+
+cmk:wilhelm-hallen a cmo:Venue ;
+    schema:name "Wilhelm Hallen"^^xsd:string .
+
+cmk:abel-selaocoe-concert-march-19-2026 a mo:Performance ;
+    schema:location cmk:berlin-philharmonie ;
+    schema:name "Abel Selaocoe Artist in Focus Concert 1"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-03-19T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/afrodiaspora-composing-while-black/"^^xsd:anyURI .
+
+cmk:abel-selaocoe-concert-march-20-2026 a mo:Performance ;
+    schema:location cmk:berlin-philharmonie ;
+    schema:name "Abel Selaocoe Artist in Focus Concert 2"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-03-20T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/afrodiaspora-composing-while-black/"^^xsd:anyURI .
+
+cmk:abel-selaocoe-concert-march-21-2026 a mo:Performance ;
+    schema:location cmk:berlin-philharmonie ;
+    schema:name "Abel Selaocoe Artist in Focus Concert 3"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-03-21T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/afrodiaspora-composing-while-black/"^^xsd:anyURI .
+
+cmk:abel-selaocoe-concert-march-22-2026 a mo:Performance ;
+    schema:location cmk:berlin-philharmonie ;
+    schema:name "Abel Selaocoe Artist in Focus Concert 4"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-03-22T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/afrodiaspora-composing-while-black/"^^xsd:anyURI .
+
+cmk:composition-cello-concerto-antonín-dvořák a schema:MusicComposition ;
+    schema:composer cmk:antonín-dvořák ;
+    schema:name "Cello Concerto" .
+
+cmk:composition-cello-concerto-never-give-up-fazıl-say a schema:MusicComposition ;
+    schema:composer cmk:fazıl-say ;
+    schema:name "Cello Concerto 'Never Give Up'" .
+
+cmk:composition-cello-concerto-soloist-pablo-ferrández-antonín-dvořák a schema:MusicComposition ;
+    schema:composer cmk:antonín-dvořák ;
+    schema:name "Cello Concerto (soloist: Pablo Ferrández)" .
+
+cmk:composition-chaconne-arr-hideo-saitō-for-orchestra-sebastian-bach a schema:MusicComposition ;
+    schema:composer cmk:johann-sebastian-bach ;
+    schema:name "Chaconne (arr. Hideo Saitō for orchestra)" .
+
+cmk:composition-chaconne-version-for-orchestra-by-hideo-saitō-sebastian-bach a schema:MusicComposition ;
+    schema:composer cmk:johann-sebastian-bach ;
+    schema:name "Chaconne (version for orchestra by Hideo Saitō)" .
+
+cmk:composition-tod-und-verklärung-richard-strauss a schema:MusicComposition ;
+    schema:composer cmk:richard-strauss ;
+    schema:name "Tod und Verklärung" .
+
+cmk:composition-verklärte-nacht-arnold-schoenberg a schema:MusicComposition ;
+    schema:composer cmk:arnold-schoenberg ;
+    schema:name "Verklärte Nacht" .
+
+cmk:ferro-ton-festival-2027-may-29 a mo:Performance ;
+    schema:location cmk:hall-c ;
+    schema:name "FERRO:TON Festival Day 2"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-29T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/ferroton-festival/"^^xsd:anyURI .
+
+cmk:new-years-day-2027 a mo:Performance ;
+    schema:location cmk:tempodrom ;
+    schema:name "New Year's Day Concert 2027"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-01-01T15:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/concert-types/new-years-eve-day/"^^xsd:anyURI .
+
+cmk:new-years-eve-2026 a mo:Performance ;
+    schema:location cmk:tempodrom ;
+    schema:name "New Year's Eve Concert 2026"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-12-31T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/concert-types/new-years-eve-day/"^^xsd:anyURI .
+
+cmk:programme-bohemian-american-concert-2027 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:beatrice-price ;
+    cmo:is-performed-at cmk:bohemian-american-concert-2027 ;
+    cmo:musical-content """Florence Price – Symphony No. 1
+Antonín Dvořák – Cello Concerto (soloist: Pablo Ferrández)"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-soloist-pablo-ferrández-antonín-dvořák,
+        cmk:composition-symphony-no-1-beatrice-price .
+
+cmk:programme-dream-requiem-concert-2027 a cmo:Programme ;
+    cmo:contains-music-by cmk:rufus-wainwright ;
+    cmo:is-performed-at cmk:dream-requiem-concert-2027 ;
+    cmo:musical-content "Rufus Wainwright – Dream Requiem"^^xsd:string ;
+    schema:hasPart cmk:composition-dream-requiem-rufus-wainwright .
+
+cmk:programme-finale-concert-2027 a cmo:Programme ;
+    cmo:contains-music-by cmk:anna-clyne,
+        cmk:anton-bruckner,
+        cmk:antonín-dvořák,
+        cmk:arnold-schoenberg,
+        cmk:beatrice-price,
+        cmk:charles-ives,
+        cmk:claude-debussy,
+        cmk:edvard-grieg,
+        cmk:fazıl-say,
+        cmk:grażyna-bacewicz,
+        cmk:hector-berlioz,
+        cmk:henri-dutilleux,
+        cmk:johann-sebastian-bach,
+        cmk:kaija-saariaho,
+        cmk:richard-strauss,
+        cmk:rufus-wainwright ;
+    cmo:is-performed-at cmk:finale-concert-2027 ;
+    cmo:musical-content """Charles Ives – The Unanswered Question
+Edvard Grieg – Piano Concerto
+Anna Clyne – Woman of the Mountain
+Claude Debussy – La mer
+Kaija Saariaho – La passion de Simone
+J.S. Bach – Chaconne (arr. Hideo Saitō for orchestra)
+Anton Bruckner – Symphony No. 9 (unfinished)
+Florence Price – Symphony No. 1
+Antonín Dvořák – Cello Concerto
+Rufus Wainwright – Dream Requiem
+Grażyna Bacewicz – Overture
+Henri Dutilleux – Cello Concerto 'Tout un monde lointain…'
+Hector Berlioz – Symphonie fantastique
+Arnold Schönberg – Verklärte Nacht
+Richard Strauss – Tod und Verklärung
+Fazıl Say – Cello Concerto 'Never Give Up'"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-antonín-dvořák,
+        cmk:composition-cello-concerto-never-give-up-fazıl-say,
+        cmk:composition-cello-concerto-tout-un-monde-lointain-henri-dutilleux,
+        cmk:composition-chaconne-arr-hideo-saitō-for-orchestra-sebastian-bach,
+        cmk:composition-dream-requiem-rufus-wainwright,
+        cmk:composition-la-mer-claude-debussy,
+        cmk:composition-la-passion-de-simone-kaija-saariaho,
+        cmk:composition-overture-grażyna-bacewicz,
+        cmk:composition-piano-concerto-edvard-grieg,
+        cmk:composition-symphonie-fantastique-hector-berlioz,
+        cmk:composition-symphony-no-1-beatrice-price,
+        cmk:composition-symphony-no-9-unfinished-anton-bruckner,
+        cmk:composition-the-unanswered-question-charles-ives,
+        cmk:composition-tod-und-verklärung-richard-strauss,
+        cmk:composition-verklärte-nacht-arnold-schoenberg,
+        cmk:composition-woman-of-the-mountain-anna-clyne .
+
+cmk:programme-inaugural-concert-2026 a cmo:Programme ;
+    cmo:contains-music-by cmk:anna-clyne,
+        cmk:charles-ives,
+        cmk:claude-debussy,
+        cmk:edvard-grieg ;
+    cmo:is-performed-at cmk:inaugural-concert-2026 ;
+    cmo:musical-content """Charles Ives – The Unanswered Question
+Edvard Grieg – Piano Concerto
+Anna Clyne – Woman of the Mountain
+Claude Debussy – La mer"""^^xsd:string ;
+    schema:hasPart cmk:composition-la-mer-claude-debussy,
+        cmk:composition-piano-concerto-edvard-grieg,
+        cmk:composition-the-unanswered-question-charles-ives,
+        cmk:composition-woman-of-the-mountain-anna-clyne .
+
+cmk:programme-romantic-climax-concert-2027-may-7 a cmo:Programme ;
+    cmo:contains-music-by cmk:grażyna-bacewicz,
+        cmk:hector-berlioz,
+        cmk:henri-dutilleux ;
+    cmo:is-performed-at cmk:romantic-climax-concert-2027-may-7 ;
+    cmo:musical-content """Bacewicz - Overture
+Dutilleux - Cello Concerto 'Tout un monde lointain …'
+Berlioz - Symphonie fantastique"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-tout-un-monde-lointain-henri-dutilleux,
+        cmk:composition-overture-grażyna-bacewicz,
+        cmk:composition-symphonie-fantastique-hector-berlioz .
+
+cmk:programme-romantic-climax-concert-2027-may-8 a cmo:Programme ;
+    cmo:contains-music-by cmk:grażyna-bacewicz,
+        cmk:hector-berlioz,
+        cmk:henri-dutilleux ;
+    cmo:is-performed-at cmk:romantic-climax-concert-2027-may-8 ;
+    cmo:musical-content """Bacewicz - Overture
+Dutilleux - Cello Concerto 'Tout un monde lointain …'
+Berlioz - Symphonie fantastique"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-tout-un-monde-lointain-henri-dutilleux,
+        cmk:composition-overture-grażyna-bacewicz,
+        cmk:composition-symphonie-fantastique-hector-berlioz .
+
+cmk:programme-spiritual-concert-2026 a cmo:Programme ;
+    cmo:contains-music-by cmk:anton-bruckner,
+        cmk:johann-sebastian-bach,
+        cmk:kaija-saariaho ;
+    cmo:is-performed-at cmk:spiritual-concert-2026 ;
+    cmo:musical-content """Kaija Saariaho – La passion de Simone
+Johann Sebastian Bach – Chaconne (version for orchestra by Hideo Saitō)
+Anton Bruckner – Symphony No. 9 (unfinished)"""^^xsd:string ;
+    schema:hasPart cmk:composition-chaconne-version-for-orchestra-by-hideo-saitō-sebastian-bach,
+        cmk:composition-la-passion-de-simone-kaija-saariaho,
+        cmk:composition-symphony-no-9-unfinished-anton-bruckner .
+
+cmk:wilhelm-studios a cmo:ConcertHall ;
+    schema:name "Wilhelm Studios" .
+
+cmk:composition-dream-requiem-rufus-wainwright a schema:MusicComposition ;
+    schema:composer cmk:rufus-wainwright ;
+    schema:name "Dream Requiem" .
+
+cmk:composition-la-mer-claude-debussy a schema:MusicComposition ;
+    schema:composer cmk:claude-debussy ;
+    schema:name "La Mer",
+        "La mer" .
+
+cmk:composition-la-passion-de-simone-kaija-saariaho a schema:MusicComposition ;
+    schema:composer cmk:kaija-saariaho ;
+    schema:name "La passion de Simone" .
+
+cmk:composition-piano-concerto-edvard-grieg a schema:MusicComposition ;
+    schema:composer cmk:edvard-grieg ;
+    schema:name "Piano Concerto" .
+
+cmk:composition-symphony-no-1-beatrice-price a schema:MusicComposition ;
+    schema:composer cmk:beatrice-price ;
+    schema:name "Symphony No. 1" .
+
+cmk:composition-symphony-no-9-unfinished-anton-bruckner a schema:MusicComposition ;
+    schema:composer cmk:anton-bruckner ;
+    schema:name "Symphony No. 9 (unfinished)" .
+
+cmk:composition-the-unanswered-question-charles-ives a schema:MusicComposition ;
+    schema:composer cmk:charles-ives ;
+    schema:name "The Unanswered Question" .
+
+cmk:composition-woman-of-the-mountain-anna-clyne a schema:MusicComposition ;
+    schema:composer cmk:anna-clyne ;
+    schema:name "Woman of the Mountain" .
+
+cmk:spiritual-concert-2026 a mo:Performance ;
+    cmo:has-programme cmk:programme-spiritual-concert-2026 ;
+    schema:name "Spiritual Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-12-20T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:tempodrom a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q896180> ;
+    schema:addressLocality cmk:friedrichshain-kreuzberg ;
+    schema:latitude 52.5017 ;
+    schema:longitude 13.3811 ;
+    schema:name "Tempodrom",
+        "Tempodrom"^^xsd:string .
+
+cmk:bohemian-american-concert-2027 a mo:Performance ;
+    cmo:has-programme cmk:programme-bohemian-american-concert-2027 ;
+    schema:name "Bohemian-American Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-03-26T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:composition-cello-concerto-tout-un-monde-lointain-henri-dutilleux a schema:MusicComposition ;
+    schema:composer cmk:henri-dutilleux ;
+    schema:name "Cello Concerto 'Tout un monde lointain …'",
+        "Cello Concerto 'Tout un monde lointain…'" .
+
+cmk:composition-overture-grażyna-bacewicz a schema:MusicComposition ;
+    schema:composer cmk:grażyna-bacewicz ;
+    schema:name "Overture" .
+
+cmk:composition-symphonie-fantastique-hector-berlioz a schema:MusicComposition ;
+    schema:composer cmk:hector-berlioz ;
+    schema:name "Symphonie fantastique" .
+
+cmk:hall-c a cmo:ConcertHall ;
+    schema:name "Hall C" .
+
+cmk:inaugural-concert-2026 a mo:Performance ;
+    cmo:has-programme cmk:programme-inaugural-concert-2026 ;
+    schema:name "Inaugural Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2026-10-04T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:romantic-climax-concert-2027-may-7 a mo:Performance ;
+    cmo:has-programme cmk:programme-romantic-climax-concert-2027-may-7 ;
+    schema:name "Romantic Climax Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-07T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:romantic-climax-concert-2027-may-8 a mo:Performance ;
+    cmo:has-programme cmk:programme-romantic-climax-concert-2027-may-8 ;
+    schema:name "Romantic Climax Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-08T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:berlin-philharmonie a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q32653910>,
+        <https://musicbrainz.org/place/bea135c0-a32e-49be-85fd-9234c73fa0a8> ;
+    schema:addressLocality cmk:berlin ;
+    schema:latitude 52.51 ;
+    schema:longitude 13.37 ;
+    schema:name "Berlin Philharmonie" ;
+    schema:streetAddress "Herbert-von-Karajan-Straße 1, 10785 Berlin, Germany" .
+
+cmk:dream-requiem-concert-2027 a mo:Performance ;
+    cmo:has-programme cmk:programme-dream-requiem-concert-2027 ;
+    schema:name "Dream Requiem Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-04-25T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+
+cmk:finale-concert-2027 a mo:Performance ;
+    cmo:has-programme cmk:programme-finale-concert-2027 ;
+    schema:name "Season Finale Concert"^^xsd:string ;
+    schema:organizer cmk:deutsches-symphonie-orchester-berlin ;
+    schema:startDate "2027-05-23T20:00:00"^^xsd:dateTime ;
+    schema:url "https://www.dso-berlin.de/en/concerts/summary/the-2026-2027-season/"^^xsd:anyURI .
+

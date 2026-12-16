@@ -1,0 +1,187 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:andrew-hamilton a foaf:Person ;
+    foaf:familyName "Hamilton" ;
+    foaf:firstName "Andrew" ;
+    cmo:known-as-a cmk:baritone ;
+    cmo:sings-in cmk:maida-vale-studios-1736429400 .
+
+cmk:barbican-london a cmo:ConcertHall ;
+    rdfs:label "Barbican, London" .
+
+cmk:clemens-schuldt a foaf:Person ;
+    foaf:familyName "Schuldt" ;
+    foaf:firstName "Clemens" ;
+    cmo:conducts-in cmk:barbican-london-1736967000 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:else-torp a foaf:Person ;
+    foaf:familyName "Torp" ;
+    foaf:firstName "Else" ;
+    cmo:known-as-a cmk:soprano ;
+    cmo:sings-in cmk:barbican-london-1737744600 .
+
+cmk:guy-johnston a foaf:Person ;
+    foaf:familyName "Johnston" ;
+    foaf:firstName "Guy" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:plays-in cmk:barbican-london-1736967000 .
+
+cmk:martyn-brabbins a foaf:Person ;
+    foaf:familyName "Brabbins" ;
+    foaf:firstName "Martyn" ;
+    cmo:conducts-in cmk:maida-vale-studios-1736688600 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:nuno-coelho a foaf:Person ;
+    foaf:familyName "Coelho" ;
+    foaf:firstName "Nuno" ;
+    cmo:conducts-in cmk:maida-vale-studios-1736429400 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:composition-about-olden-times-anatoly-lyadov a schema:MusicComposition ;
+    schema:composer cmk:anatoly-lyadov ;
+    schema:name "About Olden Times" .
+
+cmk:composition-appalachian-spring-aaron-copland a schema:MusicComposition ;
+    schema:composer cmk:aaron-copland ;
+    schema:name "Appalachian Spring" .
+
+cmk:composition-cello-concerto-bbc-co-commission-world-premiere-joseph-phibbs a schema:MusicComposition ;
+    schema:composer cmk:joseph-phibbs ;
+    schema:name "Cello Concerto (BBC co-commission: world premiere)" .
+
+cmk:composition-der-rosenkavalier-suite-richard-strauss a schema:MusicComposition ;
+    schema:composer cmk:richard-strauss ;
+    schema:name "Der Rosenkavalier – Suite",
+        "Der Rosenkavalier – suite" .
+
+cmk:composition-el-albaicín-from-iberia-arr-francisco-guerrero-isaac-albéniz a schema:MusicComposition ;
+    schema:composer cmk:isaac-albéniz ;
+    schema:name "'El Albaicín', from Iberia (arr. Francisco Guerrero)" .
+
+cmk:composition-fantasy-overture-hamlet-pyotr-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Fantasy-Overture 'Hamlet'" .
+
+cmk:composition-lieder-eines-fahrenden-gesellen-gustav-mahler a schema:MusicComposition ;
+    schema:composer cmk:gustav-mahler ;
+    schema:name "Lieder eines fahrenden Gesellen" .
+
+cmk:composition-ophelie-mélanie-bonis a schema:MusicComposition ;
+    schema:composer cmk:mélanie-bonis ;
+    schema:name "Ophelie" .
+
+cmk:composition-symphony-no-1-in-g-minor-winter-daydreams-pyotr-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Symphony No 1 in G minor, 'Winter Daydreams'" .
+
+cmk:composition-symphony-no-2-charles-ives a schema:MusicComposition ;
+    schema:composer cmk:charles-ives ;
+    schema:name "Symphony No. 2" .
+
+cmk:composition-unearth-julia-wolfe a schema:MusicComposition ;
+    schema:composer cmk:julia-wolfe ;
+    schema:name "unEarth" .
+
+cmk:programme-barbican-london-1736967000 a cmo:Programme ;
+    cmo:contains-music-by cmk:joseph-phibbs,
+        cmk:mélanie-bonis,
+        cmk:pyotr-ilyich-tchaikovsky,
+        cmk:richard-strauss ;
+    cmo:is-performed-at cmk:barbican-london-1736967000 ;
+    cmo:musical-content """Pyotr Tchaikovsky - Fantasy-Overture 'Hamlet'
+Joseph Phibbs - Cello Concerto (BBC co-commission: world premiere)
+Mel Bonis - Ophelie
+Richard Strauss - Der Rosenkavalier – suite"""^^xsd:string ;
+    schema:hasPart cmk:composition-cello-concerto-bbc-co-commission-world-premiere-joseph-phibbs,
+        cmk:composition-der-rosenkavalier-suite-richard-strauss,
+        cmk:composition-fantasy-overture-hamlet-pyotr-tchaikovsky,
+        cmk:composition-ophelie-mélanie-bonis .
+
+cmk:programme-barbican-london-1737744600 a cmo:Programme ;
+    cmo:contains-music-by cmk:aaron-copland,
+        cmk:julia-wolfe ;
+    cmo:is-performed-at cmk:barbican-london-1737744600 ;
+    cmo:musical-content """Aaron Copland: Appalachian Spring
+Julia Wolfe: unEarth"""^^xsd:string ;
+    schema:hasPart cmk:composition-appalachian-spring-aaron-copland,
+        cmk:composition-unearth-julia-wolfe .
+
+cmk:programme-maida-vale-studios-1736429400 a cmo:Programme ;
+    cmo:contains-music-by cmk:charles-ives,
+        cmk:gustav-mahler,
+        cmk:isaac-albéniz ;
+    cmo:is-performed-at cmk:maida-vale-studios-1736429400 ;
+    cmo:musical-content """Isaac Albéniz – 'El Albaicín', from Iberia (arr. Francisco Guerrero)
+Gustav Mahler – Lieder eines fahrenden Gesellen
+Charles Ives – Symphony No. 2"""^^xsd:string ;
+    schema:hasPart cmk:composition-el-albaicín-from-iberia-arr-francisco-guerrero-isaac-albéniz,
+        cmk:composition-lieder-eines-fahrenden-gesellen-gustav-mahler,
+        cmk:composition-symphony-no-2-charles-ives .
+
+cmk:programme-maida-vale-studios-1736688600 a cmo:Programme ;
+    cmo:contains-music-by cmk:anatoly-lyadov,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    cmo:is-performed-at cmk:maida-vale-studios-1736688600 ;
+    cmo:musical-content """Anatoly Konstantinovich Lyadov - About Olden Times
+Pyotr Tchaikovsky - Symphony No 1 in G minor, 'Winter Daydreams'"""^^xsd:string ;
+    schema:hasPart cmk:composition-about-olden-times-anatoly-lyadov,
+        cmk:composition-symphony-no-1-in-g-minor-winter-daydreams-pyotr-tchaikovsky .
+
+cmk:barbican a cmo:ConcertHall,
+        cmo:Venue ;
+    owl:sameAs <https://musicbrainz.org/place/f819a3d3-11cb-41ed-874c-a7c8343ed9df> ;
+    schema:addressLocality cmk:london ;
+    schema:latitude 51.5202 ;
+    schema:longitude -0.095 ;
+    schema:name "Barbican" ;
+    schema:streetAddress "Silk Street, London EC2Y 8DS, United Kingdom" .
+
+cmk:barbican-london-1737744600 a mo:Performance ;
+    cmo:has-programme cmk:programme-barbican-london-1737744600 ;
+    schema:location cmk:barbican ;
+    schema:name "Julia Wolfe: unEarth" ;
+    schema:organizer cmk:bbc-symphony-orchestra ;
+    schema:startDate "2026-01-25T19:30:00"^^xsd:dateTime ;
+    schema:url "https://www.bbc.co.uk/events/ew5fbp"^^xsd:anyURI .
+
+cmk:maida-vale-studios a cmo:Venue ;
+    rdfs:label "Maida Vale Studios" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127603> ;
+    schema:addressLocality cmk:city-of-westminster ;
+    schema:latitude 51.5258 ;
+    schema:longitude -0.1904 ;
+    schema:name "Maida Vale Studios" .
+
+cmk:maida-vale-studios-1736688600 a mo:Performance ;
+    cmo:has-programme cmk:programme-maida-vale-studios-1736688600 ;
+    schema:location cmk:maida-vale-studios ;
+    schema:name "Martyn Brabbins conducts Liadov & Tchaikovsky" ;
+    schema:organizer cmk:bbc-symphony-orchestra ;
+    schema:startDate "2026-01-13T14:30:00"^^xsd:dateTime ;
+    schema:url "https://www.bbc.co.uk/events/enwcd4"^^xsd:anyURI .
+
+cmk:barbican-london-1736967000 a mo:Performance ;
+    cmo:has-programme cmk:programme-barbican-london-1736967000 ;
+    schema:location cmk:barbican ;
+    schema:name "Clemens Schuldt conducts Strauss and Phibbs" ;
+    schema:organizer cmk:bbc-symphony-orchestra ;
+    schema:startDate "2026-01-16T19:30:00"^^xsd:dateTime ;
+    schema:url "https://www.bbc.co.uk/events/e35fbp"^^xsd:anyURI .
+
+cmk:maida-vale-studios-1736429400 a mo:Performance ;
+    cmo:has-programme cmk:programme-maida-vale-studios-1736429400 ;
+    schema:location cmk:maida-vale-studios ;
+    schema:name "Nuno Coelho conducts Albéniz, Mahler & Ives" ;
+    schema:organizer cmk:bbc-symphony-orchestra ;
+    schema:startDate "2026-01-09T14:30:00"^^xsd:dateTime ;
+    schema:url "https://www.bbc.co.uk/events/epm5q9"^^xsd:anyURI .
+

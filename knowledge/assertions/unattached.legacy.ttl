@@ -1,0 +1,304 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:andreas-sentker a foaf:Person ;
+    foaf:familyName "Sentker" ;
+    foaf:firstName "Andreas" ;
+    cmo:known-as-a cmk:journalist .
+
+cmk:anja-bihlmaier a foaf:Person ;
+    foaf:familyName "Bihlmaier" ;
+    foaf:firstName "Anja" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:asya-fateyeva a foaf:Person ;
+    foaf:familyName "Fateyeva" ;
+    foaf:firstName "Asya" ;
+    cmo:known-as-a cmk:saxophonist .
+
+cmk:choir-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:concertgebouw ;
+    schema:name "Choir Hall" .
+
+cmk:christian-schruff a foaf:Person ;
+    foaf:familyName "Schruff" ;
+    foaf:firstName "Christian" ;
+    cmo:known-as-a cmk:presenter .
+
+cmk:dalia-stasevska a foaf:Person ;
+    foaf:familyName "Stasevska" ;
+    foaf:firstName "Dalia" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:eva-ollikainen a foaf:Person ;
+    foaf:familyName "Ollikainen" ;
+    foaf:firstName "Eva" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:francesco-piemontesi a foaf:Person ;
+    foaf:familyName "Piemontesi" ;
+    foaf:firstName "Francesco" ;
+    cmo:known-as-a cmk:pianist .
+
+cmk:ingo-metzmacher a foaf:Person ;
+    foaf:familyName "Metzmacher" ;
+    foaf:firstName "Ingo" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:janine-jansen a foaf:Person ;
+    foaf:familyName "Jansen" ;
+    foaf:firstName "Janine" ;
+    cmo:known-as-a cmk:violinist .
+
+cmk:jordi-savall a foaf:Person ;
+    foaf:familyName "Savall" ;
+    foaf:firstName "Jordi" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kent-nagano a foaf:Person ;
+    foaf:familyName "Nagano" ;
+    foaf:firstName "Kent" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kirill-petrenko a foaf:Person ;
+    foaf:familyName "Petrenko" ;
+    foaf:firstName "Kirill" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:lucy-crowe a foaf:Person ;
+    foaf:familyName "Crowe" ;
+    foaf:firstName "Lucy" ;
+    cmo:known-as-a cmk:soprano .
+
+cmk:main-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:concertgebouw ;
+    schema:name "Main Hall" .
+
+cmk:manfred-honeck a foaf:Person ;
+    foaf:familyName "Honeck" ;
+    foaf:firstName "Manfred" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:mao-fujita a foaf:Person ;
+    foaf:familyName "Fujita" ;
+    foaf:firstName "Mao" ;
+    cmo:known-as-a cmk:pianist .
+
+cmk:pablo-heras-casado a foaf:Person ;
+    foaf:familyName "Heras-Casado" ;
+    foaf:firstName "Pablo" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:programme-main-hall-1745097300 a cmo:Programme ;
+    cmo:contains-music-by cmk:ludwig-van-beethoven,
+        cmk:pyotr-ilyich-tchaikovsky,
+        cmk:vartan-adjemian ;
+    cmo:is-performed-at cmk:main-hall-1745097300 ;
+    cmo:musical-content """Adjemian: Concerto
+Tchaikovsky: Violin Concerto in D major, op. 35
+Beethoven: Symphony No. 5 in c minor, op. 67"""^^xsd:string ;
+    schema:hasPart cmk:composition-concerto-vartan-adjemian,
+        cmk:composition-symphony-no-5-in-c-minor-op-67-ludwig-van-beethoven,
+        cmk:composition-violin-concerto-in-d-major-op-35-pyotr-tchaikovsky .
+
+cmk:programme-main-hall-1745183700 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:bedřich-smetana,
+        cmk:rob-zuidam ;
+    cmo:is-performed-at cmk:main-hall-1745183700 ;
+    cmo:musical-content """Smetana – Overture 'The Bartered Bride'
+Zuidam – Orewoet (Commissioned by the Concertgebouw Orchestra)
+Dvořák – Symphony No. 9 in e minor, op. 95 'From the New World'"""^^xsd:string ;
+    schema:hasPart cmk:composition-orewoet-commissioned-by-the-concertgebouw-orchestra-rob-zuidam,
+        cmk:composition-overture-the-bartered-bride-bedřich-smetana,
+        cmk:composition-symphony-no-9-in-e-minor-op-95-from-the-new-world-antonín-dvořák .
+
+cmk:programme-main-hall-1745263800 a cmo:Programme ;
+    cmo:contains-music-by cmk:george-frideric-handel ;
+    cmo:is-performed-at cmk:main-hall-1745263800 ;
+    cmo:musical-content "Händel - Brockes Passion, HWV 48"^^xsd:string ;
+    schema:hasPart cmk:composition-brockes-passion-hwv-48-georg-friedrich-händel .
+
+cmk:programme-main-hall-1745270100 a cmo:Programme ;
+    cmo:contains-music-by cmk:igor-stravinsky,
+        cmk:johann-sebastian-bach,
+        cmk:ludwig-van-beethoven ;
+    cmo:is-performed-at cmk:main-hall-1745270100 ;
+    cmo:musical-content """Beethoven: Ouverture 'Coriolan' in c minor
+Beethoven: Violin Concerto in D major, op. 61
+J.S. Bach: Allemande (from Partita No. 2 in d minor, BWV 1004) (encore)
+Stravinsky: The Rite of Spring, K 015"""^^xsd:string ;
+    schema:hasPart cmk:composition-allemande-from-partita-no-2-in-d-minor-bwv-1004-encore-sebastian-bach,
+        cmk:composition-ouverture-coriolan-in-c-minor-ludwig-van-beethoven,
+        cmk:composition-the-rite-of-spring-k-015-igor-stravinsky,
+        cmk:composition-violin-concerto-in-d-major-op-61-ludwig-van-beethoven .
+
+cmk:programme-main-hall-1745348400 a cmo:Programme ;
+    cmo:contains-music-by cmk:johannes-brahms,
+        cmk:sergei-prokofiev ;
+    cmo:is-performed-at cmk:main-hall-1745348400 ;
+    cmo:musical-content """Prokofjev: Symphony No. 1 in D major, op. 25 'Classical'
+Brahms: Double Concerto in A minor, op. 102
+Podgaiskaja: Traffic Jam (encore)"""^^xsd:string ;
+    schema:hasPart cmk:composition-double-concerto-in-a-minor-op-102-johannes-brahms,
+        cmk:composition-symphony-no-1-in-d-major-op-25-classical-prokofjev,
+        cmk:composition-traffic-jam-encore-podgaiskaja .
+
+cmk:programme-main-hall-1745356500 a cmo:Programme ;
+    cmo:contains-music-by cmk:antonín-dvořák,
+        cmk:bedřich-smetana,
+        cmk:rob-zuidam ;
+    cmo:is-performed-at cmk:main-hall-1745356500 ;
+    cmo:musical-content """Smetana - Overture 'The Bartered Bride'
+Zuidam - Orewoet (Commissioned by the Concertgebouw Orchestra)
+Dvořák - Symphony No. 9 in e minor, op. 95 'From the New World'"""^^xsd:string ;
+    schema:hasPart cmk:composition-orewoet-commissioned-by-the-concertgebouw-orchestra-rob-zuidam,
+        cmk:composition-overture-the-bartered-bride-bedřich-smetana,
+        cmk:composition-symphony-no-9-in-e-minor-op-95-from-the-new-world-antonín-dvořák .
+
+cmk:programme-main-hall-1745370900 a cmo:Programme ;
+    cmo:contains-music-by cmk:césar-franck,
+        cmk:frédéric-chopin,
+        cmk:sergei-prokofiev ;
+    cmo:is-performed-at cmk:main-hall-1745370900 ;
+    cmo:musical-content """Chopin: Barcarolle in F-sharp major, op. 60
+Chopin: Sonate in b minor, op. 58
+Franck: Prélude, choral et fugue
+Prokofjev: Sonata No. 2 in d minor, op. 14"""^^xsd:string ;
+    schema:hasPart cmk:composition-barcarolle-in-f-sharp-major-op-60-fryderyk-chopin,
+        cmk:composition-prélude-choral-et-fugue-césar-franck,
+        cmk:composition-sonata-no-2-in-d-minor-op-14-prokofjev,
+        cmk:composition-sonate-in-b-minor-op-58-fryderyk-chopin .
+
+cmk:programme-recital-hall-1745183700 a cmo:Programme ;
+    cmo:contains-music-by cmk:györgy-kurtág,
+        cmk:johannes-brahms,
+        cmk:joseph-haydn ;
+    cmo:is-performed-at cmk:recital-hall-1745183700 ;
+    cmo:musical-content """Kurtág: Twelve microludes, op. 13
+Haydn: String Quartet in F major, op. 77, nr. 2, Hob III: 82
+Brahms: String Quartet No. 1 in c minor, op. 51, nr. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-string-quartet-in-f-major-op-77-nr-2-hob-iii-82-joseph-haydn,
+        cmk:composition-string-quartet-no-1-in-c-minor-op-51-nr-1-johannes-brahms,
+        cmk:composition-twelve-microludes-op-13-györgy-kurtág .
+
+cmk:programme-recital-hall-1745270100 a cmo:Programme ;
+    cmo:contains-music-by cmk:györgy-kurtág,
+        cmk:johannes-brahms,
+        cmk:joseph-haydn ;
+    cmo:is-performed-at cmk:recital-hall-1745270100 ;
+    cmo:musical-content """Kurtág: Twelve microludes, op. 13
+Haydn: String Quartet in F major, op. 77, nr. 2, Hob III: 82
+Brahms: String Quartet No. 1 in c minor, op. 51, nr. 1"""^^xsd:string ;
+    schema:hasPart cmk:composition-string-quartet-in-f-major-op-77-nr-2-hob-iii-82-joseph-haydn,
+        cmk:composition-string-quartet-no-1-in-c-minor-op-51-nr-1-johannes-brahms,
+        cmk:composition-twelve-microludes-op-13-györgy-kurtág .
+
+cmk:recital-hall a cmo:ConcertHall ;
+    schema:containedInPlace cmk:concertgebouw ;
+    schema:name "Recital Hall" .
+
+cmk:renaud-capucon a foaf:Person ;
+    foaf:familyName "Capuçon" ;
+    foaf:firstName "Renaud" ;
+    cmo:known-as-a cmk:violinist .
+
+cmk:sabine-rueckert a foaf:Person ;
+    foaf:familyName "Rückert" ;
+    foaf:firstName "Sabine" ;
+    cmo:known-as-a cmk:journalist .
+
+cmk:simone-young a foaf:Person ;
+    foaf:familyName "Young" ;
+    foaf:firstName "Simone" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:thomas-hengelbrock a foaf:Person ;
+    foaf:familyName "Hengelbrock" ;
+    foaf:firstName "Thomas" ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:composition-allemande-from-partita-no-2-in-d-minor-bwv-1004-encore-sebastian-bach a schema:MusicComposition ;
+    schema:composer cmk:johann-sebastian-bach ;
+    schema:name "Allemande (from Partita No. 2 in d minor, BWV 1004) (encore)" .
+
+cmk:composition-barcarolle-in-f-sharp-major-op-60-fryderyk-chopin a schema:MusicComposition ;
+    schema:composer cmk:frédéric-chopin ;
+    schema:name "Barcarolle in F-sharp major, op. 60" .
+
+cmk:composition-brockes-passion-hwv-48-georg-friedrich-händel a schema:MusicComposition ;
+    schema:composer cmk:george-frideric-handel ;
+    schema:name "Brockes Passion, HWV 48" .
+
+cmk:composition-concerto-vartan-adjemian a schema:MusicComposition ;
+    schema:composer cmk:vartan-adjemian ;
+    schema:name "Concerto" .
+
+cmk:composition-double-concerto-in-a-minor-op-102-johannes-brahms a schema:MusicComposition ;
+    schema:composer cmk:johannes-brahms ;
+    schema:name "Double Concerto in A minor, op. 102" .
+
+cmk:composition-ouverture-coriolan-in-c-minor-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Ouverture 'Coriolan' in c minor" .
+
+cmk:composition-prélude-choral-et-fugue-césar-franck a schema:MusicComposition ;
+    schema:composer cmk:césar-franck ;
+    schema:name "Prélude, choral et fugue" .
+
+cmk:composition-sonata-no-2-in-d-minor-op-14-prokofjev a schema:MusicComposition ;
+    schema:name "Sonata No. 2 in d minor, op. 14" .
+
+cmk:composition-sonate-in-b-minor-op-58-fryderyk-chopin a schema:MusicComposition ;
+    schema:composer cmk:frédéric-chopin ;
+    schema:name "Sonate in b minor, op. 58" .
+
+cmk:composition-symphony-no-1-in-d-major-op-25-classical-prokofjev a schema:MusicComposition ;
+    schema:name "Symphony No. 1 in D major, op. 25 'Classical'" .
+
+cmk:composition-symphony-no-5-in-c-minor-op-67-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Symphony No. 5 in c minor, op. 67" .
+
+cmk:composition-the-rite-of-spring-k-015-igor-stravinsky a schema:MusicComposition ;
+    schema:composer cmk:igor-stravinsky ;
+    schema:name "The Rite of Spring, K 015" .
+
+cmk:composition-traffic-jam-encore-podgaiskaja a schema:MusicComposition ;
+    schema:name "Traffic Jam (encore)" .
+
+cmk:composition-violin-concerto-in-d-major-op-35-pyotr-tchaikovsky a schema:MusicComposition ;
+    schema:composer cmk:pyotr-ilyich-tchaikovsky ;
+    schema:name "Violin Concerto in D major, op. 35" .
+
+cmk:composition-violin-concerto-in-d-major-op-61-ludwig-van-beethoven a schema:MusicComposition ;
+    schema:composer cmk:ludwig-van-beethoven ;
+    schema:name "Violin Concerto in D major, op. 61" .
+
+cmk:composition-orewoet-commissioned-by-the-concertgebouw-orchestra-rob-zuidam a schema:MusicComposition ;
+    schema:composer cmk:rob-zuidam ;
+    schema:name "Orewoet (Commissioned by the Concertgebouw Orchestra)" .
+
+cmk:composition-overture-the-bartered-bride-bedřich-smetana a schema:MusicComposition ;
+    schema:composer cmk:bedřich-smetana ;
+    schema:name "Overture 'The Bartered Bride'" .
+
+cmk:composition-string-quartet-in-f-major-op-77-nr-2-hob-iii-82-joseph-haydn a schema:MusicComposition ;
+    schema:composer cmk:joseph-haydn ;
+    schema:name "String Quartet in F major, op. 77, nr. 2, Hob III: 82" .
+
+cmk:composition-string-quartet-no-1-in-c-minor-op-51-nr-1-johannes-brahms a schema:MusicComposition ;
+    schema:composer cmk:johannes-brahms ;
+    schema:name "String Quartet No. 1 in c minor, op. 51, nr. 1" .
+
+cmk:composition-symphony-no-9-in-e-minor-op-95-from-the-new-world-antonín-dvořák a schema:MusicComposition ;
+    schema:composer cmk:antonín-dvořák ;
+    schema:name "Symphony No. 9 in e minor, op. 95 'From the New World'" .
+
+cmk:composition-twelve-microludes-op-13-györgy-kurtág a schema:MusicComposition ;
+    schema:composer cmk:györgy-kurtág ;
+    schema:name "Twelve microludes, op. 13" .
+

@@ -1,0 +1,2315 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:aaron-copland a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q192185> ;
+    foaf:familyName "Copland" ;
+    foaf:firstName "Aaron" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:adolphe-adam a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q189544> ;
+    foaf:familyName "Adam" ;
+    foaf:firstName "Adolphe" ;
+    cmo:birthYear "1803"^^xsd:gYear ;
+    cmo:deathYear "1856"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aili-järvelä a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q108920402> ;
+    foaf:familyName "Järvelä" ;
+    foaf:firstName "Aili" ;
+    cmo:birthYear "1985"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aina-korhonen a foaf:Person ;
+    foaf:familyName "Korhonen" ;
+    foaf:firstName "Aina" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alan-silvestri a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q313537> ;
+    foaf:familyName "Silvestri" ;
+    foaf:firstName "Alan" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alban-berg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78475> ;
+    foaf:familyName "Berg" ;
+    foaf:firstName "Alban" ;
+    cmo:birthYear "1885"^^xsd:gYear ;
+    cmo:deathYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alberto-ginastera a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q311389> ;
+    foaf:familyName "Ginastera" ;
+    foaf:firstName "Alberto" ;
+    cmo:birthYear "1916"^^xsd:gYear ;
+    cmo:deathYear "1983"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aleksandr-arutyunyan a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q463194>,
+        cmk:alexander-arutiunian ;
+    foaf:familyName "Arutyunyan" ;
+    foaf:firstName "Aleksandr" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aleksandr-mosolov a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q918640> ;
+    foaf:familyName "Mosolov" ;
+    foaf:firstName "Aleksandr" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alexandre-tansman a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q550218> ;
+    foaf:familyName "Tansman" ;
+    foaf:firstName "Alexandre" ;
+    cmo:birthYear "1897"^^xsd:gYear ;
+    cmo:deathYear "1986"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alfred-schnittke a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q158078> ;
+    foaf:familyName "Schnittke" ;
+    foaf:firstName "Alfred" ;
+    cmo:birthYear "1934"^^xsd:gYear ;
+    cmo:deathYear "1998"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:amanda-röntgen-maier a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q273661> ;
+    foaf:familyName "Röntgen-Maier" ;
+    foaf:firstName "Amanda" ;
+    cmo:birthYear "1853"^^xsd:gYear ;
+    cmo:deathYear "1894"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:amy-beach a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q235699> ;
+    foaf:familyName "Beach" ;
+    foaf:firstName "Amy" ;
+    cmo:birthYear "1867"^^xsd:gYear ;
+    cmo:deathYear "1944"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anahita-abbasi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q137706861> ;
+    foaf:familyName "Abbasi" ;
+    foaf:firstName "Anahita" ;
+    cmo:birthYear "1985"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anatoly-lyadov a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q348282> ;
+    foaf:familyName "Lyadov" ;
+    foaf:firstName "Anatoly" ;
+    cmo:birthYear "1855"^^xsd:gYear ;
+    cmo:deathYear "1914"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:andreas-kirchoff a foaf:Person ;
+    foaf:familyName "Kirchoff" ;
+    foaf:firstName "Andreas" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:andrew-norman a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22007191> ;
+    foaf:familyName "Norman" ;
+    foaf:firstName "Andrew" ;
+    cmo:birthYear "1979"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anna-clyne a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4766925> ;
+    foaf:familyName "Clyne" ;
+    foaf:firstName "Anna" ;
+    cmo:birthYear "1980"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anna-s-þorvaldsdóttir a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4767456> ;
+    foaf:familyName "Þorvaldsdóttir" ;
+    foaf:firstName "Anna S." ;
+    cmo:birthYear "1977"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anton-bruckner a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q81752> ;
+    foaf:familyName "Bruckner" ;
+    foaf:firstName "Anton" ;
+    cmo:birthYear "1824"^^xsd:gYear ;
+    cmo:deathYear "1896"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:anton-webern a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q190933> ;
+    foaf:familyName "Webern" ;
+    foaf:firstName "Anton" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:antonio-casimir-cartellieri a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q601356> ;
+    foaf:familyName "Cartellieri" ;
+    foaf:firstName "Antonio Casimir" ;
+    cmo:birthYear "1772"^^xsd:gYear ;
+    cmo:deathYear "1807"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:antonio-coițe-de-porc a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1340>,
+        cmk:antonio-vivaldi ;
+    foaf:familyName "Coițe de porc" ;
+    foaf:firstName "Antonio" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:antonín-dvořák a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7298> ;
+    foaf:familyName "Dvořák" ;
+    foaf:firstName "Antonín" ;
+    cmo:birthYear "1841"^^xsd:gYear ;
+    cmo:deathYear "1904"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:antti-auvinen a foaf:Person ;
+    owl:sameAs <http://isni.org/isni/0000000118183296>,
+        <http://urn.fi/URN:NBN:fi:au:finaf:000205171> ;
+    foaf:familyName "Auvinen" ;
+    foaf:firstName "Antti" ;
+    cmo:birthYear "1974"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aram-khachatryan a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152293> ;
+    foaf:familyName "Khachatryan" ;
+    foaf:firstName "Aram" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:arcangelo-corelli a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q164475> ;
+    foaf:familyName "Corelli" ;
+    foaf:firstName "Arcangelo" ;
+    cmo:birthYear "1653"^^xsd:gYear ;
+    cmo:deathYear "1713"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:arnold-schoenberg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q154770> ;
+    foaf:familyName "Schoenberg" ;
+    foaf:firstName "Arnold" ;
+    cmo:birthYear "1874"^^xsd:gYear ;
+    cmo:deathYear "1951"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:arvo-pärt a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q189534> ;
+    foaf:familyName "Pärt" ;
+    foaf:firstName "Arvo" ;
+    cmo:birthYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ash-fure a foaf:Person ;
+    foaf:familyName "Fure" ;
+    foaf:firstName "Ash" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:astor-piazzolla a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q172505> ;
+    foaf:familyName "Piazzolla" ;
+    foaf:firstName "Astor" ;
+    cmo:birthYear "1921"^^xsd:gYear ;
+    cmo:deathYear "1992"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:aulis-sallinen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q542194> ;
+    foaf:familyName "Sallinen" ;
+    foaf:firstName "Aulis" ;
+    cmo:birthYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:baldassare-galuppi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208338> ;
+    foaf:familyName "Galuppi" ;
+    foaf:firstName "Baldassare" ;
+    cmo:birthYear "1706"^^xsd:gYear ;
+    cmo:deathYear "1785"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:beatrice-price a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q520522> ;
+    foaf:familyName "Price" ;
+    foaf:firstName "Beatrice" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bedřich-smetana a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48173> ;
+    foaf:familyName "Smetana" ;
+    foaf:firstName "Bedřich" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:benjamin-britten a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q150767> ;
+    foaf:familyName "Britten" ;
+    foaf:firstName "Benjamin" ;
+    cmo:birthYear "1913"^^xsd:gYear ;
+    cmo:deathYear "1976"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bernard-herrmann a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q296804> ;
+    foaf:familyName "Herrmann" ;
+    foaf:firstName "Bernard" ;
+    cmo:birthYear "1911"^^xsd:gYear ;
+    cmo:deathYear "1975"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bernhard-crusell a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q708911> ;
+    foaf:familyName "Crusell" ;
+    foaf:firstName "Bernhard" ;
+    cmo:birthYear "1775"^^xsd:gYear ;
+    cmo:deathYear "1838"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bernhard-romberg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213914> ;
+    foaf:familyName "Romberg" ;
+    foaf:firstName "Bernhard" ;
+    cmo:birthYear "1767"^^xsd:gYear ;
+    cmo:deathYear "1841"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:betsy-jolas a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q262420> ;
+    foaf:familyName "Jolas" ;
+    foaf:firstName "Betsy" ;
+    cmo:birthYear "1926"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:biagio-marini a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q369787> ;
+    foaf:familyName "Marini" ;
+    foaf:firstName "Biagio" ;
+    cmo:birthYear "1594"^^xsd:gYear ;
+    cmo:deathYear "1663"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:björn-ulvaeusbenny-andersson a foaf:Person ;
+    foaf:familyName "Ulvaeus/Benny Andersson" ;
+    foaf:firstName "Björn" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bohuslav-martinů a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q223258> ;
+    foaf:familyName "Martinů" ;
+    foaf:firstName "Bohuslav" ;
+    cmo:birthYear "1890"^^xsd:gYear ;
+    cmo:deathYear "1959"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:boris-blacher a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q455307> ;
+    foaf:familyName "Blacher" ;
+    foaf:firstName "Boris" ;
+    cmo:birthYear "1903"^^xsd:gYear ;
+    cmo:deathYear "1975"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:borys-liatoshynsky a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q504426> ;
+    foaf:familyName "Liatoshynsky" ;
+    foaf:firstName "Borys" ;
+    cmo:birthYear "1894"^^xsd:gYear ;
+    cmo:deathYear "1968"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:bruce-broughton a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q991563> ;
+    foaf:familyName "Broughton" ;
+    foaf:firstName "Bruce" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:béla-bartók a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q83326> ;
+    foaf:familyName "Bartók" ;
+    foaf:firstName "Béla" ;
+    cmo:birthYear "1881"^^xsd:gYear ;
+    cmo:deathYear "1945"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:camille-pépin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23021179> ;
+    foaf:familyName "Pépin" ;
+    foaf:firstName "Camille" ;
+    cmo:birthYear "1990"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:camille-saint-saëns a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q150445> ;
+    foaf:familyName "Saint-Saëns" ;
+    foaf:firstName "Camille" ;
+    cmo:birthYear "1835"^^xsd:gYear ;
+    cmo:deathYear "1921"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:carl-nielsen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q205139> ;
+    foaf:familyName "Nielsen" ;
+    foaf:firstName "Carl" ;
+    cmo:birthYear "1865"^^xsd:gYear ;
+    cmo:deathYear "1931"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:carl-philipp-emanuel-bach a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q76428> ;
+    foaf:familyName "Bach" ;
+    foaf:firstName "Carl Philipp Emanuel" ;
+    cmo:birthYear "1714"^^xsd:gYear ;
+    cmo:deathYear "1788"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:caroline-shaw a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15430653> ;
+    foaf:familyName "Shaw" ;
+    foaf:firstName "Caroline" ;
+    cmo:birthYear "1982"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:casimir-anton-cartellieri a foaf:Person ;
+    foaf:familyName "Cartellieri" ;
+    foaf:firstName "Casimir Anton" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:cecilia-damström a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24701054> ;
+    foaf:familyName "Damström" ;
+    foaf:firstName "Cecilia" ;
+    cmo:birthYear "1988"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:charles-françois-gounod a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180278> ;
+    foaf:familyName "Gounod" ;
+    foaf:firstName "Charles-François" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:charles-ives a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q309648> ;
+    foaf:familyName "Ives" ;
+    foaf:firstName "Charles" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:clara-iannotta a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18331994> ;
+    foaf:familyName "Iannotta" ;
+    foaf:firstName "Clara" ;
+    cmo:birthYear "1983"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:clara-schumann a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132232> ;
+    foaf:familyName "Schumann" ;
+    foaf:firstName "Clara" ;
+    cmo:birthYear "1819"^^xsd:gYear ;
+    cmo:deathYear "1896"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:claude-debussy a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4700> ;
+    foaf:familyName "Debussy" ;
+    foaf:firstName "Claude" ;
+    cmo:birthYear "1862"^^xsd:gYear ;
+    cmo:deathYear "1918"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:claude-vivier a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q650551> ;
+    foaf:familyName "Vivier" ;
+    foaf:firstName "Claude" ;
+    cmo:birthYear "1948"^^xsd:gYear ;
+    cmo:deathYear "1983"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:claudio-monteverdi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53068> ;
+    foaf:familyName "Monteverdi" ;
+    foaf:firstName "Claudio" ;
+    cmo:birthYear "1567"^^xsd:gYear ;
+    cmo:deathYear "1643"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:cristina-ortiz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3278093> ;
+    foaf:familyName "Ortiz" ;
+    foaf:firstName "Cristina" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:cécile-chaminade a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q236438> ;
+    foaf:familyName "Chaminade" ;
+    foaf:firstName "Cécile" ;
+    cmo:birthYear "1857"^^xsd:gYear ;
+    cmo:deathYear "1944"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:césar-franck a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q50187> ;
+    foaf:familyName "Franck" ;
+    foaf:firstName "César" ;
+    cmo:birthYear "1822"^^xsd:gYear ;
+    cmo:deathYear "1890"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:david-popper a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q354927> ;
+    foaf:familyName "Popper" ;
+    foaf:firstName "David" ;
+    cmo:birthYear "1843"^^xsd:gYear ;
+    cmo:deathYear "1913"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:dmitry-shostakovich a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q80135>,
+        cmk:dmitri-shostakovich ;
+    foaf:familyName "Shostakovich" ;
+    foaf:firstName "Dmitry" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:dobrinka-tabakova a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4449195> ;
+    foaf:familyName "Tabakova" ;
+    foaf:firstName "Dobrinka" ;
+    cmo:birthYear "1980"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:domenico-scarlatti a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q167837> ;
+    foaf:familyName "Scarlatti" ;
+    foaf:firstName "Domenico" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:dora-pejačević a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q455515> ;
+    foaf:familyName "Pejačević" ;
+    foaf:firstName "Dora" ;
+    cmo:birthYear "1885"^^xsd:gYear ;
+    cmo:deathYear "1923"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:eddie-lewis a foaf:Person ;
+    foaf:familyName "Lewis" ;
+    foaf:firstName "Eddie" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:edgard-varèse a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q57247> ;
+    foaf:familyName "Varèse" ;
+    foaf:firstName "Edgard" ;
+    cmo:birthYear "1883"^^xsd:gYear ;
+    cmo:deathYear "1965"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:edvard-grieg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q80621> ;
+    foaf:familyName "Grieg" ;
+    foaf:firstName "Edvard" ;
+    cmo:birthYear "1843"^^xsd:gYear ;
+    cmo:deathYear "1907"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:edward-elgar a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q179631> ;
+    foaf:familyName "Elgar" ;
+    foaf:firstName "Edward" ;
+    cmo:birthYear "1857"^^xsd:gYear ;
+    cmo:deathYear "1934"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:einar-englund a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q918402> ;
+    foaf:familyName "Englund" ;
+    foaf:firstName "Einar" ;
+    cmo:birthYear "1916"^^xsd:gYear ;
+    cmo:deathYear "1999"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:einojuhani-rautavaara a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q433592> ;
+    foaf:familyName "Rautavaara" ;
+    foaf:firstName "Einojuhani" ;
+    cmo:birthYear "1928"^^xsd:gYear ;
+    cmo:deathYear "2016"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:elena-kats-chernin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q273213> ;
+    foaf:familyName "Kats-Chernin" ;
+    foaf:firstName "Elena" ;
+    cmo:birthYear "1957"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:elfrida-andrée a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q451495> ;
+    foaf:familyName "Andrée" ;
+    foaf:firstName "Elfrida" ;
+    cmo:birthYear "1841"^^xsd:gYear ;
+    cmo:deathYear "1929"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:elizabeth-ogonek a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43198571> ;
+    foaf:familyName "Ogonek" ;
+    foaf:firstName "Elizabeth" ;
+    cmo:birthYear "1989"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:elliott-carter a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q318835> ;
+    foaf:familyName "Carter" ;
+    foaf:firstName "Elliott" ;
+    cmo:birthYear "1908"^^xsd:gYear ;
+    cmo:deathYear "2012"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:eric-ewazen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q509955> ;
+    foaf:familyName "Ewazen" ;
+    foaf:firstName "Eric" ;
+    cmo:birthYear "1954"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:eric-wubbels a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q139188102> ;
+    foaf:familyName "Wubbels" ;
+    foaf:firstName "Eric" ;
+    cmo:birthYear "1980"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:erich-wolfgang-korngold a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q313371> ;
+    foaf:familyName "Korngold" ;
+    foaf:firstName "Erich Wolfgang" ;
+    cmo:birthYear "1897"^^xsd:gYear ;
+    cmo:deathYear "1957"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:erkki-melartin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q534960> ;
+    foaf:familyName "Melartin" ;
+    foaf:firstName "Erkki" ;
+    cmo:birthYear "1875"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ernesto-de-curtis a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1356854> ;
+    foaf:familyName "Curtis" ;
+    foaf:firstName "Ernesto De" ;
+    cmo:birthYear "1875"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ernst-mielck a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4761> ;
+    foaf:familyName "Mielck" ;
+    foaf:firstName "Ernst" ;
+    cmo:birthYear "1877"^^xsd:gYear ;
+    cmo:deathYear "1899"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ernst-pingoud a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3057147> ;
+    foaf:familyName "Pingoud" ;
+    foaf:firstName "Ernst" ;
+    cmo:birthYear "1887"^^xsd:gYear ;
+    cmo:deathYear "1942"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:erwin-schulhoff a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q89540> ;
+    foaf:familyName "Schulhoff" ;
+    foaf:firstName "Erwin" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:esa-pekka-salonen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q314587> ;
+    foaf:familyName "Salonen" ;
+    foaf:firstName "Esa-Pekka" ;
+    cmo:birthYear "1958"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ethel-smyth a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q236599> ;
+    foaf:familyName "Smyth" ;
+    foaf:firstName "Ethel" ;
+    cmo:birthYear "1858"^^xsd:gYear ;
+    cmo:deathYear "1944"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:fazıl-say a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q430941> ;
+    foaf:familyName "Say" ;
+    foaf:firstName "Fazıl" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:felix-mendelssohn a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q46096> ;
+    foaf:familyName "Mendelssohn" ;
+    foaf:firstName "Felix" ;
+    cmo:birthYear "1809"^^xsd:gYear ;
+    cmo:deathYear "1847"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ferruccio-busoni a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q219551> ;
+    foaf:familyName "Busoni" ;
+    foaf:firstName "Ferruccio" ;
+    cmo:birthYear "1866"^^xsd:gYear ;
+    cmo:deathYear "1924"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:francesca-caccini a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q232035> ;
+    foaf:familyName "Caccini" ;
+    foaf:firstName "Francesca" ;
+    cmo:birthYear "1587"^^xsd:gYear ;
+    cmo:deathYear "1641"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:francesco-filidei a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q610529> ;
+    foaf:familyName "Filidei" ;
+    foaf:firstName "Francesco" ;
+    cmo:birthYear "1973"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:francis-poulenc a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191408> ;
+    foaf:familyName "Poulenc" ;
+    foaf:firstName "Francis" ;
+    cmo:birthYear "1899"^^xsd:gYear ;
+    cmo:deathYear "1963"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:frank-bridge a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q366636> ;
+    foaf:familyName "Bridge" ;
+    foaf:firstName "Frank" ;
+    cmo:birthYear "1879"^^xsd:gYear ;
+    cmo:deathYear "1941"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:franz-lehár a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191917> ;
+    foaf:familyName "Lehár" ;
+    foaf:firstName "Franz" ;
+    cmo:birthYear "1870"^^xsd:gYear ;
+    cmo:deathYear "1948"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:franz-liszt a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q41309> ;
+    foaf:familyName "Liszt" ;
+    foaf:firstName "Franz" ;
+    cmo:birthYear "1811"^^xsd:gYear ;
+    cmo:deathYear "1886"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:franz-schreker a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78528> ;
+    foaf:familyName "Schreker" ;
+    foaf:firstName "Franz" ;
+    cmo:birthYear "1878"^^xsd:gYear ;
+    cmo:deathYear "1934"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:franz-schubert a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7312> ;
+    foaf:familyName "Schubert" ;
+    foaf:firstName "Franz" ;
+    cmo:birthYear "1797"^^xsd:gYear ;
+    cmo:deathYear "1828"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:franz-schubert-hans-zender a foaf:Person ;
+    foaf:familyName "Schubert / Hans Zender" ;
+    foaf:firstName "Franz" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:françois-colin-de-blamont a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1450982> ;
+    foaf:familyName "Blamont" ;
+    foaf:firstName "François Colin de" ;
+    cmo:birthYear "1690"^^xsd:gYear ;
+    cmo:deathYear "1760"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:françois-devienne a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q711034> ;
+    foaf:familyName "Devienne" ;
+    foaf:firstName "François" ;
+    cmo:birthYear "1759"^^xsd:gYear ;
+    cmo:deathYear "1803"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:françois-joseph-gossec a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q313667> ;
+    foaf:familyName "Gossec" ;
+    foaf:firstName "François Joseph" ;
+    cmo:birthYear "1734"^^xsd:gYear ;
+    cmo:deathYear "1829"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:freddie-mercury a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15869> ;
+    foaf:familyName "Mercury" ;
+    foaf:firstName "Freddie" ;
+    cmo:birthYear "1946"^^xsd:gYear ;
+    cmo:deathYear "1991"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:fredrik-pacius a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q327024> ;
+    foaf:familyName "Pacius" ;
+    foaf:firstName "Fredrik" ;
+    cmo:birthYear "1809"^^xsd:gYear ;
+    cmo:deathYear "1891"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:friedrich-hollaender a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213900> ;
+    foaf:familyName "Hollaender" ;
+    foaf:firstName "Friedrich" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:fryderyk-chopin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1268>,
+        cmk:frédéric-chopin ;
+    foaf:familyName "Chopin" ;
+    foaf:firstName "Fryderyk" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gabriela-ortiz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q531997> ;
+    foaf:familyName "Ortiz" ;
+    foaf:firstName "Gabriela" ;
+    cmo:birthYear "1964"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:garth-knox a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5524355> ;
+    foaf:familyName "Knox" ;
+    foaf:firstName "Garth" ;
+    cmo:birthYear "1956"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gene-koshinski a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q139045757> ;
+    foaf:familyName "Koshinski" ;
+    foaf:firstName "Gene" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georg-friedrich-handel a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7302>,
+        cmk:george-frideric-handel ;
+    foaf:familyName "Händel" ;
+    foaf:firstName "Georg Friedrich" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georg-philipp-telemann a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q75854> ;
+    foaf:familyName "Telemann" ;
+    foaf:firstName "Georg Philipp" ;
+    cmo:birthYear "1681"^^xsd:gYear ;
+    cmo:deathYear "1767"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:george-benjamin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q945633> ;
+    foaf:familyName "Benjamin" ;
+    foaf:firstName "George" ;
+    cmo:birthYear "1960"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:george-gershwin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q123829> ;
+    foaf:familyName "Gershwin" ;
+    foaf:firstName "George" ;
+    cmo:birthYear "1898"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georges-bizet a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56158> ;
+    foaf:familyName "Bizet" ;
+    foaf:firstName "Georges" ;
+    cmo:birthYear "1838"^^xsd:gYear ;
+    cmo:deathYear "1875"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georges-bizet-rodion-štšedrin a foaf:Person ;
+    foaf:familyName "Bizet – Rodion Štšedrin" ;
+    foaf:firstName "Georges" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georges-hüe a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q358965> ;
+    foaf:familyName "Hüe" ;
+    foaf:firstName "Georges" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:georges-lentz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1298330> ;
+    foaf:familyName "Lentz" ;
+    foaf:firstName "Georges" ;
+    cmo:birthYear "1965"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:giacomo-puccini a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7311> ;
+    foaf:familyName "Puccini" ;
+    foaf:firstName "Giacomo" ;
+    cmo:birthYear "1858"^^xsd:gYear ;
+    cmo:deathYear "1924"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gioachino-rossini a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9726> ;
+    foaf:familyName "Rossini" ;
+    foaf:firstName "Gioachino" ;
+    cmo:birthYear "1792"^^xsd:gYear ;
+    cmo:deathYear "1868"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:giovanni-battista-pergolesi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q185312> ;
+    foaf:familyName "Pergolesi" ;
+    foaf:firstName "Giovanni Battista" ;
+    cmo:birthYear "1710"^^xsd:gYear ;
+    cmo:deathYear "1736"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:girolamo-frescobaldi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q209212> ;
+    foaf:familyName "Frescobaldi" ;
+    foaf:firstName "Girolamo" ;
+    cmo:birthYear "1583"^^xsd:gYear ;
+    cmo:deathYear "1643"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:giuseppe-verdi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7317> ;
+    foaf:familyName "Verdi" ;
+    foaf:firstName "Giuseppe" ;
+    cmo:birthYear "1813"^^xsd:gYear ;
+    cmo:deathYear "1901"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gottfried-wilhelm-palschau a foaf:Person ;
+    foaf:familyName "Palschau" ;
+    foaf:firstName "Gottfried Wilhelm" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:grażyna-bacewicz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q230978> ;
+    foaf:familyName "Bacewicz" ;
+    foaf:firstName "Grażyna" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:guillaume-de-machaut a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q200580> ;
+    foaf:familyName "Machaut" ;
+    foaf:firstName "Guillaume de" ;
+    cmo:birthYear "1300"^^xsd:gYear ;
+    cmo:deathYear "1377"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gustav-holst a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q200867> ;
+    foaf:familyName "Holst" ;
+    foaf:firstName "Gustav" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gustav-mahler a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7304> ;
+    foaf:familyName "Mahler" ;
+    foaf:firstName "Gustav" ;
+    cmo:birthYear "1860"^^xsd:gYear ;
+    cmo:deathYear "1911"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:györgy-kurtág a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48184> ;
+    foaf:familyName "Kurtág" ;
+    foaf:firstName "György" ;
+    cmo:birthYear "1926"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:györgy-ligeti a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q154331> ;
+    foaf:familyName "Ligeti" ;
+    foaf:firstName "György" ;
+    cmo:birthYear "1923"^^xsd:gYear ;
+    cmo:deathYear "2006"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:hamza-el-din a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q690474> ;
+    foaf:familyName "El Din" ;
+    foaf:firstName "Hamza" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:hans-abrahamsen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q937743> ;
+    foaf:familyName "Abrahamsen" ;
+    foaf:firstName "Hans" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:harri-vuori a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11861637> ;
+    foaf:familyName "Vuori" ;
+    foaf:firstName "Harri" ;
+    cmo:birthYear "1957"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:hector-berlioz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1151> ;
+    foaf:familyName "Berlioz" ;
+    foaf:firstName "Hector" ;
+    cmo:birthYear "1803"^^xsd:gYear ;
+    cmo:deathYear "1869"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:heinrich-biber a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q153455> ;
+    foaf:familyName "Biber" ;
+    foaf:firstName "Heinrich" ;
+    cmo:birthYear "1644"^^xsd:gYear ;
+    cmo:deathYear "1704"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:heitor-lobos a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q203514>,
+        cmk:heitor-villa-lobos ;
+    foaf:familyName "Lobos" ;
+    foaf:firstName "Heitor" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:helen-grime a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5702416> ;
+    foaf:familyName "Grime" ;
+    foaf:firstName "Helen" ;
+    cmo:birthYear "1981"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:helvi-leiviskä a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11862227> ;
+    foaf:familyName "Leiviskä" ;
+    foaf:firstName "Helvi" ;
+    cmo:birthYear "1902"^^xsd:gYear ;
+    cmo:deathYear "1982"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:henri-content a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q137857467> ;
+    foaf:familyName "Content" ;
+    foaf:firstName "Henri" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:henri-dutilleux a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q318829> ;
+    foaf:familyName "Dutilleux" ;
+    foaf:firstName "Henri" ;
+    cmo:birthYear "1916"^^xsd:gYear ;
+    cmo:deathYear "2013"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:henry-purcell a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9695> ;
+    foaf:familyName "Purcell" ;
+    foaf:firstName "Henry" ;
+    cmo:birthYear "1659"^^xsd:gYear ;
+    cmo:deathYear "1695"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:henryk-wieniawski a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q272184> ;
+    foaf:familyName "Wieniawski" ;
+    foaf:firstName "Henryk" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:heraclio-fernández a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5732532> ;
+    foaf:familyName "Fernández" ;
+    foaf:firstName "Heraclio" ;
+    cmo:birthYear "1851"^^xsd:gYear ;
+    cmo:deathYear "1886"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:heta-aho a foaf:Person ;
+    foaf:familyName "Aho" ;
+    foaf:firstName "Heta" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:hildegard-of-bingen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q70991> ;
+    foaf:familyName "Bingen" ;
+    foaf:firstName "Hildegard of" ;
+    cmo:birthYear "1098"^^xsd:gYear ;
+    cmo:deathYear "1179"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:holly-harrison a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124746800> ;
+    foaf:familyName "Harrison" ;
+    foaf:firstName "Holly" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:howard-blake a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q731371> ;
+    foaf:familyName "Blake" ;
+    foaf:firstName "Howard" ;
+    cmo:birthYear "1938"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:hugo-wolf a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215747> ;
+    foaf:familyName "Wolf" ;
+    foaf:firstName "Hugo" ;
+    cmo:birthYear "1860"^^xsd:gYear ;
+    cmo:deathYear "1903"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:igor-stravinsky a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7314> ;
+    foaf:familyName "Stravinsky" ;
+    foaf:firstName "Igor" ;
+    cmo:birthYear "1882"^^xsd:gYear ;
+    cmo:deathYear "1971"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ildebrando-pizzetti a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q379267> ;
+    foaf:familyName "Pizzetti" ;
+    foaf:firstName "Ildebrando" ;
+    cmo:birthYear "1880"^^xsd:gYear ;
+    cmo:deathYear "1968"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ilkka-hammo a foaf:Person ;
+    owl:sameAs <http://isni.org/isni/0000000130168101>,
+        <http://urn.fi/URN:NBN:fi:au:finaf:000211162> ;
+    foaf:familyName "Hammo" ;
+    foaf:firstName "Ilkka" ;
+    cmo:birthYear "1983"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:isaac-albéniz a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q185812> ;
+    foaf:familyName "Albéniz" ;
+    foaf:firstName "Isaac" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jaakko-kuusisto a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11865493> ;
+    foaf:familyName "Kuusisto" ;
+    foaf:firstName "Jaakko" ;
+    cmo:birthYear "1974"^^xsd:gYear ;
+    cmo:deathYear "2022"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jabeau a foaf:Person ;
+    foaf:familyName "Jabeau" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jacques-ibert a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q296828> ;
+    foaf:familyName "Ibert" ;
+    foaf:firstName "Jacques" ;
+    cmo:birthYear "1890"^^xsd:gYear ;
+    cmo:deathYear "1962"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jakub-jan-ryba a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q727629> ;
+    foaf:familyName "Ryba" ;
+    foaf:firstName "Jakub Jan" ;
+    cmo:birthYear "1765"^^xsd:gYear ;
+    cmo:deathYear "1815"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:james-macmillan a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q714541> ;
+    foaf:familyName "MacMillan" ;
+    foaf:firstName "James" ;
+    cmo:birthYear "1959"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jan-dismas-zelenka a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157777> ;
+    foaf:familyName "Zelenka" ;
+    foaf:firstName "Jan Dismas" ;
+    cmo:birthYear "1679"^^xsd:gYear ;
+    cmo:deathYear "1745"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-baptiste-édouard-du-puy a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3365684> ;
+    foaf:familyName "Puy" ;
+    foaf:firstName "Jean Baptiste Édouard Du" ;
+    cmo:birthYear "1770"^^xsd:gYear ;
+    cmo:deathYear "1822"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-féry-rebel a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q954589> ;
+    foaf:familyName "Rebel" ;
+    foaf:firstName "Jean-Féry" ;
+    cmo:birthYear "1666"^^xsd:gYear ;
+    cmo:deathYear "1747"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-gilles a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q715368> ;
+    foaf:familyName "Gilles" ;
+    foaf:firstName "Jean" ;
+    cmo:birthYear "1668"^^xsd:gYear ;
+    cmo:deathYear "1705"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-michel-damase a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q912479> ;
+    foaf:familyName "Damase" ;
+    foaf:firstName "Jean-Michel" ;
+    cmo:birthYear "1928"^^xsd:gYear ;
+    cmo:deathYear "2013"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-philippe-rameau a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1145> ;
+    foaf:familyName "Rameau" ;
+    foaf:firstName "Jean-Philippe" ;
+    cmo:birthYear "1683"^^xsd:gYear ;
+    cmo:deathYear "1764"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jean-sibelius a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q45682> ;
+    foaf:familyName "Sibelius" ;
+    foaf:firstName "Jean" ;
+    cmo:birthYear "1865"^^xsd:gYear ;
+    cmo:deathYear "1957"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:joan-tower a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q293218> ;
+    foaf:familyName "Tower" ;
+    foaf:firstName "Joan" ;
+    cmo:birthYear "1938"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johan-halvorsen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q449172> ;
+    foaf:familyName "Halvorsen" ;
+    foaf:firstName "Johan" ;
+    cmo:birthYear "1864"^^xsd:gYear ;
+    cmo:deathYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johan-helmich-roman a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q349352> ;
+    foaf:familyName "Roman" ;
+    foaf:firstName "Johan Helmich" ;
+    cmo:birthYear "1694"^^xsd:gYear ;
+    cmo:deathYear "1758"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-adam-reincken a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q168832> ;
+    foaf:familyName "Reincken" ;
+    foaf:firstName "Johann Adam" ;
+    cmo:birthYear "1643"^^xsd:gYear ;
+    cmo:deathYear "1722"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-david-heinichen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q506627> ;
+    foaf:familyName "Heinichen" ;
+    foaf:firstName "Johann David" ;
+    cmo:birthYear "1683"^^xsd:gYear ;
+    cmo:deathYear "1729"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-friedrich-reichardt a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213742> ;
+    foaf:familyName "Reichardt" ;
+    foaf:firstName "Johann Friedrich" ;
+    cmo:birthYear "1736"^^xsd:gYear ;
+    cmo:deathYear "1814"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-heinrich-schmelzer a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q701274> ;
+    foaf:familyName "Schmelzer" ;
+    foaf:firstName "Johann Heinrich" ;
+    cmo:birthYear "1620"^^xsd:gYear ;
+    cmo:deathYear "1680"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-hermann-schein a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q57827> ;
+    foaf:familyName "Schein" ;
+    foaf:firstName "Johann Hermann" ;
+    cmo:birthYear "1586"^^xsd:gYear ;
+    cmo:deathYear "1630"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-joseph-fux a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q311378> ;
+    foaf:familyName "Fux" ;
+    foaf:firstName "Johann Joseph" ;
+    cmo:birthYear "1660"^^xsd:gYear ;
+    cmo:deathYear "1741"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-wilhelm-hässler a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q455105> ;
+    foaf:familyName "Hässler" ;
+    foaf:firstName "Johann Wilhelm" ;
+    cmo:birthYear "1747"^^xsd:gYear ;
+    cmo:deathYear "1822"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johanna-almark a foaf:Person ;
+    owl:sameAs <http://isni.org/isni/0000000484223331>,
+        <http://urn.fi/URN:NBN:fi:au:finaf:000187640> ;
+    foaf:familyName "Almark" ;
+    foaf:firstName "Johanna" ;
+    cmo:birthYear "1966"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johannes-brahms a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7294> ;
+    foaf:familyName "Brahms" ;
+    foaf:firstName "Johannes" ;
+    cmo:birthYear "1833"^^xsd:gYear ;
+    cmo:deathYear "1897"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:john-adams a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q84114> ;
+    foaf:familyName "Adams" ;
+    foaf:firstName "John" ;
+    cmo:birthYear "1947"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jorma-panula a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q718059> ;
+    foaf:familyName "Panula" ;
+    foaf:firstName "Jorma" ;
+    cmo:birthYear "1930"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:josef-suk a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q312700> ;
+    foaf:familyName "Suk" ;
+    foaf:firstName "Josef" ;
+    cmo:birthYear "1874"^^xsd:gYear ;
+    cmo:deathYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:josef-werner a foaf:Person ;
+    foaf:familyName "Werner" ;
+    foaf:firstName "Josef" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:joseph-canteloube a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q561141> ;
+    foaf:familyName "Canteloube" ;
+    foaf:firstName "Joseph" ;
+    cmo:birthYear "1879"^^xsd:gYear ;
+    cmo:deathYear "1957"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:joseph-haydn a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7349> ;
+    foaf:familyName "Haydn" ;
+    foaf:firstName "Joseph" ;
+    cmo:birthYear "1732"^^xsd:gYear ;
+    cmo:deathYear "1809"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:joseph-phibbs a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27942122> ;
+    foaf:familyName "Phibbs" ;
+    foaf:firstName "Joseph" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jouni-hirvelä a foaf:Person ;
+    owl:sameAs <http://urn.fi/URN:NBN:fi:au:finaf:000232569> ;
+    foaf:familyName "Hirvelä" ;
+    foaf:firstName "Jouni" ;
+    cmo:birthYear "1984"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jouni-kaipainen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q613637> ;
+    foaf:familyName "Kaipainen" ;
+    foaf:firstName "Jouni" ;
+    cmo:birthYear "1956"^^xsd:gYear ;
+    cmo:deathYear "2015"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jukka-tiensuu a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q332207> ;
+    foaf:familyName "Tiensuu" ;
+    foaf:firstName "Jukka" ;
+    cmo:birthYear "1948"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:jules-demersseman-felix-charles-berthélemy a foaf:Person ;
+    foaf:familyName "Demersseman & Felix Charles Berthélemy" ;
+    foaf:firstName "Jules" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:julia-wolfe a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6306853> ;
+    foaf:familyName "Wolfe" ;
+    foaf:firstName "Julia" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:julian-weill a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55004> ;
+    foaf:familyName "Weill" ;
+    foaf:firstName "Julian" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:kaija-saariaho a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q241432> ;
+    foaf:familyName "Saariaho" ;
+    foaf:firstName "Kaija" ;
+    cmo:birthYear "1952"^^xsd:gYear ;
+    cmo:deathYear "2023"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:kaj-chydenius a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3075062> ;
+    foaf:familyName "Chydenius" ;
+    foaf:firstName "Kaj" ;
+    cmo:birthYear "1939"^^xsd:gYear ;
+    cmo:deathYear "2024"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:kalevi-aho a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q521079> ;
+    foaf:familyName "Aho" ;
+    foaf:firstName "Kalevi" ;
+    cmo:birthYear "1949"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:karl-collan a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1730669> ;
+    foaf:familyName "Collan" ;
+    foaf:firstName "Karl" ;
+    cmo:birthYear "1828"^^xsd:gYear ;
+    cmo:deathYear "1871"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:karl-pilss a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6372151> ;
+    foaf:familyName "Pilss" ;
+    foaf:firstName "Karl" ;
+    cmo:birthYear "1902"^^xsd:gYear ;
+    cmo:deathYear "1979"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:karol-szymanowski a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q295400> ;
+    foaf:familyName "Szymanowski" ;
+    foaf:firstName "Karol" ;
+    cmo:birthYear "1882"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:kjartan-sveinsson a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2363917> ;
+    foaf:familyName "Sveinsson" ;
+    foaf:firstName "Kjartan" ;
+    cmo:birthYear "1978"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:lasse-mårtenson a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1806663> ;
+    foaf:familyName "Mårtenson" ;
+    foaf:firstName "Lasse" ;
+    cmo:birthYear "1934"^^xsd:gYear ;
+    cmo:deathYear "2016"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:lasse-thoresen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3738209> ;
+    foaf:familyName "Thoresen" ;
+    foaf:firstName "Lasse" ;
+    cmo:birthYear "1949"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:laura-shigihara a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q512791> ;
+    foaf:familyName "Shigihara" ;
+    foaf:firstName "Laura" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:led-zeppelin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2331> ;
+    foaf:familyName "Zeppelin" ;
+    foaf:firstName "Led" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:leevi-madetoja a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q713467> ;
+    foaf:familyName "Madetoja" ;
+    foaf:firstName "Leevi" ;
+    cmo:birthYear "1887"^^xsd:gYear ;
+    cmo:deathYear "1947"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:leevi-räsänen a foaf:Person ;
+    foaf:familyName "Räsänen" ;
+    foaf:firstName "Leevi" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:leif-segerstam a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q381726> ;
+    foaf:familyName "Segerstam" ;
+    foaf:firstName "Leif" ;
+    cmo:birthYear "1944"^^xsd:gYear ;
+    cmo:deathYear "2024"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:leonard-bernstein a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152505> ;
+    foaf:familyName "Bernstein" ;
+    foaf:firstName "Leonard" ;
+    cmo:birthYear "1918"^^xsd:gYear ;
+    cmo:deathYear "1990"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:leoš-janáček a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q184933> ;
+    foaf:familyName "Janáček" ;
+    foaf:firstName "Leoš" ;
+    cmo:birthYear "1854"^^xsd:gYear ;
+    cmo:deathYear "1928"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:liza-lim a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6660407> ;
+    foaf:familyName "Lim" ;
+    foaf:firstName "Liza" ;
+    cmo:birthYear "1966"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:lotta-wennäkoski a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11876265> ;
+    foaf:familyName "Wennäkoski" ;
+    foaf:firstName "Lotta" ;
+    cmo:birthYear "1970"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:louis-spohr a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q57226> ;
+    foaf:familyName "Spohr" ;
+    foaf:firstName "Louis" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:louise-farrenc a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q442198> ;
+    foaf:familyName "Farrenc" ;
+    foaf:firstName "Louise" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:luciano-berio a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q221450> ;
+    foaf:familyName "Berio" ;
+    foaf:firstName "Luciano" ;
+    cmo:birthYear "1925"^^xsd:gYear ;
+    cmo:deathYear "2003"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ludwig-van-beethoven a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q255> ;
+    foaf:familyName "Beethoven",
+        "van Beethoven" ;
+    foaf:firstName "Ludwig",
+        "Ludwig van" ;
+    cmo:birthYear "1770"^^xsd:gYear ;
+    cmo:deathYear "1827"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:luigi-cherubini a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20721> ;
+    foaf:familyName "Cherubini" ;
+    foaf:firstName "Luigi" ;
+    cmo:birthYear "1760"^^xsd:gYear ;
+    cmo:deathYear "1842"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:madeleine-dring a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11340661> ;
+    foaf:familyName "Dring" ;
+    foaf:firstName "Madeleine" ;
+    cmo:birthYear "1923"^^xsd:gYear ;
+    cmo:deathYear "1977"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:magnus-lindberg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q503672> ;
+    foaf:familyName "Lindberg" ;
+    foaf:firstName "Magnus" ;
+    cmo:birthYear "1958"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:maja-s-k-ratkje a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6737336> ;
+    foaf:familyName "Ratkje" ;
+    foaf:firstName "Maja S. K." ;
+    cmo:birthYear "1973"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:manuel-de-falla a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193283> ;
+    foaf:familyName "Falla" ;
+    foaf:firstName "Manuel de" ;
+    cmo:birthYear "1876"^^xsd:gYear ;
+    cmo:deathYear "1946"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:marc-andré-dalbavie a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q328560> ;
+    foaf:familyName "Dalbavie" ;
+    foaf:firstName "Marc-André" ;
+    cmo:birthYear "1961"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:marc-neikrug a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1892728> ;
+    foaf:familyName "Neikrug" ;
+    foaf:firstName "Marc" ;
+    cmo:birthYear "1946"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:marcel-bitsch a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q707071> ;
+    foaf:familyName "Bitsch" ;
+    foaf:firstName "Marcel" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mari-sainio a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110166339> ;
+    foaf:familyName "Sainio" ;
+    foaf:firstName "Mari" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:marie-boulanger a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q230412>,
+        cmk:lili-boulanger ;
+    foaf:familyName "Boulanger" ;
+    foaf:firstName "Marie" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mario-venzago a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q661535> ;
+    foaf:familyName "Venzago" ;
+    foaf:firstName "Mario" ;
+    cmo:birthYear "1948"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mary-kouyoumdjian a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107304099> ;
+    foaf:familyName "Kouyoumdjian" ;
+    foaf:firstName "Mary" ;
+    cmo:birthYear "1983"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:maurice-duruflé a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183256> ;
+    foaf:familyName "Duruflé" ;
+    foaf:firstName "Maurice" ;
+    cmo:birthYear "1902"^^xsd:gYear ;
+    cmo:deathYear "1986"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:maurice-ravel a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1178> ;
+    foaf:familyName "Ravel" ;
+    foaf:firstName "Maurice" ;
+    cmo:birthYear "1875"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:max-bruch a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106434> ;
+    foaf:familyName "Bruch" ;
+    foaf:firstName "Max" ;
+    cmo:birthYear "1838"^^xsd:gYear ;
+    cmo:deathYear "1920"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:max-raabe a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q62615> ;
+    foaf:familyName "Raabe" ;
+    foaf:firstName "Max" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:michael-daugherty a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2251665> ;
+    foaf:familyName "Daugherty" ;
+    foaf:firstName "Michael" ;
+    cmo:birthYear "1954"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:michael-jarrell a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124148> ;
+    foaf:familyName "Jarrell" ;
+    foaf:firstName "Michael" ;
+    cmo:birthYear "1958"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mikołaj-górecki a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1933774> ;
+    foaf:familyName "Górecki" ;
+    foaf:firstName "Mikołaj" ;
+    cmo:birthYear "1971"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:milda-venckutė a foaf:Person ;
+    foaf:familyName "Venckutė" ;
+    foaf:firstName "Milda" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:minna-leinonen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q102117347> ;
+    foaf:familyName "Leinonen" ;
+    foaf:firstName "Minna" ;
+    cmo:birthYear "1977"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mioko-yokoyama a foaf:Person ;
+    foaf:familyName "Yokoyama" ;
+    foaf:firstName "Mioko" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:missy-mazzoli a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6879955> ;
+    foaf:familyName "Mazzoli" ;
+    foaf:firstName "Missy" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:modest-petrovich-mussorgsky a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132682> ;
+    foaf:familyName "Mussorgsky" ;
+    foaf:firstName "Modest Petrovich" ;
+    cmo:birthYear "1839"^^xsd:gYear ;
+    cmo:deathYear "1881"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:monica-zetterlund a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q254527> ;
+    foaf:familyName "Zetterlund" ;
+    foaf:firstName "Monica" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:márton-illés a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q873543> ;
+    foaf:familyName "Illés" ;
+    foaf:firstName "Márton" ;
+    cmo:birthYear "1975"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:mélanie-bonis a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q467452> ;
+    foaf:familyName "Bonis" ;
+    foaf:firstName "Mélanie" ;
+    cmo:birthYear "1858"^^xsd:gYear ;
+    cmo:deathYear "1937"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:natalia-beridze a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1966104> ;
+    foaf:familyName "Beridze" ;
+    foaf:firstName "Natalia" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:nathan-daughtrey a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q133590022> ;
+    foaf:familyName "Daughtrey" ;
+    foaf:firstName "Nathan" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:nicky-sohn a foaf:Person ;
+    foaf:familyName "Sohn" ;
+    foaf:firstName "Nicky" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:norbert-glanzberg a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213834> ;
+    foaf:familyName "Glanzberg" ;
+    foaf:firstName "Norbert" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:olivier-messiaen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q151593> ;
+    foaf:familyName "Messiaen" ;
+    foaf:firstName "Olivier" ;
+    cmo:birthYear "1908"^^xsd:gYear ;
+    cmo:deathYear "1992"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:olli-mustonen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1386576> ;
+    foaf:familyName "Mustonen" ;
+    foaf:firstName "Olli" ;
+    cmo:birthYear "1967"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:olli-virtaperko a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11885470> ;
+    foaf:familyName "Virtaperko" ;
+    foaf:firstName "Olli" ;
+    cmo:birthYear "1973"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:oskar-böhme a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3430849> ;
+    foaf:familyName "Böhme" ;
+    foaf:firstName "Oskar" ;
+    cmo:birthYear "1870"^^xsd:gYear ;
+    cmo:deathYear "1938"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ottorino-respighi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q243837> ;
+    foaf:familyName "Respighi" ;
+    foaf:firstName "Ottorino" ;
+    cmo:birthYear "1879"^^xsd:gYear ;
+    cmo:deathYear "1936"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:outi-tarkiainen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11886158> ;
+    foaf:familyName "Tarkiainen" ;
+    foaf:firstName "Outi" ;
+    cmo:birthYear "1985"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:owe-green a foaf:Person ;
+    foaf:familyName "Green" ;
+    foaf:firstName "Owe" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:pablo-de-sarasate a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q204503> ;
+    foaf:familyName "Sarasate" ;
+    foaf:firstName "Pablo de" ;
+    cmo:birthYear "1844"^^xsd:gYear ;
+    cmo:deathYear "1908"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:paul-dukas a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215556> ;
+    foaf:familyName "Dukas" ;
+    foaf:firstName "Paul" ;
+    cmo:birthYear "1865"^^xsd:gYear ;
+    cmo:deathYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:paul-hindemith a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q57244> ;
+    foaf:familyName "Hindemith" ;
+    foaf:firstName "Paul" ;
+    cmo:birthYear "1895"^^xsd:gYear ;
+    cmo:deathYear "1963"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:peteris-vasks a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q368449> ;
+    foaf:familyName "Vasks" ;
+    foaf:firstName "Peteris" ;
+    cmo:birthYear "1946"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:philippe-gaubert a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q959431> ;
+    foaf:familyName "Gaubert" ;
+    foaf:firstName "Philippe" ;
+    cmo:birthYear "1879"^^xsd:gYear ;
+    cmo:deathYear "1941"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:pyotr-tchaikovsky a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7315>,
+        cmk:pyotr-ilyich-tchaikovsky ;
+    foaf:familyName "Tchaikovsky" ;
+    foaf:firstName "Pyotr" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:péter-eötvös a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q389851> ;
+    foaf:familyName "Eötvös" ;
+    foaf:firstName "Péter" ;
+    cmo:birthYear "1944"^^xsd:gYear ;
+    cmo:deathYear "2024"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ralph-vaughan-williams a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q207947> ;
+    foaf:familyName "Williams" ;
+    foaf:firstName "Ralph Vaughan" ;
+    cmo:birthYear "1872"^^xsd:gYear ;
+    cmo:deathYear "1958"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:reinhold-glière a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q316795> ;
+    foaf:familyName "Glière" ;
+    foaf:firstName "Reinhold" ;
+    cmo:birthYear "1875"^^xsd:gYear ;
+    cmo:deathYear "1956"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:richard-ayres a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2401483> ;
+    foaf:familyName "Ayres" ;
+    foaf:firstName "Richard" ;
+    cmo:birthYear "1965"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:richard-dubugnon a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18642575> ;
+    foaf:familyName "Dubugnon" ;
+    foaf:firstName "Richard" ;
+    cmo:birthYear "1968"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:richard-strauss a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13894> ;
+    foaf:familyName "Strauss" ;
+    foaf:firstName "Richard" ;
+    cmo:birthYear "1864"^^xsd:gYear ;
+    cmo:deathYear "1949"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:richard-wagner a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1511> ;
+    foaf:familyName "Wagner" ;
+    foaf:firstName "Richard" ;
+    cmo:birthYear "1813"^^xsd:gYear ;
+    cmo:deathYear "1883"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:rob-zuidam a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53097518> ;
+    foaf:familyName "Zuidam" ;
+    foaf:firstName "Rob" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:robert-schumann a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7351> ;
+    foaf:familyName "Schumann" ;
+    foaf:firstName "Robert" ;
+    cmo:birthYear "1810"^^xsd:gYear ;
+    cmo:deathYear "1856"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:rodion-shchedrin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q165706> ;
+    foaf:familyName "Shchedrin" ;
+    foaf:firstName "Rodion" ;
+    cmo:birthYear "1932"^^xsd:gYear ;
+    cmo:deathYear "2025"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:roope-mäenpää a foaf:Person ;
+    owl:sameAs <http://isni.org/isni/0000000485823312>,
+        <http://urn.fi/URN:NBN:fi:au:finaf:000210732> ;
+    foaf:familyName "Mäenpää" ;
+    foaf:firstName "Roope" ;
+    cmo:birthYear "1990"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:rufus-wainwright a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q192402> ;
+    foaf:familyName "Wainwright" ;
+    foaf:firstName "Rufus" ;
+    cmo:birthYear "1973"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ruth-crawford-seeger a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q451393> ;
+    foaf:familyName "Seeger" ;
+    foaf:firstName "Ruth Crawford" ;
+    cmo:birthYear "1901"^^xsd:gYear ;
+    cmo:deathYear "1953"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sally-beamish a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2680514> ;
+    foaf:familyName "Beamish" ;
+    foaf:firstName "Sally" ;
+    cmo:birthYear "1956"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:samuel-barber a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q216870> ;
+    foaf:familyName "Barber" ;
+    foaf:firstName "Samuel" ;
+    cmo:birthYear "1910"^^xsd:gYear ;
+    cmo:deathYear "1981"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:samuel-coleridge-taylor a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q739229> ;
+    foaf:familyName "Coleridge-Taylor" ;
+    foaf:firstName "Samuel" ;
+    cmo:birthYear "1875"^^xsd:gYear ;
+    cmo:deathYear "1912"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sarah-nemtsov a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2224459> ;
+    foaf:familyName "Nemtsov" ;
+    foaf:firstName "Sarah" ;
+    cmo:birthYear "1980"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sauli-zinovjev a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16991453> ;
+    foaf:familyName "Zinovjev" ;
+    foaf:firstName "Sauli" ;
+    cmo:birthYear "1988"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sebastian-bach a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1339>,
+        cmk:johann-sebastian-bach ;
+    foaf:familyName "Bach" ;
+    foaf:firstName "Sebastian" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sebastian-fagerlund a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18175513> ;
+    foaf:familyName "Fagerlund" ;
+    foaf:firstName "Sebastian" ;
+    cmo:birthYear "1972"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sergei-rachmaninoff a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131861> ;
+    foaf:familyName "Rachmaninoff" ;
+    foaf:firstName "Sergei" ;
+    cmo:birthYear "1873"^^xsd:gYear ;
+    cmo:deathYear "1943"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sergey-prokopievi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49481>,
+        cmk:sergei-prokofiev ;
+    foaf:familyName "Prokopievi" ;
+    foaf:firstName "Sergey" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sofia-gubaidulina a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q165668> ;
+    foaf:familyName "Gubaidulina" ;
+    foaf:firstName "Sofia" ;
+    cmo:birthYear "1931"^^xsd:gYear ;
+    cmo:deathYear "2025"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:steve-reich a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q262791> ;
+    foaf:familyName "Reich" ;
+    foaf:firstName "Steve" ;
+    cmo:birthYear "1936"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:terry-riley a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q365243> ;
+    foaf:familyName "Riley" ;
+    foaf:firstName "Terry" ;
+    cmo:birthYear "1935"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:thomas-adès a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q439572> ;
+    foaf:familyName "Adès" ;
+    foaf:firstName "Thomas" ;
+    cmo:birthYear "1971"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:toivo-kuula a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q494964> ;
+    foaf:familyName "Kuula" ;
+    foaf:firstName "Toivo" ;
+    cmo:birthYear "1883"^^xsd:gYear ;
+    cmo:deathYear "1918"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:tomaso-albinoni a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q174606> ;
+    foaf:familyName "Albinoni" ;
+    foaf:firstName "Tomaso" ;
+    cmo:birthYear "1671"^^xsd:gYear ;
+    cmo:deathYear "1751"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:trad-traditional a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56260622> ;
+    foaf:familyName "traditional" ;
+    foaf:firstName "Trad." ;
+    cmo:known-as-a cmk:composer .
+
+cmk:tuomas-turriago a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16991015> ;
+    foaf:familyName "Turriago" ;
+    foaf:firstName "Tuomas" ;
+    cmo:birthYear "1979"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:unsuk-chin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q272236> ;
+    foaf:familyName "Chin" ;
+    foaf:firstName "Unsuk" ;
+    cmo:birthYear "1961"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:urbain-fauré a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104919>,
+        cmk:gabriel-fauré ;
+    foaf:familyName "Fauré" ;
+    foaf:firstName "Urbain" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:vartan-adjemian a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13054990> ;
+    foaf:familyName "Adjemian" ;
+    foaf:firstName "Vartan" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:veli-kujala a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16300138> ;
+    foaf:familyName "Kujala" ;
+    foaf:firstName "Veli" ;
+    cmo:birthYear "1976"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:victor-herbert a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1275145> ;
+    foaf:familyName "Herbert" ;
+    foaf:firstName "Victor" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:victoria-poleva a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4369600> ;
+    foaf:familyName "Poleva" ;
+    foaf:firstName "Victoria" ;
+    cmo:birthYear "1962"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:viktor-ullmann a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78530> ;
+    foaf:familyName "Ullmann" ;
+    foaf:firstName "Viktor" ;
+    cmo:birthYear "1898"^^xsd:gYear ;
+    cmo:deathYear "1944"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:vincent-dindy a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q313584> ;
+    foaf:familyName "d'Indy" ;
+    foaf:firstName "Vincent" ;
+    cmo:birthYear "1851"^^xsd:gYear ;
+    cmo:deathYear "1931"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:väinö-raitio a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q961063> ;
+    foaf:familyName "Raitio" ;
+    foaf:firstName "Väinö" ;
+    cmo:birthYear "1891"^^xsd:gYear ;
+    cmo:deathYear "1945"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wilhelm-fitzenhagen a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4485111> ;
+    foaf:familyName "Fitzenhagen" ;
+    foaf:firstName "Wilhelm" ;
+    cmo:birthYear "1848"^^xsd:gYear ;
+    cmo:deathYear "1890"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wilhelm-friedemann-bach a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107277> ;
+    foaf:familyName "Bach" ;
+    foaf:firstName "Wilhelm Friedemann" ;
+    cmo:birthYear "1710"^^xsd:gYear ;
+    cmo:deathYear "1784"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:witold-lutosławski a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q156472> ;
+    foaf:familyName "Lutosławski" ;
+    foaf:firstName "Witold" ;
+    cmo:birthYear "1913"^^xsd:gYear ;
+    cmo:deathYear "1994"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wojciech-kilar a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q319777> ;
+    foaf:familyName "Kilar" ;
+    foaf:firstName "Wojciech" ;
+    cmo:birthYear "1932"^^xsd:gYear ;
+    cmo:deathYear "2013"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wolfgang-mitterer a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q365817> ;
+    foaf:familyName "Mitterer" ;
+    foaf:firstName "Wolfgang" ;
+    cmo:birthYear "1958"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wolfgang-mozart a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q254>,
+        cmk:wa-mozart ;
+    foaf:familyName "Mozart" ;
+    foaf:firstName "Wolfgang" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:yiqing-zhu a foaf:Person ;
+    foaf:familyName "Zhu" ;
+    foaf:firstName "Yiqing" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:zoltán-kodály a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q153008> ;
+    foaf:familyName "Kodály" ;
+    foaf:firstName "Zoltán" ;
+    cmo:birthYear "1882"^^xsd:gYear ;
+    cmo:deathYear "1967"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:óscar-navarro a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1812908> ;
+    foaf:familyName "Navarro" ;
+    foaf:firstName "Óscar" ;
+    cmo:known-as-a cmk:composer .
+
+cmk:ülo-krigul a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12379613> ;
+    foaf:familyName "Krigul" ;
+    foaf:firstName "Ülo" ;
+    cmo:birthYear "1978"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:alexander-arutiunian a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q463194> ;
+    foaf:familyName "Arutiunian" ;
+    foaf:firstName "Alexander" ;
+    cmo:birthYear "1920"^^xsd:gYear ;
+    cmo:deathYear "2012"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:antonio-vivaldi a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1340> ;
+    foaf:familyName "Vivaldi" ;
+    foaf:firstName "Antonio" ;
+    cmo:birthYear "1678"^^xsd:gYear ;
+    cmo:deathYear "1741"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:dmitri-shostakovich a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q80135> ;
+    foaf:familyName "Shostakovich" ;
+    foaf:firstName "Dmitri" ;
+    cmo:birthYear "1906"^^xsd:gYear ;
+    cmo:deathYear "1975"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:frédéric-chopin a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1268> ;
+    foaf:familyName "Chopin" ;
+    foaf:firstName "Frédéric" ;
+    cmo:birthYear "1810"^^xsd:gYear ;
+    cmo:deathYear "1849"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:gabriel-fauré a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104919> ;
+    foaf:familyName "Fauré" ;
+    foaf:firstName "Gabriel" ;
+    cmo:birthYear "1845"^^xsd:gYear ;
+    cmo:deathYear "1924"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:george-frideric-handel a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7302> ;
+    foaf:familyName "Handel" ;
+    foaf:firstName "George Frideric" ;
+    cmo:birthYear "1685"^^xsd:gYear ;
+    cmo:deathYear "1759"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:heitor-villa-lobos a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q203514> ;
+    foaf:familyName "Villa-Lobos" ;
+    foaf:firstName "Heitor" ;
+    cmo:birthYear "1887"^^xsd:gYear ;
+    cmo:deathYear "1959"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:johann-sebastian-bach a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1339> ;
+    foaf:familyName "Bach" ;
+    foaf:firstName "Johann Sebastian" ;
+    cmo:birthYear "1685"^^xsd:gYear ;
+    cmo:deathYear "1750"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:lili-boulanger a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q230412> ;
+    foaf:familyName "Boulanger" ;
+    foaf:firstName "Lili" ;
+    cmo:birthYear "1893"^^xsd:gYear ;
+    cmo:deathYear "1918"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:pyotr-ilyich-tchaikovsky a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7315> ;
+    foaf:familyName "Tchaikovsky" ;
+    foaf:firstName "Pyotr Ilyich" ;
+    cmo:birthYear "1840"^^xsd:gYear ;
+    cmo:deathYear "1893"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:sergei-prokofiev a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49481> ;
+    foaf:familyName "Prokofiev" ;
+    foaf:firstName "Sergei" ;
+    cmo:birthYear "1891"^^xsd:gYear ;
+    cmo:deathYear "1953"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+
+cmk:wa-mozart a foaf:Person ;
+    owl:sameAs <http://www.wikidata.org/entity/Q254> ;
+    foaf:familyName "Mozart" ;
+    foaf:firstName "Wolfgang Amadeus" ;
+    cmo:birthYear "1756"^^xsd:gYear ;
+    cmo:deathYear "1791"^^xsd:gYear ;
+    cmo:known-as-a cmk:composer .
+

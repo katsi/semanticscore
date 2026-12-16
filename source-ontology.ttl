@@ -111,3 +111,15 @@ cmo:musical-content a owl:DatatypeProperty ;
     rdfs:range   xsd:string ;
     rdfs:label   "musical content"@en ;
     rdfs:comment "The musical content of a programme performed at a performance, represented as a string of text."@en .
+
+cmo:birthYear a owl:DatatypeProperty ;
+    rdfs:domain  foaf:Person ;
+    rdfs:range   xsd:gYear ;
+    rdfs:label   "birth year"@en ;
+    rdfs:comment "Year of birth at year precision, used when only the year is known (e.g. from the KANTO/FINAF name authority). Complements schema:birthDate, which carries a full date when available; both may be present."@en .
+
+cmo:deathYear a owl:DatatypeProperty ;
+    rdfs:domain  foaf:Person ;
+    rdfs:range   xsd:gYear ;
+    rdfs:label   "death year"@en ;
+    rdfs:comment "Year of death at year precision, used when only the year is known (e.g. from the KANTO/FINAF name authority). Complements schema:deathDate; both may be present."@en .

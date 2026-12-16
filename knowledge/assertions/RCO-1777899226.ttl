@@ -1,0 +1,110 @@
+@prefix cmk: <https://knowledge.semanticscore.net/knowledge/> .
+@prefix cmo: <https://knowledge.semanticscore.net/ontology/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mo: <http://purl.org/ontology/mo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cmk:augustin-hadelich a foaf:Person ;
+    foaf:familyName "Hadelich" ;
+    foaf:firstName "Augustin" ;
+    cmo:known-as-a cmk:violinist ;
+    cmo:performs-in cmk:concertgebouw-amsterdam-1777737300,
+        cmk:concertgebouw-amsterdam-1778000100 .
+
+cmk:concertgebouw-amsterdam-1777824000 a mo:Performance ;
+    schema:location cmk:concertgebouw ;
+    schema:name "Essentials: Brahms' Symphony No. 4" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-08T21:00:00"^^xsd:dateTime .
+
+cmk:fabio-luisi a foaf:Person ;
+    foaf:familyName "Luisi" ;
+    foaf:firstName "Fabio" ;
+    cmo:conducts-in cmk:nationale-opera-ballet-amsterdam-1780149000,
+        cmk:nationale-opera-ballet-amsterdam-1780408800 ;
+    cmo:known-as-a cmk:conductor .
+
+cmk:kleine-zaal-het-concertgebouw-amsterdam-1780581300 a mo:Performance ;
+    schema:location cmk:kleine-zaal-het-concertgebouw-amsterdam ;
+    schema:name "Close-up: USA 250" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-06-09T20:15:00"^^xsd:dateTime .
+
+cmk:rijksmuseum-1778620200 a mo:Performance ;
+    schema:location cmk:rijksmuseum ;
+    schema:name "Metamorphoses in the Rijksmuseum" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-17T15:30:00"^^xsd:dateTime .
+
+cmk:sol-gabetta a foaf:Person ;
+    foaf:familyName "Gabetta" ;
+    foaf:firstName "Sol" ;
+    cmo:known-as-a cmk:cellist ;
+    cmo:performs-in cmk:concertgebouw-amsterdam-1778296500,
+        cmk:concertgebouw-amsterdam-1778469300,
+        cmk:palais-des-beaux-arts-brussels-1778547600 .
+
+cmk:concertgebouw-amsterdam-1777737300 a mo:Performance ;
+    schema:location cmk:concertgebouw ;
+    schema:name "Augustin Hadelich plays Tchaikovsky's Violin Concerto" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-07T20:15:00"^^xsd:dateTime .
+
+cmk:concertgebouw-amsterdam-1778000100 a mo:Performance ;
+    schema:location cmk:concertgebouw ;
+    schema:name "Augustin Hadelich plays Tchaikovsky's Violin Concerto" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-10T14:15:00"^^xsd:dateTime .
+
+cmk:concertgebouw-amsterdam-1778296500 a mo:Performance ;
+    schema:location cmk:concertgebouw ;
+    schema:name "Sol Gabetta plays Martinů's Cello Concerto No. 1" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-13T20:15:00"^^xsd:dateTime .
+
+cmk:concertgebouw-amsterdam-1778469300 a mo:Performance ;
+    schema:location cmk:concertgebouw ;
+    schema:name "Sol Gabetta plays Martinů's Cello Concerto No. 1" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-15T20:15:00"^^xsd:dateTime .
+
+cmk:kleine-zaal-het-concertgebouw-amsterdam a cmo:ConcertHall ;
+    schema:name "Kleine Zaal - Het Concertgebouw" .
+
+cmk:nationale-opera-ballet-amsterdam-1780149000 a mo:Performance ;
+    schema:location cmk:nationale-opera-ballet-amsterdam ;
+    schema:name "Verdi's Simon Boccanegra" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-06-04T19:30:00"^^xsd:dateTime .
+
+cmk:nationale-opera-ballet-amsterdam-1780408800 a mo:Performance ;
+    schema:location cmk:nationale-opera-ballet-amsterdam ;
+    schema:name "Verdi's Simon Boccanegra" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-06-07T14:00:00"^^xsd:dateTime .
+
+cmk:palais-des-beaux-arts-brussels a cmo:ConcertHall ;
+    schema:name "Palais des Beaux-Arts" .
+
+cmk:palais-des-beaux-arts-brussels-1778547600 a mo:Performance ;
+    schema:location cmk:palais-des-beaux-arts-brussels ;
+    schema:name "On tour: Sol Gabetta plays Martinů's Cello Concerto No. 1" ;
+    schema:organizer cmk:royal-concertgebouw-orchestra ;
+    schema:startDate "2026-05-16T20:00:00"^^xsd:dateTime .
+
+cmk:rijksmuseum a cmo:Venue ;
+    schema:name "Rijksmuseum" .
+
+cmk:nationale-opera-ballet-amsterdam a cmo:Venue ;
+    schema:name "Nationale Opera & Ballet" .
+
+cmk:concertgebouw a cmo:Venue ;
+    owl:sameAs <http://www.wikidata.org/entity/Q849957> ;
+    schema:addressLocality cmk:amsterdam ;
+    schema:latitude 52.356305555556 ;
+    schema:longitude 4.8790833333333 ;
+    schema:name "Concertgebouw" ;
+    schema:streetAddress "Concertgebouwplein 10" .
+
